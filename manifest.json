@@ -1,0 +1,16 @@
+{
+  "name": "M-Tech سيارات مصر",
+  "short_name": "M-Tech",
+  "description": "مركز M-Tech سيارات مصر في المحلة الكبرى لفحص وصيانة وبرمجة السيارات",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#060d14",
+  "theme_color": "#060d14",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
