@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mtechegy.github.io/MTECH/sitemap.xml
