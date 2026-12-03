@@ -2715,5 +2715,80 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
   window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
 }
 </script>
+
+<script>
+/* ===== Back-button handling for modals (mobile gesture/history) ===== */
+(function () {
+  var sentinelActive = false;
+  var suppressPop = false;
+
+  function anyModalOpen() {
+    var d = document.getElementById('dlg');
+    var v = document.getElementById('videoModal');
+    return !!((d && d.classList.contains('on')) || (v && v.classList.contains('on')));
+  }
+
+  function arm() {
+    if (sentinelActive) return;
+    try {
+      history.pushState({ mtechModal: true }, '', location.href);
+      sentinelActive = true;
+    } catch (e) { /* history unavailable (file preview) */ }
+  }
+
+  function disarm() {
+    if (!sentinelActive) return;
+    sentinelActive = false;
+    suppressPop = true;
+    try { history.back(); } catch (e) {}
+    // Fallback: clear the suppress flag if no popstate arrives (long enough for mobile browsers to deliver it).
+    setTimeout(function () { suppressPop = false; }, 1500);
+  }
+
+  function refreshSoon() { window.setTimeout(refresh, 0); }
+  function refresh() {
+    if (anyModalOpen()) arm();
+    else if (sentinelActive && !suppressPop) disarm();
+  }
+
+  function closeTopModal() {
+    var v = document.getElementById('videoModal');
+    var d = document.getElementById('dlg');
+    var vc = document.getElementById('vmClose');
+    var dc = document.getElementById('dlgX');
+    if (v && v.classList.contains('on')) {
+      if (vc) vc.click();
+      return true;
+    }
+    if (d && d.classList.contains('on')) {
+      if (dc) dc.click();
+      return true;
+    }
+    return false;
+  }
+
+  window.addEventListener('popstate', function () {
+    if (suppressPop) { suppressPop = false; return; }
+    if (!sentinelActive) return;
+    // The sentinel state was popped by the user's back action.
+    sentinelActive = false;
+    if (!closeTopModal()) refresh();
+  });
+
+  document.addEventListener('click', refreshSoon, true);
+  // Re-sync after any click handler finishes (capture runs before the modal opens).
+  document.addEventListener('click', refreshSoon, false);
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') refreshSoon();
+  }, true);
+
+  var observer = new MutationObserver(refreshSoon);
+  ['dlg', 'videoModal'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) observer.observe(el, { attributes: true, attributeFilter: ['class', 'style', 'aria-hidden'] });
+  });
+})();
+
+</script>
 </body>
 </html>
