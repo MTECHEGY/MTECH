@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>فحص كمبيوتر وبرمجة السيارات في المحلة الكبرى | Live Data وتكويد – M-Tech</title>
+<meta name="description" content="فحص كمبيوتر السيارات في المحلة الكبرى: قراءة أعطال وبيانات حية واختبارات وظيفية، إضافة إلى برمجة وتكويد TPMS وحساسات وأنظمة مدعومة. يبدأ من ٦٠٠ ج.م.">
+<link rel="canonical" href="https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="geo.region" content="EG-GH">
+<meta name="geo.placename" content="El-Mahalla El-Kubra">
+<meta name="geo.position" content="30.968056;31.165102">
+<meta name="ICBM" content="30.968056, 31.165102">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#060d14">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="M-Tech Cars Egypt">
+<meta property="og:url" content="https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/">
+<meta property="og:title" content="فحص كمبيوتر وبرمجة السيارات في المحلة الكبرى | Live Data وتكويد – M-Tech">
+<meta property="og:description" content="فحص كمبيوتر السيارات في المحلة الكبرى: قراءة أعطال وبيانات حية واختبارات وظيفية، إضافة إلى برمجة وتكويد TPMS وحساسات وأنظمة مدعومة. يبدأ من ٦٠٠ ج.م.">
+<meta property="og:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="فحص كمبيوتر وبرمجة السيارات في المحلة الكبرى | Live Data وتكويد – M-Tech">
+<meta name="twitter:description" content="فحص كمبيوتر السيارات في المحلة الكبرى: قراءة أعطال وبيانات حية واختبارات وظيفية، إضافة إلى برمجة وتكويد TPMS وحساسات وأنظمة مدعومة. يبدأ من ٦٠٠ ج.م.">
+<meta name="twitter:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
+<style>
+:root{--bg:#060d14;--card:#0b1927;--line:rgba(34,211,238,.22);--text:#edf6fb;--muted:#a9bdca;--green:#22e58a;--cyan:#22d3ee;--gold:#f5c451;--red:#ef4444}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 10% 0,rgba(34,211,238,.12),transparent 35%),radial-gradient(circle at 90% 10%,rgba(34,229,138,.10),transparent 30%),var(--bg);color:var(--text);font-family:Cairo,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.85}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 900;font-display:swap;src:url('../fonts/Cairo-arabic.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 900;font-display:swap;src:url('../fonts/Cairo-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0100-024F}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1100px,calc(100% - 28px));margin:auto}
+header.site{position:sticky;top:0;z-index:20;background:rgba(6,13,20,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:900;font-size:1.08rem}
+.brand:hover{text-decoration:none}
+.mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--green);border-radius:13px;color:var(--cyan);font-weight:900;background:#071622}
+.nav nav{display:flex;gap:14px;margin-inline-start:auto;flex-wrap:wrap;font-weight:700;font-size:.93rem}
+.nav nav a{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:900;border:1px solid var(--line);background:var(--card);color:var(--text);min-height:48px}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn.wa{background:#143d2a;border-color:rgba(34,229,138,.6);color:#c9ffe1}
+.btn.gold{background:#3a2c08;border-color:rgba(245,196,81,.55);color:#ffe9a8}
+.breadcrumbs{padding:22px 0 4px;color:var(--muted);font-size:.92rem}
+.hero{padding:28px 0 18px}
+.eyebrow{display:inline-flex;padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--cyan);background:rgba(34,211,238,.07);font-weight:800;font-size:.84rem}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.25;margin:16px 0 12px;font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(1.45rem,3.4vw,2.2rem);line-height:1.45;margin:36px 0 12px;font-weight:900}
+h3{font-size:1.14rem;margin:20px 0 8px;font-weight:900}
+.lead{font-size:1.12rem;color:#d8e8f2;max-width:820px}
+.muted{color:var(--muted)}
+.price{display:flex;gap:10px;align-items:flex-start;background:rgba(34,229,138,.08);border:1px solid rgba(34,229,138,.38);border-radius:18px;padding:15px 18px;margin:20px 0;max-width:820px}
+.price strong{color:var(--green);font-size:1.15rem;white-space:nowrap}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:20px;padding:18px}
+.card p{color:var(--muted);margin:5px 0 0}
+.media{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#000;margin:24px 0}
+.media img,.media video{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;background:#000}
+.media figcaption{padding:10px 14px;color:var(--muted);font-size:.92rem;background:var(--card)}
+table{width:100%;border-collapse:collapse;margin:16px 0;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{padding:12px;text-align:start;border-bottom:1px solid rgba(34,211,238,.12);vertical-align:top}th{color:var(--cyan);background:rgba(34,211,238,.06)}tr:last-child td{border-bottom:0}
+ul,ol{padding-inline-start:24px;color:#d6e5ef}li{margin:6px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.note{border-inline-start:4px solid var(--gold);background:rgba(245,196,81,.07);padding:13px 16px;border-radius:12px;color:#f3e5bb}
+.warning{border-color:var(--red);background:rgba(239,68,68,.06);color:#ffd2d2}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:900;padding:10px 0}.faq details p{color:var(--muted)}
+.related{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.related a{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;color:var(--text)}
+.related a span{display:block;color:var(--muted);font-size:.92rem;margin-top:4px}
+.nap{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:24px 0}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:28px 0 90px;color:var(--muted)}
+.sticky-cta{position:fixed;inset-inline:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:8px;padding:8px;background:rgba(6,13,20,.96);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.sticky-cta a{flex:1;text-align:center;border-radius:13px;padding:11px 8px;background:#143d2a;color:#c9ffe1;font-weight:900;border:1px solid rgba(34,229,138,.55)}
+.sticky-cta a.alt{background:var(--card);color:var(--text)}
+.small{font-size:.9rem}.toc{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:20px 0}
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0;list-style:none}.checklist li{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin:0}
+@media(max-width:760px){.grid,.two,.related,.checklist{grid-template-columns:1fr}.nav nav{display:none}.price{flex-direction:column}.price strong{white-space:normal}h1{font-size:2.05rem}.sticky-cta{inset-inline:6px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://mtechegy.github.io/MTECH/#business","name":"M-Tech Cars Egypt","alternateName":"أم-تك لفحص وبرمجة السيارات بالكمبيوتر","url":"https://mtechegy.github.io/MTECH/","telephone":"+201126255508","priceRange":"EGP 600+","image":"https://mtechegy.github.io/MTECH/images/og-cover.jpg","logo":"https://mtechegy.github.io/MTECH/icons/icon.svg","description":"فحص السيارات المستعملة قبل الشراء، فحص الصاج والجلفنة وقياس سمك الدهان، فحص كمبيوتر وبرمجة السيارات في المحلة الكبرى.","address":{"@type":"PostalAddress","streetAddress":"شارع البحر، أمام مول خان الخليلي، بجوار مستشفى القدس","addressLocality":"المحلة الكبرى","addressRegion":"الغربية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.968056,"longitude":31.165102},"hasMap":"https://share.google/cJjKy1dFX8UIgLnus","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"10:00","closes":"19:00","description":"فحص البيع والشراء فقط وبحجز مسبق"}],"sameAs":["https://www.facebook.com/share/1CTr4mB6pp/"],"areaServed":["المحلة الكبرى","محافظة الغربية"]},{"@type":"Service","@id":"https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/#service","name":"فحص كمبيوتر السيارة وبرمجة الأنظمة","serviceType":"ECU diagnostics and automotive programming","description":"فحص كمبيوتر السيارات في المحلة الكبرى: قراءة أعطال وبيانات حية واختبارات وظيفية، إضافة إلى برمجة وتكويد TPMS وحساسات وأنظمة مدعومة. يبدأ من ٦٠٠ ج.م.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":["المحلة الكبرى","محافظة الغربية"],"url":"https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/","offers":{"@type":"Offer","url":"https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/","priceCurrency":"EGP","price":"600","description":"سعر يبدأ من 600 جنيه مصري. التكلفة النهائية حسب نوع الفحص والسيارة، ويتم التأكيد على واتساب.","availability":"https://schema.org/InStock"}},{"@type":"VideoObject","name":"قراءة البيانات الحية Live Data","description":"تشخيص المحرك والفتيس والحساسات بالبيانات الحية.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-live-data.jpg"],"contentUrl":"https://mtechegy.github.io/MTECH/media/live-data.mp4","uploadDate":"2026-12-02","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل مسح كود العطل يعتبر إصلاحًا؟","acceptedAnswer":{"@type":"Answer","text":"لا. مسح الكود قد يطفئ اللمبة مؤقتًا، لكن التشخيص الصحيح يحدد سبب العطل بالقراءات والاختبارات قبل الإصلاح أو المسح النهائي."}},{"@type":"Question","name":"ما هي البيانات الحية Live Data؟","acceptedAnswer":{"@type":"Answer","text":"هي قيم تشغيل فعلية مثل قراءات الحساسات والمحرك والفتيس أثناء التشغيل. مقارنتها بالقيم المتوقعة تكشف أعطالًا لا تظهر ككود ثابت."}},{"@type":"Question","name":"هل تشمل البرمجة كل السيارات والأنظمة؟","acceptedAnswer":{"@type":"Answer","text":"لا. البرمجة والتكويد يعتمدان على الماركة والموديل وسنة الصنع والجهاز والحمايات الموجودة. يتم التأكد قبل الحجز."}},{"@type":"Question","name":"هل يمكن برمجة حساسات TPMS؟","acceptedAnswer":{"@type":"Answer","text":"نعم عند دعم السيارة والحساس. تشمل الخدمة التكويد وربط الحساسات بكمبيوتر السيارة ومعايرة القراءة وإطفاء لمبة التحذير عند اكتمال الإجراء."}},{"@type":"Question","name":"كم يبدأ سعر فحص الكمبيوتر أو البرمجة؟","acceptedAnswer":{"@type":"Answer","text":"فحوصات المركز تبدأ من ٦٠٠ ج.م، ويتم تأكيد تكلفة الخدمة المطلوبة على واتساب حسب السيارة والنظام."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mtechegy.github.io/MTECH/"},{"@type":"ListItem","position":2,"name":"فحص الكمبيوتر والبرمجة","item":"https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/"}]}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="brand" href="../" aria-label="M-Tech - الصفحة الرئيسية"><span class="mark">+Zn</span><span>M-Tech سيارات مصر</span></a><nav aria-label="التنقل الرئيسي"><a href="../#used-check">قبل الشراء</a><a href="../#zinc-check">الجلفنة</a><a href="../#services-carousel">الخدمات</a><a href="../#contact-info">العنوان</a></nav><a class="btn wa" href="https://wa.me/201126255508" target="_blank" rel="noopener noreferrer">حجز واتساب</a></div></header>
+<main class="wrap">
+<div class="breadcrumbs"><a href="../">الرئيسية</a> ← <span>فحص الكمبيوتر والبرمجة</span></div>
+<section class="hero"><span class="eyebrow">M-Tech — المحلة الكبرى</span><h1>فحص كمبيوتر وبرمجة السيارات في المحلة الكبرى</h1><p class="lead">الكود المحفوظ بداية التشخيص وليس نهايته. نربط الأعطال بالبيانات الحية والاختبارات الوظيفية لتحديد الدائرة أو الحساس المسؤول بدل تغيير قطع بالتجربة، ثم تتم البرمجة عندما تكون مدعومة للسيارة والنظام.</p><div class="price"><strong>فحوصاتنا تبدأ من ٦٠٠ ج.م</strong><span>السعر النهائي يتحدد حسب نوع الفحص والسيارة، ويتم تأكيده على واتساب قبل الحضور. لا ننشر أسعارًا نهائية وهمية قبل معرفة المطلوب.</span></div><div class="actions"><a class="btn wa" href="https://wa.me/201126255508?text=السلام%20عليكم،%20عايز%20أستفسر%20عن%20فحص%20كمبيوتر%20أو%20برمجة%20سيارة%20في%20M-Tech" target="_blank" rel="noopener noreferrer">احجز أو استفسر على واتساب</a><a class="btn" href="tel:+201126255508">اتصال 01126255508</a><a class="btn gold" href="../docs/sample-report.pdf" target="_blank" rel="noopener">نموذج التقرير PDF</a></div></section>
+<figure class="media"><video controls preload="none" poster="../images/video-live-data.jpg" aria-label="فيديو قراءة البيانات الحية للمحرك والحساسات"><source src="../media/live-data.mp4" type="video/mp4"></video><figcaption>البيانات الحية توضح أداء الأنظمة أثناء التشغيل، وليس وقت تخزين العطل فقط.</figcaption></figure>
+<section><h2>ماذا يشمل فحص الكمبيوتر؟</h2><div class="grid"><article class="card"><h3>قراءة وحدات التحكم</h3><p>المحرك والفتيس وABS والوسائد الهوائية وأنظمة الجسم والراحة حسب دعم السيارة.</p></article><article class="card"><h3>البيانات الحية</h3><p>مراقبة الحساسات والقيم أثناء التشغيل لاكتشاف الانحرافات والأعطال المتقطعة.</p></article><article class="card"><h3>الاختبارات الوظيفية</h3><p>تشغيل مكونات محددة بالجهاز للتحقق من الاستجابة الكهربائية والميكانيكية.</p></article><article class="card"><h3>الكهرباء والبطارية</h3><p>فحص الشحن وتسريب التيار والشورت عندما تكون الأعراض كهربائية أو البطارية تفرغ أثناء الوقوف.</p></article><article class="card"><h3>الأندوسكوب عند الحاجة</h3><p>معاينة أماكن داخلية أو ضيقة عندما تساعد الصورة على تأكيد سبب العطل.</p></article><article class="card"><h3>البرمجة والتكويد</h3><p>TPMS وحساسات وريست ووظائف مدعومة بعد مطابقة السيارة والوحدة المطلوبة.</p></article></div></section>
+<section><h2>خدمات برمجة وريست مذكورة في المركز</h2><table><thead><tr><th>المجال</th><th>أمثلة</th><th>ملاحظة</th></tr></thead><tbody><tr><td>الإطارات والفرامل</td><td>TPMS، سحب هواء ABS، فرامل يد إلكترونية</td><td>حسب دعم النظام والحساسات المركبة</td></tr><tr><td>المحرك والطاقة</td><td>تكويد رشاشات، إعادة تعلم الترتل، تسجيل بطارية</td><td>تتطلب أحيانًا خطوات تعلم بعد الإجراء</td></tr><tr><td>الراحة والهيكل</td><td>حساس زاوية الدركسيون، فتحة سقف، تعليق هوائي، إضاءة أمامية</td><td>تتم المعايرة بشروط تشغيل محددة</td></tr><tr><td>الديزل والانبعاثات</td><td>DPF وEGR وإجراءات مدعومة</td><td>التشخيص يسبق أي تجديد أو تكييف</td></tr><tr><td>الحمايات الحديثة</td><td>SGW ووحدات حديثة</td><td>حسب الموديل والاشتراكات أو الأدوات المتاحة</td></tr></tbody></table></section>
+<section><h2>لماذا تفرق البيانات الحية؟</h2><p>قد يخزن الكمبيوتر كودًا يشير إلى دائرة كاملة لا إلى قطعة واحدة. الأسلاك أو التغذية أو الأرضي أو الحساس أو وحدة التحكم قد تعطي أعراضًا قريبة. قراءة الجهد وقيم الحساسات أثناء التشغيل، مع تنفيذ اختبار وظيفي، تقلل احتمال تغيير قطعة سليمة.</p><div class="note">إذا كانت لمبة الأعطال تظهر وتختفي، لا تمسح الكود قبل توثيق البيانات. وقت ظهور العطل وقيم التشغيل المصاحبة قد تكون أهم دليل لتحديد السبب.</div></section>
+<section><h2>قبل حجز خدمة برمجة</h2><ul class="checklist"><li>ابعت ماركة السيارة والموديل وسنة الصنع.</li><li>اذكر النظام المطلوب: TPMS، رشاشات، بطارية، فتحة سقف، أو غيره.</li><li>صوّر لمبة التحذير أو رسالة التابلوه إن وجدت.</li><li>اذكر أي قطعة تم تغييرها حديثًا.</li><li>اسأل عن الدعم قبل الحضور، لأن البرمجة ليست موحدة بين كل الموديلات.</li><li>لا تفترض أن مسح العطل وحده سيصلح المشكلة.</li></ul><p>لفحص شراء متكامل، راجع <a href="../pre-purchase-car-inspection/">فحص السيارات قبل الشراء</a>. وإذا كانت المشكلة تفريغ بطارية، ابدأ من قسم الكهرباء والبيانات الحية داخل نفس الخدمة.</p></section>
+<section><h2>أسئلة شائعة</h2><div class="faq"><details><summary>هل مسح كود العطل يعتبر إصلاحًا؟</summary><p>لا. مسح الكود قد يطفئ اللمبة مؤقتًا، لكن التشخيص الصحيح يحدد سبب العطل بالقراءات والاختبارات قبل الإصلاح أو المسح النهائي.</p></details><details><summary>ما هي البيانات الحية Live Data؟</summary><p>هي قيم تشغيل فعلية مثل قراءات الحساسات والمحرك والفتيس أثناء التشغيل. مقارنتها بالقيم المتوقعة تكشف أعطالًا لا تظهر ككود ثابت.</p></details><details><summary>هل تشمل البرمجة كل السيارات والأنظمة؟</summary><p>لا. البرمجة والتكويد يعتمدان على الماركة والموديل وسنة الصنع والجهاز والحمايات الموجودة. يتم التأكد قبل الحجز.</p></details><details><summary>هل يمكن برمجة حساسات TPMS؟</summary><p>نعم عند دعم السيارة والحساس. تشمل الخدمة التكويد وربط الحساسات بكمبيوتر السيارة ومعايرة القراءة وإطفاء لمبة التحذير عند اكتمال الإجراء.</p></details><details><summary>كم يبدأ سعر فحص الكمبيوتر أو البرمجة؟</summary><p>فحوصات المركز تبدأ من ٦٠٠ ج.م، ويتم تأكيد تكلفة الخدمة المطلوبة على واتساب حسب السيارة والنظام.</p></details></div></section>
+<section><h2>صفحات مرتبطة</h2><div class="related"><a href="../pre-purchase-car-inspection/"><strong>فحص السيارات قبل الشراء</strong><span>خطوات حماية قرار الشراء وقراءة النتيجة.</span></a><a href="../zinc-paint-inspection/"><strong>فحص الجلفنة وسمك الدهان</strong><span>الفرق بين قياس الميكرون واكتشاف طبقة الزنك.</span></a><a href="../sample-inspection-report/"><strong>نموذج تقرير الفحص</strong><span>كيف تقرأ النتيجة والتغطية والتوصية.</span></a><a href="../#services-carousel"><strong>كل خدمات M-Tech</strong><span>ارجع إلى قائمة الخدمات والفيديوهات في الصفحة الرئيسية.</span></a></div></section>
+<section class="nap"><h2>عنوان ومواعيد M-Tech</h2><p>المحلة الكبرى — شارع البحر، أمام مول خان الخليلي، بجوار مستشفى القدس.</p><p>يوميًا من 10 صباحًا حتى 7 مساءً. الجمعة: فحص البيع والشراء فقط وبحجز مسبق.</p><div class="actions"><a class="btn wa" href="https://wa.me/201126255508" target="_blank" rel="noopener noreferrer">حجز واتساب</a><a class="btn" href="https://share.google/cJjKy1dFX8UIgLnus" target="_blank" rel="noopener noreferrer">الاتجاهات على Google Maps</a><a class="btn" href="https://www.facebook.com/share/1CTr4mB6pp/" target="_blank" rel="noopener noreferrer">فيسبوك</a></div></section>
+</main>
+<footer><div class="wrap"><strong>M-Tech سيارات مصر</strong><br>فحص سيارات قبل الشراء، فحص جلفنة ودهان، فحص كمبيوتر وبرمجة سيارات بالمحلة الكبرى.<br><a href="../">الصفحة الرئيسية</a> · <a href="../docs/sample-report.pdf">نموذج تقرير PDF</a> · <a href="tel:+201126255508">01126255508</a></div></footer>
+<div class="sticky-cta"><a href="https://wa.me/201126255508?text=السلام%20عليكم،%20عايز%20أستفسر%20عن%20فحص%20كمبيوتر%20أو%20برمجة%20سيارة%20في%20M-Tech" target="_blank" rel="noopener noreferrer">حجز واتساب</a><a class="alt" href="tel:+201126255508">اتصال الآن</a></div>
+</body>
+</html>
