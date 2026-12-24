@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://mtechegy.github.io/MTECH/videos/live-data/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://mtechegy.github.io/MTECH/images/video-live-data.webp</video:thumbnail_loc>
+      <video:title>قراءة البيانات الحية Live Data</video:title>
+      <video:description>تشخيص لحظي للموتور والفتيس والحساسات أثناء التشغيل، لا مجرد كود عطل محفوظ.</video:description>
+      <video:content_loc>https://mtechegy.github.io/MTECH/media/live-data.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-02T00:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://mtechegy.github.io/MTECH/videos/paint-zinc/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://mtechegy.github.io/MTECH/images/video-paint-zinc.webp</video:thumbnail_loc>
+      <video:title>جهاز الدهان مقابل جهاز الزنك</video:title>
+      <video:description>لماذا لا يكفي قياس الميكرون وحده، وكيف يكشف فحص الزنك الصنفرة واللحام وتغيير الصاج.</video:description>
+      <video:content_loc>https://mtechegy.github.io/MTECH/media/paint-zinc.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-12-02T00:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://mtechegy.github.io/MTECH/videos/ai-report/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://mtechegy.github.io/MTECH/images/video-ai-report.webp</video:thumbnail_loc>
+      <video:title>التقرير المدعوم بالذكاء الاصطناعي</video:title>
+      <video:description>تقرير PDF بالصور والقياسات وتقييم ذكي يربط حالة السيارة بعمرها وممشاها.</video:description>
+      <video:content_loc>https://mtechegy.github.io/MTECH/media/ai-report.mp4</video:content_loc>
+      <video:duration>43</video:duration>
+      <video:publication_date>2026-12-02T00:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://mtechegy.github.io/MTECH/videos/tpms/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://mtechegy.github.io/MTECH/images/video-tpms.webp</video:thumbnail_loc>
+      <video:title>برمجة حساسات الإطارات TPMS</video:title>
+      <video:description>تكويد وبرمجة حساسات ضغط الإطارات وربطها بنظام السيارة.</video:description>
+      <video:content_loc>https://mtechegy.github.io/MTECH/media/tpms.mp4</video:content_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-12-02T00:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://mtechegy.github.io/MTECH/videos/battery-drain/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://mtechegy.github.io/MTECH/images/video-battery-drain.webp</video:thumbnail_loc>
+      <video:title>فحص سحب البطارية</video:title>
+      <video:description>قياس التيار المسحوب والسيارة مقفولة لتحديد الدائرة التي تفرغ البطارية أثناء الركن.</video:description>
+      <video:content_loc>https://mtechegy.github.io/MTECH/media/battery-drain.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-12-02T00:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>
