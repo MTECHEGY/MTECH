@@ -817,6 +817,26 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
     </div>
   </section>
 
+  <section id="ai-assistant" style="padding:34px 0;background:radial-gradient(circle at 85% 15%,rgba(34,211,238,.10),transparent 38%),linear-gradient(180deg,#091521,#060d14);border-top:1px solid rgba(34,211,238,.16);border-bottom:1px solid rgba(34,211,238,.16)">
+    <div class="w">
+      <div style="max-width:900px;margin:0 auto;padding:22px;border:1px solid rgba(34,211,238,.28);border-radius:20px;background:linear-gradient(145deg,rgba(16,33,48,.92),rgba(7,17,27,.96));box-shadow:0 16px 42px rgba(0,0,0,.28)">
+        <span class="eyebrow" style="color:var(--cyan)">خدمة ذكية على مدار الساعة</span>
+        <h2 style="margin:6px 0 10px">مساعد M-Tech الذكي معاك 24 ساعة — حتى في أعطال السيارات</h2>
+        <p class="muted-p" style="margin:0 0 14px">حتى لو المركز مغلق، تقدر تبعت استفسارك في أي وقت. مساعد M-Tech يستقبل أسئلتك عن أعراض أعطال السيارة ويقدم إرشادات فنية أولية تساعدك تفهم الموقف وتحدد الخطوة الآمنة التالية، بالإضافة إلى الرد على استفسارات الخدمات والباقات والأسعار والموقع والحجوزات.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:16px 0">
+          <div style="padding:12px;border:1px solid rgba(34,211,238,.18);border-radius:12px;background:rgba(6,13,20,.48)"><b style="color:var(--emerald)">استفسارات الأعطال 24/7</b><div class="muted-p" style="font-size:.9rem;margin:4px 0 0">إرشادات فنية أولية لفهم الأعراض والتعامل الآمن معها.</div></div>
+          <div style="padding:12px;border:1px solid rgba(34,211,238,.18);border-radius:12px;background:rgba(6,13,20,.48)"><b style="color:var(--emerald)">الخدمات والباقات</b><div class="muted-p" style="font-size:.9rem;margin:4px 0 0">شرح خدمات الفحص ونطاق كل باقة وأسعارها.</div></div>
+          <div style="padding:12px;border:1px solid rgba(34,211,238,.18);border-radius:12px;background:rgba(6,13,20,.48)"><b style="color:var(--emerald)">الحجز والموقع</b><div class="muted-p" style="font-size:.9rem;margin:4px 0 0">معرفة المواعيد المتاحة وتسجيل بيانات الحجز والوصول للمركز.</div></div>
+        </div>
+        <p class="muted-p" style="font-size:.88rem;margin:0 0 16px">تنبيه: الإرشادات عن بُعد مساعدة أولية وليست تشخيصًا نهائيًا أو بديلًا عن الفحص الفعلي. توافر المساعد للرد 24 ساعة لا يعني أن استقبال وفحص السيارات بالمركز متاح طوال اليوم؛ مواعيد المركز من 10 صباحًا إلى 7 مساءً، والجمعة لفحص البيع والشراء بموعد مسبق.</p>
+        <div style="display:flex;gap:9px;flex-wrap:wrap">
+          <a class="btn wa" href="https://wa.me/201126255508" target="_blank" rel="noopener noreferrer">اسأل مساعد M-Tech الآن</a>
+          <a class="btn line" href="#contact-info">مواعيد وموقع المركز</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="video-proof">
     <div class="w">
       <div class="vp-head">
@@ -2356,6 +2376,12 @@ const EN_SINGLE_HTML = [
   ['.types .hours-note', 'Friday: Pre-purchase inspection by prior booking'],
   ['#about-us .eyebrow', 'About Us — M-Tech Cars Egypt'],
   ['#about-us h2', '70 Years of Heritage Evolving with Technology'],
+  ['#ai-assistant .eyebrow', 'Smart assistance around the clock'],
+  ['#ai-assistant h2', 'M-Tech Smart Assistant — 24/7, Even for Car Problems'],
+  ['#ai-assistant > .w > div > p.muted-p:first-of-type', 'Even when the center is closed, you can send your question at any time. The M-Tech assistant responds to questions about car-fault symptoms with preliminary technical guidance to help you understand the situation and identify a safer next step. It also answers questions about services, packages, prices, location, and bookings.'],
+  ['#ai-assistant > .w > div > p.muted-p:last-of-type', 'Note: Remote guidance is preliminary assistance, not a final diagnosis or a substitute for an in-person inspection. The assistant is available 24/7, but vehicle reception and inspection follow the center hours: 10 AM–7 PM; Friday pre-purchase inspections by prior booking.'],
+  ['#ai-assistant .btn.wa', 'Ask M-Tech Assistant Now'],
+  ['#ai-assistant .btn.line', 'Center Hours & Location'],
   ['#about-us .about-card:first-child .muted-p:nth-of-type(1)', 'M-Tech Cars Egypt in <b>El-Mahalla El-Kubra — El-Bahr St., in front of Khan El-Khalili Mall, next to El-Quds Hospital</b> — built on over <b>70 years</b> of family automotive heritage, evolved today into a dedicated center for <b>pre-purchase vehicle inspection, body &amp; zinc (+Zn) micron paint testing, and computer diagnostics &amp; coding</b>.'],
   ['#about-us .about-card:first-child .muted-p:nth-of-type(2)', 'We neither buy nor sell — we only inspect. Our mission is to give you a <b>documented technical picture with photos and measurements</b> to help you decide or negotiate with confidence, with an optional <b>PDF</b> report and smart <b>AI</b> evaluation correlating data with age and mileage.'],
   ['#about-us .about-card:nth-child(2) h3', 'Our Journey in Brief'],
@@ -2402,7 +2428,7 @@ const EN_SINGLE_HTML = [
   ['footer .footer-inner span', 'M-Tech Cars Egypt – El-Mahalla El-Kubra. Pre-purchase inspection, body &amp; zinc testing, computer diagnostics &amp; coding.'],
   ['footer .fb-link', 'Our Facebook Page'],
   ['#bookingBar .booking-meta b', 'Ready to inspect your car?'],
-  ['#bookingBar .booking-meta small', 'Instant reply 10AM–7PM'],
+  ['#bookingBar .booking-meta small', 'AI replies 24/7 · Center 10AM–7PM'],
   ['#bookingBar .btn.wa', 'WhatsApp'],
   ['#bookingBar .booking-dir', 'Directions'],
   ['.social-fab .s-pill.fb span', 'Facebook'],
@@ -2453,6 +2479,13 @@ const EN_LIST_HTML = [
     'AI vehicle evaluation with illustrated technical report &amp; PDF<span class="step-action-hint">Tap for Smart Evaluation Details ↗</span>'
   ]],
   ['.filter-chips button', ['All (25)', 'Body &amp; Paint', 'Electrical &amp; Battery', 'ECU &amp; Diagnostics', 'Coding &amp; Reset']],
+  ['#ai-assistant .muted-p', [
+    'Even when the center is closed, you can send your question at any time. The M-Tech assistant responds to questions about car-fault symptoms with preliminary technical guidance to help you understand the situation and identify a safer next step. It also answers questions about services, packages, prices, location, and bookings.',
+    'Preliminary technical guidance for understanding symptoms and safer next steps.',
+    'Clear explanations of inspection services, package coverage, and prices.',
+    'Check available times, register booking details, and get directions to the center.',
+    'Note: Remote guidance is preliminary assistance, not a final diagnosis or a substitute for an in-person inspection. The assistant is available 24/7, but vehicle reception and inspection follow the center hours: 10 AM–7 PM; Friday pre-purchase inspections by prior booking.'
+  ]],
   ['#testimonials .t-card p', [
     'Very thorough inspection—they caught a repainted rear door that wasn’t visible at all. The photo report helped me negotiate the price.',
     'The computer and electrical check pinpointed the check-engine cause on the first visit without wasting money replacing random parts.',
