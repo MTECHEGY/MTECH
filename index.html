@@ -561,9 +561,11 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 .vp-head p{color:var(--mu);font-weight:600;margin:0}
 .vp-grid{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:14px;position:relative;direction:rtl;overflow-x:auto;overflow-y:hidden;padding:6px 3px 18px;scroll-snap-type:x mandatory;scroll-padding-inline:18px;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:rgba(34,211,238,.42) transparent}
 .vp-grid::-webkit-scrollbar{height:7px}.vp-grid::-webkit-scrollbar-track{background:rgba(148,171,191,.08);border-radius:99px}.vp-grid::-webkit-scrollbar-thumb{background:rgba(34,211,238,.42);border-radius:99px}
-.v-card{flex:0 0 min(86vw,340px);max-width:340px;scroll-snap-align:start;text-align:right;font:inherit;color:inherit;padding:0;position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#0b1927,#07101b);border:1px solid rgba(34,211,238,.24);box-shadow:0 10px 28px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:rgba(34,229,138,.2)}
-@media(min-width:640px){.v-card{flex-basis:320px;max-width:320px}}
-.v-card:hover{transform:translateY(-3px);border-color:rgba(34,229,138,.55);box-shadow:0 16px 38px rgba(0,0,0,.46),0 0 22px rgba(34,229,138,.14)}
+.v-card{flex:0 0 min(82vw,320px);max-width:320px;min-height:100%;scroll-snap-align:center;text-align:right;font:inherit;color:inherit;padding:0;position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(155deg,rgba(19,48,66,.98),#07101b 72%);border:1px solid rgba(34,211,238,.3);box-shadow:0 12px 32px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.06);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;-webkit-tap-highlight-color:rgba(34,229,138,.2)}
+@media(min-width:640px){.v-card{flex-basis:300px;max-width:300px}}
+.v-card:hover{transform:translateY(-4px) scale(1.012);border-color:rgba(34,229,138,.7);box-shadow:0 18px 42px rgba(0,0,0,.48),0 0 26px rgba(34,229,138,.18)}
+.v-card:active{transform:scale(.985)}
+@media(prefers-reduced-motion:reduce){.v-card,.v-play-pill,.v-thumb-overlay{transition:none!important}.vp-grid{scroll-behavior:auto!important}}
 .v-card:focus-visible{outline:3px solid var(--emerald);outline-offset:2px}
 .v-info{padding:14px 14px 12px;display:flex;flex-direction:column;gap:7px;width:100%}
 .v-top-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
@@ -2333,6 +2335,55 @@ document.querySelectorAll('.v-card[data-vid-idx]').forEach((card) => {
     openVideoModal(idx, card);
   });
 });
+
+// Auto-advance the video rail gently; pause for touch, pointer, keyboard, modal, or hidden tab.
+const videoRail = document.querySelector('#video-proof .vp-grid');
+if (videoRail && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const railCards = Array.from(videoRail.querySelectorAll('.v-card[data-vid-idx]'));
+  let railIndex = 0;
+  let railResumeTimer = 0;
+  let railPaused = false;
+  const pauseRail = () => {
+    railPaused = true;
+    window.clearTimeout(railResumeTimer);
+  };
+  const resumeRailSoon = () => {
+    window.clearTimeout(railResumeTimer);
+    railResumeTimer = window.setTimeout(() => { railPaused = false; }, 6500);
+  };
+  const advanceRail = () => {
+    if (railPaused || document.hidden || videoModal.classList.contains('on') ||
+        !railCards.length || !videoRail.isConnected) return;
+    railIndex = (railIndex + 1) % railCards.length;
+    railCards[railIndex].scrollIntoView({
+      behavior: 'smooth',
+      block: 'nearest',
+      inline: 'center'
+    });
+  };
+  videoRail.addEventListener('pointerenter', pauseRail);
+  videoRail.addEventListener('pointerleave', resumeRailSoon);
+  videoRail.addEventListener('pointerdown', pauseRail, {passive:true});
+  videoRail.addEventListener('touchstart', pauseRail, {passive:true});
+  videoRail.addEventListener('touchend', resumeRailSoon, {passive:true});
+  videoRail.addEventListener('wheel', pauseRail, {passive:true});
+  videoRail.addEventListener('focusin', pauseRail);
+  videoRail.addEventListener('focusout', resumeRailSoon);
+  videoRail.addEventListener('scroll', () => {
+    const center = videoRail.getBoundingClientRect().left + videoRail.clientWidth / 2;
+    let nearest = 0, distance = Infinity;
+    railCards.forEach((card, i) => {
+      const r = card.getBoundingClientRect();
+      const d = Math.abs((r.left + r.right) / 2 - center);
+      if (d < distance) { distance = d; nearest = i; }
+    });
+    railIndex = nearest;
+  }, {passive:true});
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && !videoModal.classList.contains('on')) resumeRailSoon();
+  });
+  window.setInterval(advanceRail, 4000);
+}
 
 vmClose.addEventListener('click', closeVideoModal);
 videoModal.addEventListener('click', (e) => {
