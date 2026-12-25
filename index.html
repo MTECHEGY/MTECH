@@ -2336,13 +2336,14 @@ document.querySelectorAll('.v-card[data-vid-idx]').forEach((card) => {
   });
 });
 
-// Auto-advance the video rail gently; pause for touch, pointer, keyboard, modal, or hidden tab.
+// Auto-advance only the horizontal video rail; never scroll the document vertically.
 const videoRail = document.querySelector('#video-proof .vp-grid');
 if (videoRail && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const railCards = Array.from(videoRail.querySelectorAll('.v-card[data-vid-idx]'));
   let railIndex = 0;
   let railResumeTimer = 0;
   let railPaused = false;
+  let railInView = false;
   const pauseRail = () => {
     railPaused = true;
     window.clearTimeout(railResumeTimer);
@@ -2352,15 +2353,24 @@ if (videoRail && !window.matchMedia('(prefers-reduced-motion: reduce)').matches)
     railResumeTimer = window.setTimeout(() => { railPaused = false; }, 6500);
   };
   const advanceRail = () => {
-    if (railPaused || document.hidden || videoModal.classList.contains('on') ||
+    if (railPaused || !railInView || document.hidden || videoModal.classList.contains('on') ||
         !railCards.length || !videoRail.isConnected) return;
     railIndex = (railIndex + 1) % railCards.length;
-    railCards[railIndex].scrollIntoView({
-      behavior: 'smooth',
-      block: 'nearest',
-      inline: 'center'
-    });
+    const railRect = videoRail.getBoundingClientRect();
+    const cardRect = railCards[railIndex].getBoundingClientRect();
+    const delta = (cardRect.left + cardRect.right) / 2 -
+                  (railRect.left + railRect.right) / 2;
+    // scrollBy acts on this overflow container only; unlike scrollIntoView it cannot move the page.
+    videoRail.scrollBy({ left: delta, top: 0, behavior: 'smooth' });
   };
+  if ('IntersectionObserver' in window) {
+    const railObserver = new IntersectionObserver((entries) => {
+      railInView = entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= 0.25);
+    }, { threshold: [0, 0.25, 0.5] });
+    railObserver.observe(videoRail);
+  } else {
+    railInView = true;
+  }
   videoRail.addEventListener('pointerenter', pauseRail);
   videoRail.addEventListener('pointerleave', resumeRailSoon);
   videoRail.addEventListener('pointerdown', pauseRail, {passive:true});
@@ -2380,7 +2390,8 @@ if (videoRail && !window.matchMedia('(prefers-reduced-motion: reduce)').matches)
     railIndex = nearest;
   }, {passive:true});
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && !videoModal.classList.contains('on')) resumeRailSoon();
+    if (document.hidden) pauseRail();
+    else if (!videoModal.classList.contains('on')) resumeRailSoon();
   });
   window.setInterval(advanceRail, 4000);
 }
