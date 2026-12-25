@@ -17,3 +17,4 @@ https://mtechegy.github.io/MTECH/videos/paint-zinc/
 https://mtechegy.github.io/MTECH/videos/ai-report/
 https://mtechegy.github.io/MTECH/videos/tpms/
 https://mtechegy.github.io/MTECH/videos/battery-drain/
+https://mtechegy.github.io/MTECH/videos/whatsapp-ai-car-diagnostics/

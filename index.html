@@ -45,105 +45,107 @@ window.addEventListener("pageshow", function (event) {
 <meta name="twitter:image:alt" content="M-Tech سيارات مصر — فحص وبرمجة السيارات بالمحلة الكبرى">
 <link rel="preload" as="image" href="images/banner-mobile-top.webp" media="(max-width: 480px)">
 <link rel="preload" as="image" href="images/banner-desktop.webp" media="(min-width: 481px)">
+<link rel="preload" as="font" type="font/woff2" href="fonts/Cairo-arabic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/Cairo-latin.woff2" crossorigin>
 <style>
 /* Cairo (self-hosted, files in fonts/) */
-/* Cairo (Google Fonts, OFL) — self-hosted subsets */
 @font-face{font-family:'Cairo';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Cairo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Cairo-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Cairo-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/Cairo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/Cairo-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/Cairo-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/Cairo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/Cairo-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/Cairo-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:900;font-display:swap;src:url(fonts/Cairo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:900;font-display:swap;src:url(fonts/Cairo-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Cairo';font-style:normal;font-weight:900;font-display:swap;src:url(fonts/Cairo-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 
 /* Site styles (css/styles.css inlined) */
 
 
 /* ---- 1) Tokens & base ---- */
-:root {--bg:#060d14;--bg2:#0b1620;--bg3:#102130;--line:#1b344a;--emerald:#22e58a;--cyan:#22d3ee;--cyan-soft:#38bdf8;--tx:#f0f7fc;--mu:#94abbf;--wa:#16a34a;--fb:#1877f2;--glow-emerald:0 0 24px rgba(34,229,138,.22), 0 8px 32px rgba(0,0,0,.45);--glow-cyan:0 0 20px rgba(34,211,238,.18)}
+:root {--bg:#050b11;--bg2:#0a141f;--bg3:#0f1f2e;--line:rgba(148,171,191,.16);--line-strong:rgba(34,211,238,.28);--emerald:#22e58a;--cyan:#22d3ee;--cyan-soft:#38bdf8;--tx:#f1f6fa;--mu:#96adbf;--wa:#16a34a;--fb:#1877f2;--ease:cubic-bezier(0.16,1,0.3,1);--glow-emerald:0 10px 28px rgba(22,163,74,.28),0 2px 8px rgba(0,0,0,.35);--glow-cyan:0 0 22px rgba(34,211,238,.14)}
 * {box-sizing:border-box}
 html {scroll-behavior:auto;overflow-x:clip;scroll-padding-top:calc(74px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
-body {margin:0;background-color:var(--bg);color:var(--tx);font-family:'Cairo',Tahoma,Arial,sans-serif;font-size:16px;line-height:1.75;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-overflow-scrolling:touch;overscroll-behavior-y:auto}
+body {margin:0;background-color:var(--bg);color:var(--tx);font-family:'Cairo',Tahoma,Arial,sans-serif;font-size:16px;line-height:1.72;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-webkit-overflow-scrolling:touch;overscroll-behavior-y:auto}
 body.modal-open {overflow:hidden}
 a {color:inherit;text-decoration:none}
 .tabular-nums {font-variant-numeric:tabular-nums}
-.w {max-width:1120px;margin:0 auto;padding:0 18px}
+.w {max-width:1160px;margin:0 auto;padding:0 20px}
 
-/* ---- 1b) Luxury polish ---- */
+/* ---- 1b) Surface & typography polish ---- */
 section{position:relative}#video-proof,#zinc-check,#used-check,#services-carousel,#testimonials,#faq,#contact-info{content-visibility:auto;contain-intrinsic-size:auto 480px}
 h1,h2{letter-spacing:-.015em;text-wrap:balance}
-.eyebrow{letter-spacing:.08em;text-transform:uppercase}
-.btn{transition:transform .18s, box-shadow .18s, border-color .18s, background .18s}
-.btn:active{transform:scale(.98)}
+.eyebrow{letter-spacing:.03em;text-transform:none}
+.btn{transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease),background-color .18s var(--ease),filter .16s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.985)}
 .btn.wa{box-shadow:var(--glow-emerald)}
-.btn.line:hover{border-color:rgba(34,211,238,.45);box-shadow:var(--glow-cyan)}
+.btn.line:hover{border-color:rgba(34,229,138,.45);box-shadow:var(--glow-cyan)}
 
 /* ---- 2) Header ---- */
-.site-header {position:sticky;top:0;z-index:30;background:rgba(6,13,20,0.88);backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15);border-bottom:1px solid rgba(34,211,238,0.2);box-shadow:0 8px 32px rgba(0,0,0,.35);transform:translateZ(0)}
-.bar {display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1240px;margin:0 auto;padding:8px 14px;min-height:54px}
+.site-header {position:sticky;top:0;z-index:30;background:rgba(5,11,17,0.86);backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blur(12px) saturate(1.1);border-bottom:1px solid rgba(148,171,191,0.14);box-shadow:0 6px 28px rgba(0,0,0,.32)}
+.bar {display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1240px;margin:0 auto;padding:8px 14px;min-height:56px}
 @media (min-width:640px) {
-  .bar {padding:10px 18px;gap:12px}
+  .bar {padding:10px 20px;gap:16px}
 }
-.brand {font-weight:800;font-size:1.08rem;letter-spacing:-0.01em;white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;min-height:44px}
+.brand {font-weight:900;font-size:1.08rem;letter-spacing:-0.02em;white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;min-height:42px}
 @media (min-width:640px) {
-  .brand {font-size:1.2rem}
+  .brand {font-size:1.22rem}
 }
-.brand b {color:var(--cyan)}
+.brand b {color:var(--emerald)}
 .brand-latin {direction:ltr;unicode-bidi:isolate;display:inline-flex;align-items:baseline;margin-inline-end:6px}
 .bidi-ltr {direction:ltr;unicode-bidi:isolate;display:inline-block}
-.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(11,22,32,.9);border:1px solid rgba(34,211,238,.22);backdrop-filter:blur(8px)}
-.lang-switch button{min-width:38px;min-height:30px;padding:4px 8px;border-radius:999px;border:0;background:transparent;color:var(--mu);font:800 .78rem 'Cairo',sans-serif;cursor:pointer;transition:all .18s}
-.lang-switch button.on{background:linear-gradient(135deg, var(--emerald), var(--cyan));color:#03150d;box-shadow:0 2px 12px rgba(34,229,138,.35)}
-.navlinks {display:none;align-items:center;gap:2px;font-size:0.84rem;font-weight:700;color:#cde0f0;min-width:0}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(15,31,46,.85);border:1px solid var(--line)}
+.lang-switch button{min-width:36px;min-height:28px;padding:3px 8px;border-radius:999px;border:0;background:transparent;color:var(--mu);font:800 .75rem 'Cairo',sans-serif;cursor:pointer;transition:color .16s var(--ease),background-color .16s var(--ease)}
+.lang-switch button.on{background:var(--emerald);color:#03150d}
+.navlinks {display:none;align-items:center;gap:4px;font-size:0.86rem;font-weight:700;color:#c9dbe9;min-width:0}
 @media (min-width:1024px) {
   .navlinks {display:flex}
 }
-.navlinks a,.navlinks button {background:transparent;border:0;color:inherit;font:inherit;cursor:pointer;white-space:nowrap;padding:6px 8px;min-height:42px;display:inline-flex;align-items:center;border-radius:8px;transition:color 0.15s ease,background-color 0.15s ease}
-.navlinks a:hover,.navlinks button:hover {color:var(--emerald);background:rgba(34,229,138,0.06)}
-.bar-actions {display:flex;align-items:center;gap:6px;flex-shrink:0}
-#topCall.call-stack{flex-direction:column;gap:1px;line-height:1;padding:6px 12px;min-height:42px;align-items:center;justify-content:center}
-#topCall.call-stack .call-lbl{font:700 .72rem 'Cairo',sans-serif;opacity:.92;letter-spacing:.02em}
-#topCall.call-stack .call-num{font:900 .88rem/1 'Cairo',sans-serif;direction:ltr;unicode-bidi:isolate;letter-spacing:.01em}
+.navlinks a,.navlinks button {position:relative;background:transparent;border:0;color:inherit;font:inherit;cursor:pointer;white-space:nowrap;padding:6px 10px;min-height:40px;display:inline-flex;align-items:center;border-radius:8px;transition:color 0.16s var(--ease)}
+.navlinks a::after,.navlinks button::after{content:"";position:absolute;inset-inline:10px;bottom:5px;height:1.5px;border-radius:2px;background:var(--emerald);transform:scaleX(0);transition:transform .2s var(--ease)}
+.navlinks a:hover,.navlinks button:hover {color:#fff}
+.navlinks a:hover::after,.navlinks button:hover::after{transform:scaleX(1)}
+.bar-actions {display:flex;align-items:center;gap:8px;flex-shrink:0}
+#topCall.call-stack{flex-direction:column;gap:1px;line-height:1;padding:6px 13px;min-height:40px;align-items:center;justify-content:center}
+#topCall.call-stack .call-lbl{font:700 .7rem 'Cairo',sans-serif;opacity:.88;letter-spacing:.02em}
+#topCall.call-stack .call-num{font:900 .86rem/1 'Cairo',sans-serif;direction:ltr;unicode-bidi:isolate;letter-spacing:.01em;font-variant-numeric:tabular-nums}
 @media(max-width:1023px){
-  #topCall.call-stack .call-num{font-size:.80rem}
-  #topCall.call-stack{padding:5px 9px}
+  #topCall.call-stack .call-num{font-size:.8rem}
+  #topCall.call-stack{padding:5px 10px}
 }
 @media(max-width:380px){
   .brand{font-size:.92rem}
   #topCall.call-stack{padding:4px 8px}
   .bar{gap:5px;padding:6px 8px}
 }
-.btn {display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border-radius:12px;font-weight:800;font-size:0.95rem;border:1.5px solid transparent;cursor:pointer;font-family:inherit;white-space:nowrap;min-height:46px;transition:transform 0.14s ease,filter 0.15s ease,border-color 0.15s ease,background-color 0.15s ease,box-shadow 0.15s ease}
-.btn:hover {filter:brightness(1.06)}
-.btn:active,.chip-btn:active,.arr-btn:active,.svc-card:active,.dlg-item:active {transform:translateY(1px)}
-.btn.red {background:linear-gradient(135deg,#22e58a,#14c975);color:#03150d;min-height:40px;padding:6px 14px;font-size:0.88rem;border-radius:10px;box-shadow:0 4px 18px rgba(34,229,138,0.34)}
-.btn.red.lg {min-height:46px;padding:10px 20px;font-size:0.95rem;border-radius:12px}
+.btn {display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border-radius:11px;font-weight:800;font-size:0.94rem;border:1px solid transparent;cursor:pointer;font-family:inherit;white-space:nowrap;min-height:46px}
+.btn:hover {filter:brightness(1.05)}
+.btn:active,.chip-btn:active,.arr-btn:active,.svc-card:active,.dlg-item:active {transform:scale(0.985)}
+.btn.red {background:linear-gradient(135deg,#22e58a,#16c97a);color:#03150d;min-height:40px;padding:6px 14px;font-size:0.88rem;border-radius:10px;box-shadow:0 4px 16px rgba(34,229,138,0.28)}
+.btn.red.lg {min-height:46px;padding:10px 20px;font-size:0.95rem;border-radius:11px}
 @media (max-width:480px) {
   .btn.red:not(.lg) {min-height:38px;padding:5px 11px;font-size:0.82rem}
 }
-.btn.wa {background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(22,163,74,0.28)}
-.btn.fb {background:var(--fb);color:#fff}
-.btn.line {border-color:var(--line);color:var(--tx);background:rgba(11,22,32,0.72)}
-.btn.line:hover {border-color:var(--cyan);background:rgba(16,33,48,0.94)}
-.btn.desk-all {display:none;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--tx);font-size:0.86rem}
-.btn.desk-all:hover {border-color:var(--emerald);color:var(--emerald)}
+.btn.wa {background:#16a34a;color:#fff}
+.btn.wa:hover {background:#19b452}
+.btn.fb {background:rgba(24,119,242,.14);color:#8cc0ff;border-color:rgba(24,119,242,.38)}
+.btn.fb:hover {background:rgba(24,119,242,.24);border-color:rgba(24,119,242,.62);color:#fff}
+.btn.line {border-color:var(--line);color:var(--tx);background:rgba(10,20,31,0.78)}
+.btn.line:hover {border-color:rgba(34,229,138,.42);background:rgba(15,31,46,0.92)}
+.btn.desk-all {display:none;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(10,20,31,.82);color:var(--tx);font-size:0.85rem}
+.btn.desk-all:hover {border-color:rgba(34,229,138,.45);color:var(--emerald)}
 @media (min-width:481px) {
   .btn.desk-all {display:inline-flex}
 }
 
 /* ---- 3) Mobile quick nav ---- */
-.mob-subnav {display:flex;align-items:center;gap:8px;overflow-x:auto;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:none;padding:8px 14px;background:#08121b;border-bottom:1px solid rgba(34,211,238,0.22)}
+.mob-subnav {display:flex;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:none;padding:7px 14px;background:#071019;border-bottom:1px solid var(--line);mask-image:linear-gradient(90deg,transparent 0%,#000 14px,#000 calc(100% - 14px),transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 14px,#000 calc(100% - 14px),transparent 100%)}
 .mob-subnav::-webkit-scrollbar {display:none}
 @media (min-width:1024px) {
   .mob-subnav {display:none}
 }
-.mob-subnav a,.mob-subnav button {flex:0 0 auto;min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid rgba(34,211,238,0.28);background:rgba(14,29,43,0.8);color:#d5e6f5;font:700 0.82rem/1.3 'Cairo',sans-serif;display:inline-flex;align-items:center;white-space:nowrap;cursor:pointer}
-.mob-subnav button.accent {border-color:rgba(34,229,138,0.62);color:var(--emerald);background:rgba(34,229,138,0.08)}
+.mob-subnav a,.mob-subnav button {flex:0 0 auto;min-height:38px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(15,31,46,0.72);color:#d5e6f5;font:700 0.8rem/1.3 'Cairo',sans-serif;display:inline-flex;align-items:center;white-space:nowrap;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease)}
+.mob-subnav button.accent {border-color:rgba(34,229,138,0.48);color:var(--emerald);background:rgba(34,229,138,0.08)}
 
 /* ---- 4) Floating dock (zero collision with booking bar) ---- */
 .social-fab {position:fixed;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;direction:ltr;flex-direction:row;align-items:center;gap:6px;transform:translateZ(0);transition:bottom 0.26s cubic-bezier(0.22,1,0.36,1),opacity 0.2s ease,transform 0.2s ease}
@@ -190,8 +192,8 @@ body.modal-open .booking-bar {opacity:0 !important;pointer-events:none !importan
 .ai-eval-card img {display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .ai-eval-badge {position:absolute;left:4.5%;bottom:5.5%;pointer-events:none;display:inline-flex;align-items:center;gap:5px;direction:ltr;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,rgba(4,28,20,0.95),rgba(6,44,30,0.95));border:1.5px solid #22e58a;box-shadow:0 0 14px rgba(34,229,138,0.52),inset 0 0 8px rgba(34,229,138,0.22);color:#3ef09c;font-family:'Cairo',Tahoma,Arial,sans-serif;font-size:12px;font-weight:900;letter-spacing:0.06em;line-height:1.2;white-space:nowrap}
 .ai-eval-badge-dot {position:relative;width:7px;height:7px;border-radius:50%;background:#22e58a;box-shadow:0 0 8px #22e58a;flex-shrink:0}
-.ai-eval-badge-dot::after {content:"";position:absolute;inset:-2px;border-radius:50%;border:1.5px solid #22e58a;will-change:transform,opacity;animation:ai-ring-pulse 1.8s cubic-bezier(0.22,1,0.36,1) infinite}
-.ai-eval-badge-icon {width:14px;height:14px;flex-shrink:0;color:#3ef09c;filter:drop-shadow(0 0 4px rgba(34,229,138,0.78));will-change:transform;animation:ai-spark-spin 2.6s ease-in-out infinite}
+.ai-eval-badge-dot::after {content:"";position:absolute;inset:-2px;border-radius:50%;border:1.5px solid #22e58a;animation:ai-ring-pulse 2.2s cubic-bezier(0.22,1,0.36,1) infinite}
+.ai-eval-badge-icon {width:14px;height:14px;flex-shrink:0;color:#3ef09c}
 .ai-eval-card:hover {border-color:var(--emerald);box-shadow:0 18px 40px rgba(0,8,14,0.9),0 0 26px rgba(34,229,138,0.48);transform:rotate(-1.8deg) scale(1.02)}
 .ai-eval-d {left:70.5%;top:13.5%;width:26.1%;aspect-ratio:1200 / 896}
 .ai-eval-m {left:67.2%;top:44.4%;width:31.2%;aspect-ratio:1200 / 896;border-radius:8px;transform:rotate(-2deg)}
@@ -202,42 +204,46 @@ body.modal-open .booking-bar {opacity:0 !important;pointer-events:none !importan
 
 /* ---- 6) Mobile circular carousel ---- */
 .car-wrap {position:relative}
-.car {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;will-change:scroll-position;direction:ltr}
+.car {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;direction:ltr}
 .car::-webkit-scrollbar {display:none}
-.car-controls {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 12px;background:#071019;border-block:1px solid rgba(34,211,238,0.24)}
-.car-arrow {width:44px;height:44px;border-radius:12px;border:1px solid transparent;background:linear-gradient(180deg,#0d1f30,#08131e) padding-box,linear-gradient(135deg,#2563eb,#06b6d4,#22e58a) border-box;color:var(--tx);font:800 20px/1 'Cairo',sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:filter 0.15s ease,box-shadow 0.15s ease}
-.car-arrow:hover {color:var(--emerald);box-shadow:0 0 14px rgba(34,229,138,0.28)}
+.car-controls {position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 12px;background:#071019;border-block:1px solid var(--line);overflow:hidden}
+.car-controls::after {content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--emerald));transform-origin:right center;transform:scaleX(0);opacity:0;pointer-events:none;transition:opacity .2s var(--ease)}
+html[dir="ltr"] .car-controls::after {transform-origin:left center;background:linear-gradient(90deg,var(--emerald),var(--cyan))}
+.car-wrap.is-progressing .car-controls::after {opacity:0.95;animation:car-progress 5s linear forwards}
+@keyframes car-progress {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.car-arrow {width:42px;height:42px;border-radius:10px;border:1px solid var(--line-strong);background:rgba(10,20,31,.92);color:var(--tx);font:800 20px/1 'Cairo',sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:border-color .16s var(--ease),color .16s var(--ease)}
+.car-arrow:hover {color:var(--emerald);border-color:rgba(34,229,138,.55)}
 .dots {display:flex;align-items:center;gap:2px}
-.dots button {min-width:34px;min-height:44px;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
-.dots button::after {content:"";width:9px;height:9px;border-radius:50%;background:#617a91;transition:background-color 0.2s,transform 0.2s,box-shadow 0.2s}
-.dots button.on::after {background:var(--emerald);transform:scale(1.3);box-shadow:0 0 8px rgba(34,229,138,0.7)}
-.sl {flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;position:relative;container-type:inline-size;direction:rtl;transform:translateZ(0);contain:layout style;aspect-ratio:941/478;min-height:0}
-.frm {position:absolute;inset:3.5% 0.9% 0;border:1.5px solid transparent;border-radius:3.5cqw;background:radial-gradient(circle at 50% 0%,rgba(34,229,138,0.13),transparent 55%) padding-box,linear-gradient(180deg,#0b1826,#060e16) padding-box,linear-gradient(135deg,#2563eb 0%,#06b6d4 35%,#22e58a 68%,#1d4ed8 100%) border-box;box-shadow:inset 0 0 2.5cqw rgba(6,182,212,0.16),0 0 1.8cqw rgba(34,229,138,0.14)}
-.ttl {position:absolute;inset:3.5% 2cqw auto;height:13%;display:flex;align-items:center;justify-content:center;gap:2.2cqw;font-weight:800;font-size:4.35cqw;white-space:nowrap;color:#f0f7fc;text-shadow:0 0 1.6cqw rgba(34,229,138,0.28);z-index:1}
+.dots button {min-width:34px;min-height:42px;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.dots button::after {content:"";width:8px;height:8px;border-radius:50%;background:#4a6177;transition:background-color 0.2s,transform 0.2s}
+.dots button.on::after {background:var(--emerald);transform:scale(1.28)}
+.sl {flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;position:relative;container-type:inline-size;direction:rtl;contain:layout style;aspect-ratio:941/478;min-height:0}
+.frm {position:absolute;inset:3.5% 0.9% 0;border:1px solid rgba(34,211,238,0.28);border-radius:3.5cqw;background:radial-gradient(circle at 50% 0%,rgba(34,229,138,0.1),transparent 55%),linear-gradient(180deg,#0b1826,#060e16)}
+.ttl {position:absolute;inset:3.5% 2cqw auto;height:13%;display:flex;align-items:center;justify-content:center;gap:2.2cqw;font-weight:800;font-size:4.35cqw;white-space:nowrap;color:#f0f7fc;z-index:1}
 .ttl-bars {display:inline-flex;align-items:center;gap:1.1cqw;flex-shrink:0}
-.ttl-bars i {display:block;width:1.35cqw;height:3.6cqw;border-radius:0.35cqw;transform:skewX(-24deg);background:linear-gradient(180deg,#22e58a 0%,#06b6d4 52%,#2563eb 100%);box-shadow:0 0 1cqw rgba(34,229,138,0.35)}
-.ttl-bars i:nth-child(2) {background:linear-gradient(180deg,#06b6d4 0%,#22e58a 55%,#1d4ed8 100%)}
-.ttl-bars i:nth-child(3) {background:linear-gradient(180deg,#2563eb 0%,#06b6d4 48%,#22e58a 100%)}
+.ttl-bars i {display:block;width:1.35cqw;height:3.6cqw;border-radius:0.35cqw;transform:skewX(-24deg);background:linear-gradient(180deg,#22e58a 0%,#06b6d4 100%)}
+.ttl-bars i:nth-child(2) {background:linear-gradient(180deg,#06b6d4 0%,#22e58a 100%)}
+.ttl-bars i:nth-child(3) {background:linear-gradient(180deg,#22e58a 0%,#38bdf8 100%)}
 .g6 {position:absolute;inset:17.5% 2.3% 2.3%;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:2.1cqw}
 .g16 {position:absolute;inset:17.5% 2.3% 2.8%;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:1.3cqw 1.5cqw}
 .g12 {position:absolute;inset:17.5% 2.3% 2.8%;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:1.4cqw 1.8cqw}
-.cd,.ch {font:inherit;color:#f0f7fc;cursor:pointer;border:1.5px solid transparent;background:linear-gradient(180deg,#0d1f31,#071320) padding-box,linear-gradient(135deg,#2563eb 0%,#0891b2 40%,#22e58a 75%,#1d4ed8 100%) border-box;box-shadow:inset 0 0 1.4cqw rgba(6,182,212,0.15);-webkit-tap-highlight-color:transparent;transition:box-shadow 0.16s ease,filter 0.16s ease}
+.cd,.ch {font:inherit;color:#f0f7fc;cursor:pointer;border:1px solid rgba(148,171,191,0.22);background:linear-gradient(180deg,#0e1e2e,#08131f);-webkit-tap-highlight-color:transparent;transition:border-color 0.16s var(--ease),background-color 0.16s var(--ease)}
 .cd {overflow:hidden;border-radius:3cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2cqw;padding:1.5cqw;min-height:0}
 @keyframes card-icon-float {
   0%,100% {transform:translate3d(0,0,0) scale(1)}
   50% {transform:translate3d(0,-2.5px,0) scale(1.03)}
 }
-.cd img {height:42%;width:auto;max-width:88%;object-fit:contain;display:block;mix-blend-mode:lighten;filter:brightness(0.92) contrast(1.24);-webkit-mask-image:radial-gradient(ellipse 92% 88% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 92% 88% at 50% 50%,#000 62%,transparent 100%);will-change:transform;animation:card-icon-float 3.4s ease-in-out infinite}
-.cd:nth-child(2) img {animation-delay:0.45s}
-.cd:nth-child(3) img {animation-delay:0.9s}
-.cd:nth-child(4) img {animation-delay:1.35s}
-.cd:nth-child(5) img {animation-delay:1.8s}
-.cd:nth-child(6) img {animation-delay:2.25s}
 @keyframes pulse {
   0% {transform:scale(1)}
   50% {transform:scale(1.08)}
   100% {transform:scale(1)}
 }
+.cd img {height:42%;width:auto;max-width:88%;object-fit:contain;display:block;mix-blend-mode:lighten;filter:brightness(0.95) contrast(1.18);-webkit-mask-image:radial-gradient(ellipse 92% 88% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 92% 88% at 50% 50%,#000 62%,transparent 100%);will-change:transform;transform-origin:center center;animation:card-icon-float 3.4s ease-in-out infinite;transition:scale .2s var(--ease)}
+.cd:nth-child(2) img {animation-delay:0.45s}
+.cd:nth-child(3) img {animation-delay:0.9s}
+.cd:nth-child(4) img {animation-delay:1.35s}
+.cd:nth-child(5) img {animation-delay:1.8s}
+.cd:nth-child(6) img {animation-delay:2.25s}
 .cd img.animated-icon,.animated-icon {animation:pulse 2s infinite ease-in-out;transform-origin:center center;will-change:transform}
 .cd:nth-child(1) img.animated-icon {animation-delay:0s}
 .cd:nth-child(2) img.animated-icon {animation-delay:0.3s}
@@ -245,32 +251,33 @@ body.modal-open .booking-bar {opacity:0 !important;pointer-events:none !importan
 .cd:nth-child(4) img.animated-icon {animation-delay:0.9s}
 .cd:nth-child(5) img.animated-icon {animation-delay:1.2s}
 .cd:nth-child(6) img.animated-icon {animation-delay:1.5s}
+.cd:hover img {scale:1.06}
 .cd span {font-size:2.8cqw;font-weight:700;line-height:1.3;text-align:center}
 .ch {border-radius:2cqw;font-size:2.75cqw;font-weight:700;line-height:1.2;padding:0 0.9cqw;min-height:0;display:flex;align-items:center;justify-content:center;text-align:center}
-.cd:hover,.ch:hover {background:linear-gradient(180deg,#10273b,#091928) padding-box,linear-gradient(135deg,#22e58a 0%,#22d3ee 50%,#3b82f6 100%) border-box;box-shadow:0 0 1.8cqw rgba(34,229,138,0.35)}
+.cd:hover,.ch:hover {background:linear-gradient(180deg,#12293e,#0a1927);border-color:rgba(34,229,138,0.55)}
 
 /* ---- 7) Hero & section headings ---- */
-.hero {position:relative;padding:40px 0 44px;background:radial-gradient(ellipse 75% 50% at 50% 0%,rgba(34,229,138,0.13),rgba(34,211,238,0.08) 45%,transparent 72%),linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid rgba(34,211,238,0.2)}
+.hero {position:relative;padding:44px 0 48px;background:radial-gradient(ellipse 72% 48% at 50% 0%,rgba(34,229,138,0.10),rgba(34,211,238,0.05) 45%,transparent 72%),linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--line)}
 @media (min-width:760px) {
-  .hero {padding:56px 0 54px}
+  .hero {padding:60px 0 58px}
 }
-.hero-eyebrow {display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;font-size:0.85rem;font-weight:800;color:var(--cyan);letter-spacing:0.01em}
-.hero h1 {font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.38;margin:0 0 16px;font-weight:900;text-wrap:balance;max-width:24ch}
+.hero-eyebrow {display:inline-flex;align-items:center;gap:8px;margin-bottom:12px;font-size:0.84rem;font-weight:800;color:var(--cyan);letter-spacing:0.01em}
+.hero h1 {font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.36;margin:0 0 16px;font-weight:900;text-wrap:balance;max-width:24ch}
 .hero h1 em {font-style:normal;color:var(--emerald)}
-.lead {font-size:1.08rem;color:#c2d6e8;max-width:42em;margin:0 0 26px;line-height:1.8}
+.lead {font-size:1.06rem;color:#c2d6e8;max-width:44em;margin:0 0 24px;line-height:1.78}
 .cta {display:flex;flex-wrap:wrap;gap:10px}
-.types {display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:24px;font-size:0.92rem}
-.types button,.types .hours-note {min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:10px;background:rgba(12,25,38,0.85);color:#cde0f0;font:700 0.92rem/1.4 'Cairo',sans-serif;display:inline-flex;align-items:center}
-.types button {cursor:pointer;transition:border-color 0.15s ease,color 0.15s ease,background-color 0.15s ease}
-.types button:hover {border-color:var(--emerald);color:var(--emerald);background:var(--bg3)}
-.types .hours-note {border-color:rgba(34,211,238,0.36);color:var(--cyan-soft)}
-section {padding:56px 0}
+.types {display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;font-size:0.9rem}
+.types button,.types .hours-note {min-height:42px;padding:6px 14px;border:1px solid var(--line);border-radius:10px;background:rgba(10,20,31,0.82);color:#cde0f0;font:700 0.9rem/1.4 'Cairo',sans-serif;display:inline-flex;align-items:center}
+.types button {cursor:pointer;transition:border-color 0.16s var(--ease),color 0.16s var(--ease),background-color 0.16s var(--ease)}
+.types button:hover {border-color:rgba(34,229,138,.48);color:var(--emerald);background:var(--bg3)}
+.types .hours-note {border-color:rgba(34,211,238,0.28);color:var(--cyan-soft)}
+section {padding:52px 0}
 section[id] {scroll-margin-top:calc(76px + env(safe-area-inset-top,0px))}
 .eyebrow {display:block;margin-bottom:6px;font-size:0.82rem;font-weight:800;color:var(--emerald)}
-h2 {font-size:clamp(1.45rem,3.6vw,2.15rem);line-height:1.38;margin:0 0 12px;font-weight:800;text-wrap:balance}
-.muted-p {margin:0 0 22px;color:var(--mu);max-width:46em}
+h2 {font-size:clamp(1.45rem,3.6vw,2.1rem);line-height:1.36;margin:0 0 12px;font-weight:800;text-wrap:balance}
+.muted-p {margin:0 0 22px;color:var(--mu);max-width:48em}
 .muted-p.tight {margin-bottom:0}
-.zinc-band {background:radial-gradient(ellipse 65% 45% at 50% 0%,rgba(34,211,238,0.08),transparent 70%),linear-gradient(180deg,#09131d,#071018);border-block:1px solid var(--line)}
+.zinc-band {background:radial-gradient(ellipse 65% 42% at 50% 0%,rgba(34,211,238,0.06),transparent 70%),linear-gradient(180deg,#08121c,#060e16);border-block:1px solid var(--line)}
 .split {display:grid;gap:32px;align-items:center}
 @media (min-width:820px) {
   .split {grid-template-columns:1.15fr 1fr;gap:44px}
@@ -297,45 +304,42 @@ h2 {font-size:clamp(1.45rem,3.6vw,2.15rem);line-height:1.38;margin:0 0 12px;font
 @media (min-width:980px) {
   .list-num {grid-template-columns:repeat(4,1fr)}
 }
-.list-num li {display:flex;border:1px solid transparent;border-radius:14px;background:linear-gradient(180deg,rgba(11,24,37,0.96),rgba(7,15,24,0.98)) padding-box,linear-gradient(135deg,rgba(37,99,235,0.72),rgba(6,182,212,0.65),rgba(34,229,138,0.52)) border-box;transition:box-shadow 0.16s ease,filter 0.16s ease}
-.step-card-inner,.step-card-btn {display:flex;align-items:flex-start;gap:12px;padding:16px;width:100%;text-align:right;font:inherit;color:inherit;background:transparent;border:0;border-radius:14px}
+.list-num li {display:flex;border:1px solid var(--line);border-radius:14px;background:var(--bg2);transition:border-color 0.18s var(--ease),background-color 0.18s var(--ease),transform 0.18s var(--ease)}
+.list-num li:hover {border-color:rgba(34,211,238,0.36);background:var(--bg3);transform:translateY(-2px)}
+.step-card-inner,.step-card-btn {display:flex;align-items:flex-start;gap:12px;padding:18px;width:100%;text-align:right;font:inherit;color:inherit;background:transparent;border:0;border-radius:14px}
 .step-card-btn {cursor:pointer;min-height:44px}
-.list-num li.is-action {background:linear-gradient(180deg,rgba(11,34,29,0.95),rgba(7,22,22,0.98)) padding-box,linear-gradient(135deg,#22e58a 0%,#06b6d4 55%,#2563eb 100%) border-box;box-shadow:0 0 22px rgba(34,229,138,0.18)}
-.list-num li.is-action:hover {box-shadow:0 0 28px rgba(34,229,138,0.34);filter:brightness(1.06)}
-.num-badge {flex-shrink:0;width:28px;height:28px;margin-top:2px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:var(--bg);border:1px solid rgba(34,211,238,0.48);color:var(--cyan);font-size:0.78rem;font-weight:800}
-.list-num li.is-action .num-badge {border-color:rgba(34,229,138,0.75);color:var(--emerald)}
+.list-num li.is-action {border-color:rgba(34,229,138,0.42);background:linear-gradient(160deg,rgba(14,40,34,0.85),var(--bg2))}
+.list-num li.is-action:hover {border-color:var(--emerald);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.num-badge {flex-shrink:0;width:28px;height:28px;margin-top:2px;display:flex;align-items:center;justify-content:center;border-radius:7px;background:rgba(5,11,17,.75);border:1px solid var(--line);color:var(--cyan);font-size:0.76rem;font-weight:800}
+.list-num li.is-action .num-badge {border-color:rgba(34,229,138,0.48);color:var(--emerald)}
 .step-action-hint {display:block;margin-top:4px;font-size:0.82rem;font-weight:800;color:var(--emerald)}
 
 /* ---- 10) Services carousel & grid ---- */
 .svc-head {display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px}
 .svc-actions {display:flex;flex-wrap:wrap;gap:8px}
-.chip-btn {min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:700 0.88rem/1.4 'Cairo',sans-serif;cursor:pointer;transition:border-color 0.15s ease,background-color 0.15s ease,box-shadow 0.15s ease}
-.chip-btn.gold {color:var(--emerald);border-color:rgba(34,229,138,0.45)}
-.chip-btn:hover {border-color:var(--cyan);background:var(--bg3)}
-.chip-btn.gold:hover {border-color:var(--emerald)}
-.svc-bar {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 12px;font-size:0.9rem;color:var(--mu)}
+.chip-btn {min-height:42px;padding:8px 15px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--tx);font:700 0.86rem/1.4 'Cairo',sans-serif;cursor:pointer;transition:border-color 0.16s var(--ease),background-color 0.16s var(--ease),color 0.16s var(--ease)}
+.chip-btn.gold {color:var(--emerald);border-color:rgba(34,229,138,0.36);background:rgba(34,229,138,0.06)}
+.chip-btn:hover {border-color:rgba(34,211,238,0.48);background:var(--bg3)}
+.chip-btn.gold:hover {border-color:var(--emerald);background:rgba(34,229,138,0.12)}
+.svc-bar {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 12px;font-size:0.88rem;color:var(--mu)}
 .svc-arrows {display:flex;align-items:center;gap:8px}
-.arr-btn {width:44px;height:44px;border-radius:10px;border:1px solid transparent;background:linear-gradient(180deg,#0b1927,#060e16) padding-box,linear-gradient(135deg,#2563eb,#06b6d4,#22e58a) border-box;color:var(--tx);font:800 20px/1 'Cairo',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:color 0.15s ease,box-shadow 0.15s ease}
-.arr-btn:hover {color:var(--emerald);box-shadow:0 0 12px rgba(34,229,138,0.28)}
-.svc-count {min-width:56px;text-align:center;font-size:0.88rem;font-weight:800;color:var(--emerald)}
-.svc-track {display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;will-change:scroll-position;scrollbar-width:none;direction:ltr}
+.arr-btn {width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--tx);font:800 20px/1 'Cairo',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:color 0.16s var(--ease),border-color 0.16s var(--ease),background-color 0.16s var(--ease)}
+.arr-btn:hover {color:var(--emerald);border-color:rgba(34,229,138,0.5);background:var(--bg3)}
+.svc-count {min-width:56px;text-align:center;font-size:0.86rem;font-weight:800;color:var(--emerald)}
+.svc-track {display:flex;gap:14px;overflow-x:auto;padding:6px 2px 12px;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:none;direction:ltr}
 .svc-track::-webkit-scrollbar {display:none}
-.svc-card {flex:0 0 264px;scroll-snap-align:center;direction:rtl;text-align:right;padding:16px;border-radius:14px;border:1.5px solid transparent;background:linear-gradient(180deg,#0b1927,#060e17) padding-box,linear-gradient(135deg,rgba(37,99,235,0.78) 0%,rgba(6,182,212,0.72) 45%,rgba(34,229,138,0.65) 100%) border-box;color:var(--tx);cursor:pointer;font-family:inherit;min-height:132px;display:flex;flex-direction:column;justify-content:flex-start;transform:translateZ(0);contain:layout style paint;transition:box-shadow 0.15s ease,filter 0.15s ease}
+.svc-card {flex:0 0 268px;scroll-snap-align:center;direction:rtl;text-align:right;padding:18px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--tx);cursor:pointer;font-family:inherit;min-height:142px;display:flex;flex-direction:column;justify-content:flex-start;contain:layout style paint;transition:border-color 0.18s var(--ease),background-color 0.18s var(--ease),transform 0.18s var(--ease)}
 @media (min-width:640px) {
-  .svc-card {flex-basis:296px}
+  .svc-card {flex-basis:300px}
 }
-.svc-card:hover {background:linear-gradient(180deg,#0f2436,#081521) padding-box,linear-gradient(135deg,#22e58a 0%,#22d3ee 50%,#2563eb 100%) border-box;box-shadow:0 0 18px rgba(34,229,138,0.22)}
-.svc-card-top {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.svc-card:hover {background:var(--bg3);border-color:rgba(34,229,138,0.48);transform:translateY(-2px)}
+.svc-card-top {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .svc-card-num-wrap {display:inline-flex;align-items:center;gap:6px}
-@keyframes svc-dot-pulse {
-  0%,100% {opacity:0.72;transform:scale(0.9)}
-  50% {opacity:1;transform:scale(1.2)}
-}
-.svc-live-dot {width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#22e58a,#22d3ee);box-shadow:0 0 6px rgba(34,229,138,0.72);will-change:transform,opacity;animation:svc-dot-pulse 2.4s ease-in-out infinite;flex-shrink:0}
+.svc-live-dot {display:none}
 .svc-card-num {font-size:0.78rem;font-weight:800;color:var(--emerald)}
-.svc-card-en {font-size:0.78rem;font-weight:600;color:var(--cyan);direction:ltr}
-.svc-card b {display:block;font-size:1.04rem;font-weight:800;line-height:1.4}
-.svc-card .sdesc {display:block;margin-top:6px;font-size:0.9rem;color:var(--mu);line-height:1.5}
+.svc-card-en {font-size:0.76rem;font-weight:600;color:var(--mu);direction:ltr}
+.svc-card b {display:block;font-size:1.02rem;font-weight:800;line-height:1.4;color:#f4f8fb}
+.svc-card .sdesc {display:block;margin-top:6px;font-size:0.88rem;color:var(--mu);line-height:1.55}
 .svc {display:grid;gap:12px;list-style:none;margin:20px 0 0;padding:0}
 @media (min-width:640px) {
   .svc {grid-template-columns:1fr 1fr}
@@ -344,11 +348,11 @@ h2 {font-size:clamp(1.45rem,3.6vw,2.15rem);line-height:1.38;margin:0 0 12px;font
   .svc {grid-template-columns:repeat(3,1fr)}
 }
 .svc li {display:flex}
-.svc-grid-btn {width:100%;text-align:right;font:inherit;color:var(--tx);padding:16px;border:1.5px solid transparent;border-radius:12px;background:linear-gradient(180deg,#0b1927,#060e17) padding-box,linear-gradient(135deg,rgba(37,99,235,0.72),rgba(6,182,212,0.68),rgba(34,229,138,0.58)) border-box;cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:box-shadow 0.15s ease,filter 0.15s ease}
-.svc-grid-btn:hover {background:linear-gradient(180deg,#0f2436,#081521) padding-box,linear-gradient(135deg,#22e58a 0%,#22d3ee 50%,#2563eb 100%) border-box;box-shadow:0 0 18px rgba(34,229,138,0.22)}
-.svc-grid-btn b {display:block;font-size:1.04rem;font-weight:800}
-.svc-grid-btn small {display:block;color:var(--cyan);font-size:0.82rem;direction:ltr;text-align:right}
-.svc-grid-btn span {font-size:0.92rem;color:var(--mu);line-height:1.5}
+.svc-grid-btn {width:100%;text-align:right;font:inherit;color:var(--tx);padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:border-color 0.18s var(--ease),background-color 0.18s var(--ease),transform 0.18s var(--ease)}
+.svc-grid-btn:hover {background:var(--bg3);border-color:rgba(34,229,138,0.45);transform:translateY(-2px)}
+.svc-grid-btn b {display:block;font-size:1.02rem;font-weight:800}
+.svc-grid-btn small {display:block;color:var(--cyan);font-size:0.8rem;direction:ltr;text-align:right}
+.svc-grid-btn span {font-size:0.9rem;color:var(--mu);line-height:1.55}
 
 /* ---- 11) Contact ---- */
 .info {display:grid;gap:16px}
@@ -379,9 +383,9 @@ footer a.fb-link {color:var(--cyan);font-weight:700;min-height:44px;display:inli
 @media (min-width:640px) {
   .dlg {align-items:center;padding:18px}
 }
-.dlg-card {background:var(--bg2);border:1.5px solid rgba(34,211,238,0.45);border-radius:24px 24px 0 0;max-width:620px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden;padding:14px 20px calc(20px + env(safe-area-inset-bottom,0px));position:relative;box-shadow:0 -12px 48px rgba(0,0,0,0.62)}
+.dlg-card {background:var(--bg2);border:1px solid rgba(148,171,191,0.28);border-radius:24px 24px 0 0;max-width:620px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden;padding:14px 20px calc(20px + env(safe-area-inset-bottom,0px));position:relative;box-shadow:0 -12px 48px rgba(0,0,0,0.62)}
 @media (min-width:640px) {
-  .dlg-card {border-radius:18px;padding:24px 24px 20px;max-height:86vh;box-shadow:0 24px 60px rgba(0,0,0,0.65),0 0 32px rgba(34,211,238,0.12)}
+  .dlg-card {border-radius:18px;padding:24px 24px 20px;max-height:86vh;box-shadow:0 24px 60px rgba(0,0,0,0.68)}
 }
 .dlg-handle {width:44px;height:5px;border-radius:999px;background:rgba(148,171,191,0.35);margin:0 auto 14px;flex-shrink:0}
 @media (min-width:640px) {
@@ -410,115 +414,57 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after {scroll-behavior:auto !important;animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}
 }
-/* ---- 15) [add] animated icons for the 8 pre-purchase steps ---- */
-.step-ic{flex-shrink:0;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:rgba(34,211,238,0.09);border:1px solid rgba(34,211,238,0.3);color:var(--cyan)}
-.step-ic svg{width:19px;height:19px;display:block;overflow:visible}
-.list-num li.is-action .step-ic{background:rgba(34,229,138,0.09);border-color:rgba(34,229,138,0.42);color:var(--emerald)}
-.s-anim{will-change:transform,opacity}
-.s-needle{transform-origin:12px 19px;animation:s-needle 2.6s ease-in-out infinite}
-@keyframes s-needle{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(16deg)}}
-.s-zinc{animation:s-shimmer 2.3s ease-in-out infinite}
-@keyframes s-shimmer{0%,100%{opacity:1}50%{opacity:.4}}
-.s-ring{transform-origin:12px 12px;animation:s-ring 2.4s ease-out infinite}
-@keyframes s-ring{0%{transform:scale(.82);opacity:0}45%{opacity:.55}100%{transform:scale(1.06);opacity:0}}
-.s-wave{animation:s-wave 2s ease-in-out infinite}
-@keyframes s-wave{0%,100%{transform:translateX(-1.1px)}50%{transform:translateX(1.1px)}}
-.s-bolt{animation:s-bolt 1.9s ease-in-out infinite}
-@keyframes s-bolt{0%,100%{opacity:.45}50%{opacity:1}}
-.s-spark{transform-origin:12px 12px;animation:s-spark 2.2s ease-in-out infinite}
-@keyframes s-spark{0%,100%{transform:scale(.82) rotate(-12deg)}50%{transform:scale(1.12) rotate(12deg)}}
-.s-scope{transform-origin:10.5px 10.5px;animation:s-scope 2.2s ease-out infinite}
-@keyframes s-scope{0%{transform:scale(.85);opacity:.55}70%,100%{transform:scale(1.25);opacity:0}}
-.s-ai{transform-origin:12px 11px;animation:s-ai 2.6s ease-in-out infinite}
-@keyframes s-ai{0%,100%{transform:rotate(-10deg) scale(1)}50%{transform:rotate(10deg) scale(1.14)}}
-.list-num li:nth-child(2) .s-anim{animation-delay:.2s}
-.list-num li:nth-child(3) .s-anim{animation-delay:.35s}
-.list-num li:nth-child(4) .s-anim{animation-delay:.5s}
-.list-num li:nth-child(5) .s-anim{animation-delay:.65s}
-.list-num li:nth-child(6) .s-anim{animation-delay:.8s}
-.list-num li:nth-child(7) .s-anim{animation-delay:.95s}
-.list-num li:nth-child(8) .s-anim{animation-delay:1.1s}
+/* ---- 15) Crisp icons for the 8 pre-purchase steps (GPU-light) ---- */
+.step-ic{flex-shrink:0;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(34,211,238,0.08);border:1px solid rgba(34,211,238,0.22);color:var(--cyan)}
+.step-ic svg{width:18px;height:18px;display:block;overflow:visible}
+.list-num li.is-action .step-ic{background:rgba(34,229,138,0.09);border-color:rgba(34,229,138,0.34);color:var(--emerald)}
+.list-num li:hover .step-ic{border-color:rgba(34,229,138,0.45)}
 
-/* ---- 16) [add] the signature +Zn mark (next to the zinc heading) ---- */
+/* ---- 16) The signature +Zn mark (next to the zinc heading) ---- */
 .zn-head{display:flex;align-items:center;gap:14px}
-.zn-mark{flex-shrink:0;width:52px;height:56px;filter:drop-shadow(0 0 10px rgba(34,229,138,.35))}
+.zn-mark{flex-shrink:0;width:50px;height:54px;filter:drop-shadow(0 0 10px rgba(34,229,138,.25))}
 .zn-mark svg{width:100%;height:100%;display:block;overflow:visible}
-.zn-glow{transform-origin:28px 29px;animation:zn-glow 2.8s ease-in-out infinite}
-@keyframes zn-glow{0%,100%{opacity:.78;transform:scale(1)}50%{opacity:1;transform:scale(1.045)}}
 /* تقوية شارة (+Zn) داخل مخطط الطبقات */
-.l3 .bidi-ltr{display:inline-block;background:#061119;color:#22e58a;border:1.5px solid #22e58a;border-radius:999px;padding:1px 9px;margin-inline-start:4px;box-shadow:0 0 12px rgba(34,229,138,.5);font-weight:800}
+.l3 .bidi-ltr{display:inline-block;background:#061119;color:#22e58a;border:1px solid rgba(34,229,138,.65);border-radius:999px;padding:1px 9px;margin-inline-start:4px;font-weight:800}
 
-/* ---- 17) [add] animated mini-icons for the 25 services ---- */
-.svc-ic{flex-shrink:0;display:flex;width:34px;height:34px;margin:2px auto 8px;align-items:center;justify-content:center;border-radius:10px;background:rgba(34,211,238,0.09);border:1px solid rgba(34,211,238,0.3);color:var(--cyan)}
-.svc-ic svg{width:20px;height:20px;display:block;overflow:visible}
+/* ---- 17) Crisp mini-icons for the 25 services (no idle GPU churn) ---- */
+.svc-ic{flex-shrink:0;display:flex;width:34px;height:34px;margin:2px auto 10px;align-items:center;justify-content:center;border-radius:9px;background:rgba(34,211,238,0.08);border:1px solid rgba(34,211,238,0.22);color:var(--cyan);transition:transform .2s var(--ease),border-color .2s var(--ease)}
+.svc-ic svg{width:19px;height:19px;display:block;overflow:visible}
 .svc-ic-sm{display:inline-flex;vertical-align:-7px;width:25px;height:25px;margin:0;margin-inline-end:8px;border-radius:7px}
 .svc-ic-sm svg{width:15px;height:15px}
-.svc-ic .sv-a{animation-delay:var(--d,0s)}
-.sv-pulse{animation:sv-pulse-a 2.4s ease-in-out infinite}
-.sv-pulse2{animation:sv-pulse-a 1.9s ease-in-out infinite}
-.sv-blink{animation:sv-pulse-a 1.6s ease-in-out infinite}
-@keyframes sv-pulse-a{0%,100%{opacity:1}50%{opacity:.35}}
-.sv-ring{animation:sv-ring 2.2s ease-out infinite;transform-origin:12px 12px}
-@keyframes sv-ring{0%{transform:scale(.7);opacity:.6}70%,100%{transform:scale(1.15);opacity:0}}
-.sv-knob{animation:sv-knob 2.6s ease-in-out infinite}
-@keyframes sv-knob{0%,40%{transform:translateX(0)}60%,100%{transform:translateX(-5.5px)}}
-.sv-open{animation:sv-open 2.4s ease-in-out infinite;transform-origin:15px 11px}
-@keyframes sv-open{0%,55%,100%{transform:rotate(0)}25%{transform:rotate(-26deg)}}
-.sv-slide{animation:sv-slide 2.8s ease-in-out infinite}
-@keyframes sv-slide{0%,100%{transform:translateX(0)}50%{transform:translateX(3.2px)}}
-.sv-rise{animation:sv-rise 2s ease-in infinite}
-.sv-rise2{animation:sv-rise 2s ease-in .7s infinite}
-@keyframes sv-rise{0%{transform:translateY(0);opacity:.9}80%,100%{transform:translateY(-5px);opacity:0}}
-.sv-drop{animation:sv-drop 2.1s ease-in infinite}
-@keyframes sv-drop{0%{transform:translateY(-2px);opacity:0}25%{opacity:1}100%{transform:translateY(3.5px);opacity:0}}
-.sv-spark{animation:sv-spark 2.2s ease-in-out infinite;transform-origin:12px 12px}
-@keyframes sv-spark{0%,100%{transform:scale(.7) rotate(0deg);opacity:.5}50%{transform:scale(1.15) rotate(20deg);opacity:1}}
-.sv-orbit{animation:sv-rot 5s linear infinite;transform-origin:12px 12px}
-.sv-orbit2{animation:sv-rot 6s linear infinite;transform-origin:12.4px 12.9px}
-.sv-orbit3{animation:sv-rot 4.2s linear infinite;transform-origin:10.5px 13px}
-.sv-spin2{animation:sv-rot 8s linear infinite;transform-origin:12px 12px}
-@keyframes sv-rot{to{transform:rotate(360deg)}}
-.sv-flap{animation:sv-flap 2.5s ease-in-out infinite;transform-origin:12px 12px}
-@keyframes sv-flap{0%,100%{transform:rotate(-38deg)}55%{transform:rotate(0deg)}}
-.sv-bob{animation:sv-bob 2.3s ease-in-out infinite}
-.sv-bob2{animation:sv-bob 2.7s ease-in-out infinite}
-@keyframes sv-bob{0%,100%{transform:translateY(-1.2px)}50%{transform:translateY(1.2px)}}
 
 /* === Enhancements: progress, trust, filters, booking, layers, hero grid, testimonials, FAQ === */
-#readProgress{position:fixed;top:0;left:0;right:0;height:2px;z-index:99;pointer-events:none;background:linear-gradient(90deg,var(--emerald),var(--cyan));transform-origin:right center;transform:scaleX(0);transition:transform .12s linear}
-.trust-bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 10px}
-.trust-bar span{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(16,33,48,.88);border:1px solid rgba(34,211,238,.22);font-size:.82rem;font-weight:800;color:#cfe4f5}
-.trust-bar span b{color:var(--emerald)}
-.trust-bar span i{width:7px;height:7px;border-radius:50%;background:var(--emerald);box-shadow:0 0 8px rgba(34,229,138,.6)}
+#readProgress{position:fixed;top:0;left:0;right:0;height:2px;z-index:99;pointer-events:none;background:linear-gradient(90deg,var(--emerald),var(--cyan));transform-origin:right center;transform:scaleX(0)}
+.trust-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:10px 0 22px;padding:12px 0;border-block:1px solid var(--line)}
+.trust-bar span{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:700;color:#c9dbe9;font-variant-numeric:tabular-nums}
+.trust-bar span b{color:var(--emerald);font-weight:900}
+.trust-bar span i{display:none}
 .hero{position:relative;overflow:hidden}
-.hero-grid-bg{position:absolute;inset:0;pointer-events:none;opacity:.05;background:
-  linear-gradient(rgba(34,211,238,.9) 1px, transparent 1px),
-  linear-gradient(90deg, rgba(34,211,238,.9) 1px, transparent 1px);
-  background-size:32px 32px;mask:radial-gradient(ellipse 70% 60% at 50% 10%, #000 60%, transparent 100%)}
-.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 10px;padding:10px;border:1px solid var(--line);border-radius:14px;background:rgba(11,22,32,.72)}
-.filter-bar input{flex:1 1 220px;min-width:160px;min-height:42px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:700 .92rem 'Cairo',sans-serif}
+.hero-grid-bg{position:absolute;inset:0;pointer-events:none;opacity:.04;background:
+  linear-gradient(rgba(148,171,191,.8) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(148,171,191,.8) 1px, transparent 1px);
+  background-size:40px 40px;mask:radial-gradient(ellipse 72% 60% at 50% 0%, #000 50%, transparent 100%)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(10,20,31,.82)}
+.filter-bar input{flex:1 1 220px;min-width:160px;min-height:42px;padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:700 .9rem 'Cairo',sans-serif}
 .filter-bar input::placeholder{color:var(--mu)}
-.filter-bar input:focus{outline:2px solid var(--emerald);outline-offset:1px}
+.filter-bar input:focus{outline:2px solid var(--emerald);outline-offset:1px;border-color:transparent}
 .filter-chips{display:flex;flex-wrap:wrap;gap:6px}
-.filter-chips button{min-height:38px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--tx);font:800 .84rem 'Cairo',sans-serif;cursor:pointer;transition:all .15s}
-.filter-chips button.on{background:rgba(34,229,138,.12);border-color:rgba(34,229,138,.5);color:var(--emerald);box-shadow:0 0 12px rgba(34,229,138,.18)}
-.filter-chips button:hover{border-color:var(--cyan)}
-.filter-meta{margin-inline-start:auto;color:var(--mu);font-size:.84rem;font-weight:700}
-.layers .l-active{outline:1.5px solid var(--emerald);box-shadow:inset 0 0 0 1px rgba(34,229,138,.4), 0 0 14px rgba(34,229,138,.18)}
+.filter-chips button{min-height:38px;padding:6px 13px;border-radius:8px;border:1px solid var(--line);background:transparent;color:#c9dbe9;font:700 .83rem 'Cairo',sans-serif;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease)}
+.filter-chips button.on{background:rgba(34,229,138,.12);border-color:rgba(34,229,138,.45);color:var(--emerald)}
+.filter-chips button:hover{border-color:rgba(34,211,238,.42);color:#fff}
+.filter-meta{margin-inline-start:auto;color:var(--mu);font-size:.82rem;font-weight:700;font-variant-numeric:tabular-nums}
+.layers .l-active{outline:1.5px solid var(--emerald);box-shadow:inset 0 0 0 1px rgba(34,229,138,.35)}
 .layers .l-active small{color:#fff}
 .svc-card{position:relative;overflow:hidden}
-.svc-card::after{content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;background:linear-gradient(110deg, transparent 30%, rgba(34,211,238,.12) 45%, rgba(34,229,138,.16) 50%, transparent 65%);transform:translateX(-120%);transition:transform .7s}
-.svc-card:hover::after{transform:translateX(0)}
-.svc-card .svc-ic{transition:transform .45s cubic-bezier(.22,1,.36,1)}
-.svc-card:hover .svc-ic{transform:translateY(-2px) scale(1.04)}
-.booking-bar{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:35;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px 10px;background:rgba(6,13,20,.96);border:1px solid rgba(34,211,238,.28);border-radius:14px;backdrop-filter:blur(12px);box-shadow:0 12px 30px rgba(0,0,0,.55);transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none;transition:transform .28s cubic-bezier(.22,1,.36,1),opacity .2s ease}
+.svc-card:hover .svc-ic{transform:translateY(-2px);border-color:rgba(34,229,138,.48)}
+.booking-bar{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:35;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px 10px;background:rgba(5,11,17,.94);border:1px solid rgba(148,171,191,.22);border-radius:14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 30px rgba(0,0,0,.55);transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none;transition:transform .24s var(--ease),opacity .18s ease}
 .booking-bar.show{transform:translateY(0);opacity:1;pointer-events:auto}
 .booking-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;line-height:1.25}
 .booking-bar b{font-size:.84rem;font-weight:800;white-space:nowrap;color:var(--tx)}
 .booking-bar small{color:var(--mu);font-size:.73rem;font-weight:700;white-space:nowrap}
 .booking-actions{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:6px;width:100%}
-.booking-bar .btn{min-height:38px;padding:6px 8px;font-size:.81rem;border-radius:10px;width:100%;justify-content:center}
-.booking-bar .booking-dir{justify-self:stretch;border-color:rgba(34,211,238,.36)}
+.booking-bar .btn{min-height:38px;padding:6px 8px;font-size:.81rem;border-radius:9px;width:100%;justify-content:center}
+.booking-bar .booking-dir{justify-self:stretch;border-color:var(--line-strong)}
 @media(min-width:760px){
   .booking-bar{left:16px;right:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:auto;max-width:560px;flex-direction:row;align-items:center;justify-content:space-between;gap:14px;padding:8px 14px}
   .booking-meta{flex-direction:column;align-items:flex-start;gap:1px}
@@ -526,75 +472,266 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
   .booking-bar .btn{width:auto;min-height:38px;padding:6px 13px;font-size:.83rem}
 }
 @media(max-width:360px){.booking-bar{left:6px;right:6px;padding:7px 8px}.booking-bar .btn{font-size:.77rem;padding:5px 6px}}
-.testimonials{display:grid;gap:12px}
+.testimonials{display:grid;gap:14px}
 @media(min-width:760px){.testimonials{grid-template-columns:repeat(3,1fr)}}
-.t-card{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}
-.t-card .stars{color:#f59e0b;font-size:.9rem;letter-spacing:.12em}
-.t-card p{margin:8px 0;color:#dce9f5;font-size:.96rem}
-.t-card small{color:var(--mu)}
-.faq{margin-top:16px;display:grid;gap:8px}
-.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--bg2);overflow:hidden}
-.faq-q{width:100%;text-align:right;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:transparent;border:0;color:var(--tx);font:800 1rem 'Cairo',sans-serif;cursor:pointer;min-height:52px}
-.faq-q span{transition:transform .18s}
-.faq-item.open .faq-q span{transform:rotate(45deg)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease, padding .22s}
-.faq-item.open .faq-a{max-height:360px;padding:0 16px 14px}
-.faq-a p{margin:0;color:var(--mu)}
+.t-card{display:flex;flex-direction:column;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);transition:border-color .18s var(--ease)}
+.t-card:hover{border-color:rgba(34,229,138,.36)}
+.t-card .stars{color:#f59e0b;font-size:.9rem;letter-spacing:.14em}
+.t-card p{margin:10px 0 14px;color:#e3edf6;font-size:.96rem;line-height:1.7;flex:1}
+.t-card small{color:var(--mu);font-weight:700;padding-top:10px;border-top:1px solid var(--line)}
+.faq{margin-top:18px;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line);background:transparent}
+.faq-q{width:100%;text-align:right;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 4px;background:transparent;border:0;color:var(--tx);font:800 1.02rem 'Cairo',sans-serif;cursor:pointer;min-height:56px;transition:color .16s var(--ease)}
+.faq-q:hover{color:var(--emerald)}
+.faq-q span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);color:var(--cyan);font-size:1.1rem;flex-shrink:0;transition:transform .2s var(--ease),border-color .16s var(--ease),color .16s var(--ease)}
+.faq-item.open .faq-q span{transform:rotate(45deg);border-color:var(--emerald);color:var(--emerald)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .26s var(--ease),padding .22s ease}
+.faq-item.open .faq-a{max-height:360px;padding:0 4px 18px}
+.faq-a p{margin:0;color:var(--mu);max-width:65ch}
 .svc-card.hidden{display:none !important}
 .svc.hidden{display:none !important}
-.about-wrap{display:grid;gap:18px;align-items:start}
+.about-wrap{display:grid;gap:20px;align-items:start}
 @media(min-width:900px){.about-wrap{grid-template-columns:1.15fr .85fr}}
-.about-card{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);position:relative;overflow:hidden}
-.about-card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent, var(--emerald), var(--cyan), transparent);opacity:.6}
-.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.about-card{padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);position:relative;overflow:hidden}
+.about-card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,var(--emerald),var(--cyan),transparent);opacity:.55}
+.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:20px;border-top:1px solid var(--line)}
 @media(min-width:520px){.about-stats{grid-template-columns:repeat(4,1fr)}}
-.stat{padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(6,13,20,.55);text-align:center}
-.stat b{display:block;font-size:1.25rem;color:var(--emerald);line-height:1}
-.stat span{font-size:.82rem;color:var(--mu);font-weight:800}
-.timeline{position:relative;padding-inline-start:18px}
-.timeline::before{content:"";position:absolute;inset:12px 7px 12px auto;width:2px;background:linear-gradient(180deg, var(--emerald), var(--cyan), transparent);border-radius:999px;opacity:.7}
-.tl-item{position:relative;padding:10px 12px 10px 0;margin:0 0 10px;border:1px solid var(--line);border-radius:12px;background:rgba(6,13,20,.45)}
-.tl-item::before{content:"";position:absolute;right:-13px;top:18px;width:9px;height:9px;border-radius:50%;background:var(--emerald);box-shadow:0 0 8px rgba(34,229,138,.7);border:2px solid #061119}
-.tl-item b{display:block;font-size:.96rem}
-.tl-item small{color:var(--mu);font-weight:700}
+.stat{padding:16px 10px 4px;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--emerald);line-height:1.15;font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--mu);font-weight:700}
+.timeline{position:relative;padding-inline-start:18px;margin-top:10px}
+.timeline::before{content:"";position:absolute;inset:12px 7px 12px auto;width:1.5px;background:linear-gradient(180deg,var(--emerald),rgba(34,211,238,.4),transparent)}
+.tl-item{position:relative;padding:8px 12px 14px 0;margin:0;border-bottom:1px solid var(--line)}
+.tl-item:last-child{border-bottom:0;padding-bottom:4px}
+.tl-item::before{content:"";position:absolute;right:-13.5px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--emerald);border:2px solid var(--bg2)}
+.tl-item b{display:block;font-size:.96rem;color:#f4f8fb}
+.tl-item small{color:var(--mu);font-weight:600;line-height:1.55}
 #about-us{scroll-margin-top:78px}
-/* === Video Showcase — Compact Horizontal Tiles + Lightbox Player === */
-#video-proof{scroll-margin-top:78px;position:relative}
-.vp-head{text-align:center;max-width:720px;margin:0 auto 24px;position:relative}
+/* === Video Showcase — Rotating Circular Orbital Showcase + Lightbox Player === */
+#video-proof{scroll-margin-top:78px;position:relative;overflow-x:clip}
+.vp-head{text-align:center;max-width:720px;margin:0 auto 20px;position:relative}
 .vp-head .eyebrow{justify-content:center}
 .vp-head h2{font-size:clamp(1.4rem,3.6vw,2rem);line-height:1.25;margin:6px 0 10px}
 .vp-head h2 em{color:var(--emerald);font-style:normal}
 .vp-head p{color:var(--mu);font-weight:600;margin:0}
-.vp-grid{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:14px;position:relative;direction:rtl;overflow-x:auto;overflow-y:hidden;padding:6px 3px 18px;scroll-snap-type:x mandatory;scroll-padding-inline:18px;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:rgba(34,211,238,.42) transparent}
-.vp-grid::-webkit-scrollbar{height:7px}.vp-grid::-webkit-scrollbar-track{background:rgba(148,171,191,.08);border-radius:99px}.vp-grid::-webkit-scrollbar-thumb{background:rgba(34,211,238,.42);border-radius:99px}
-.v-card{flex:0 0 min(82vw,320px);max-width:320px;min-height:100%;scroll-snap-align:center;text-align:right;font:inherit;color:inherit;padding:0;position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(155deg,rgba(19,48,66,.98),#07101b 72%);border:1px solid rgba(34,211,238,.3);box-shadow:0 12px 32px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.06);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;-webkit-tap-highlight-color:rgba(34,229,138,.2)}
-@media(min-width:640px){.v-card{flex-basis:300px;max-width:300px}}
-.v-card:hover{transform:translateY(-4px) scale(1.012);border-color:rgba(34,229,138,.7);box-shadow:0 18px 42px rgba(0,0,0,.48),0 0 26px rgba(34,229,138,.18)}
-.v-card:active{transform:scale(.985)}
-/* Rounded video-card presentation — CSS only; keep rail autoplay/scroll logic untouched. */
-.v-card{border-radius:40px}
-.v-thumb{border-radius:0 0 38px 38px}
-.v-thumb-fg{border-radius:0 0 30px 30px}
-@media(prefers-reduced-motion:reduce){.v-card,.v-play-pill,.v-thumb-overlay{transition:none!important}.vp-grid{scroll-behavior:auto!important}}
-.v-card:focus-visible{outline:3px solid var(--emerald);outline-offset:2px}
-.v-info{padding:14px 14px 12px;display:flex;flex-direction:column;gap:7px;width:100%}
-.v-top-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.v-badge{padding:3px 9px;border-radius:999px;background:rgba(6,13,20,.88);border:1px solid rgba(34,211,238,.28);font:800 .71rem 'Cairo',sans-serif;color:var(--emerald);letter-spacing:.03em;display:inline-flex;align-items:center;gap:5px}
-.v-dur{padding:3px 8px;border-radius:999px;background:rgba(16,33,48,.92);border:1px solid rgba(255,255,255,.1);color:#e2edf7;font:800 .72rem 'Cairo',sans-serif}
-.v-info h3{margin:0;font:800 1.02rem/1.35 'Cairo',sans-serif;color:var(--tx)}
-.v-info p{margin:0;color:var(--mu);font:600 .86rem/1.6 'Cairo',sans-serif}
-.v-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
-.v-tags span{padding:3px 8px;border-radius:999px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.18);color:var(--cyan);font:700 .71rem 'Cairo',sans-serif}
-.v-thumb{position:relative;width:100%;aspect-ratio:16 / 9;margin-top:auto;overflow:hidden;background:#040a12;border-top:1px solid rgba(34,211,238,.18);display:flex;align-items:center;justify-content:center}
-.v-thumb-bg{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px);object-fit:cover;filter:blur(14px) brightness(.42) saturate(1.2);transform:scale(1.06);pointer-events:none}
-.v-thumb-fg{position:relative;z-index:1;height:100%;width:auto;max-width:64%;object-fit:contain;display:block;border-inline:1px solid rgba(34,211,238,.24);box-shadow:0 0 24px rgba(0,0,0,.7)}
-.v-thumb-overlay{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(4,10,18,.12) 0%,rgba(4,10,18,.68) 100%);transition:background-color .2s ease}
-.v-card:hover .v-thumb-overlay{background:linear-gradient(180deg,rgba(4,10,18,.05) 0%,rgba(4,10,18,.52) 100%)}
-.v-play-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(6,13,20,.88);border:1.5px solid rgba(34,229,138,.78);box-shadow:0 8px 24px rgba(0,0,0,.55),0 0 18px rgba(34,229,138,.28);color:#fff;font:800 .8rem 'Cairo',sans-serif;transition:transform .18s ease,border-color .18s ease}
-.v-card:hover .v-play-pill{transform:scale(1.05);border-color:var(--emerald)}
-.v-play-circle{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--emerald),var(--cyan));display:grid;place-items:center;flex-shrink:0}
-.v-play-circle svg{margin-inline-start:2px}
-.vp-foot{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative}
+
+.vp-orbit-wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding:10px 0 6px}
+.vp-orbit-stage{
+  --orbit-size:min(94vw,364px);
+  --node-size:clamp(66px,20vw,78px);
+  --orbit-radius:clamp(104px,34vw,132px);
+  --hub-size:clamp(112px,35vw,130px);
+  --orbit-deg:0deg;
+  position:relative;
+  width:var(--orbit-size);
+  height:calc(var(--orbit-size) + 32px);
+  margin:0 auto;
+  flex-shrink:0;
+  touch-action:pan-y;
+}
+@media(min-width:640px){
+  .vp-orbit-stage{
+    --orbit-size:568px;
+    --node-size:122px;
+    --orbit-radius:216px;
+    --hub-size:224px;
+    height:calc(var(--orbit-size) + 36px);
+  }
+}
+@media(min-width:960px){
+  .vp-orbit-stage{
+    --orbit-size:632px;
+    --node-size:134px;
+    --orbit-radius:240px;
+    --hub-size:254px;
+    height:calc(var(--orbit-size) + 40px);
+  }
+}
+
+.vp-orbit-center-origin{position:absolute;left:50%;top:calc(var(--orbit-size) / 2);width:0;height:0}
+.vp-orbit-track{
+  position:absolute;left:50%;top:calc(var(--orbit-size) / 2);
+  width:calc(var(--orbit-radius) * 2);height:calc(var(--orbit-radius) * 2);
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  border:1.5px dashed rgba(34,211,238,.28);
+  box-shadow:0 0 42px rgba(34,211,238,.08),inset 0 0 42px rgba(34,229,138,.06);
+  pointer-events:none;
+}
+.vp-orbit-track::before{
+  content:"";position:absolute;inset:-14px;border-radius:50%;
+  border:1px solid rgba(34,229,138,.12);
+}
+.vp-orbit-track::after{
+  content:"";position:absolute;inset:-2px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0deg,rgba(34,229,138,.55) 48deg,rgba(34,211,238,.35) 78deg,transparent 115deg,transparent 360deg);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));
+  mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));
+  animation:vpRadarSpin 9s linear infinite;
+}
+.vp-orbit-stage.is-paused .vp-orbit-track::after{animation-play-state:paused}
+@keyframes vpRadarSpin{to{transform:rotate(360deg)}}
+
+.vp-grid{position:static;display:block;padding:0;margin:0;overflow:visible}
+.v-card{
+  --angle:0deg;
+  --accent:var(--emerald);
+  position:absolute;left:0;top:0;
+  width:var(--node-size);height:var(--node-size);
+  padding:0;border:0;background:transparent;
+  font:inherit;color:inherit;text-align:center;
+  cursor:pointer;overflow:visible;
+  transform:translate(-50%,-50%)
+    rotate(calc(var(--angle) + var(--orbit-deg)))
+    translateY(calc(var(--orbit-radius) * -1))
+    rotate(calc((var(--angle) + var(--orbit-deg)) * -1));
+  will-change:transform;
+  z-index:2;
+  -webkit-tap-highlight-color:transparent;
+}
+.v-card[data-vid-idx="0"]{--angle:0deg;--accent:var(--emerald)}
+.v-card[data-vid-idx="1"]{--angle:60deg;--accent:var(--cyan)}
+.v-card[data-vid-idx="2"]{--angle:120deg;--accent:#a78bfa}
+.v-card[data-vid-idx="3"]{--angle:180deg;--accent:#f59e0b}
+.v-card[data-vid-idx="4"]{--angle:240deg;--accent:#ef4444}
+.v-card[data-vid-idx="5"]{--angle:300deg;--accent:#a78bfa}
+
+.v-card:hover,.v-card:focus-visible,.v-card.is-active{z-index:6}
+.v-card:focus-visible{outline:none}
+
+.v-card-ring{
+  position:relative;width:100%;height:100%;
+  border-radius:50%;overflow:hidden;
+  border:2.5px solid color-mix(in srgb,var(--accent) 72%,rgba(255,255,255,.2));
+  background:#071320;
+  box-shadow:0 10px 26px rgba(0,0,0,.55),0 0 18px color-mix(in srgb,var(--accent) 26%,transparent);
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.v-card.is-active .v-card-ring{
+  transform:scale(1.1);
+  border-color:var(--emerald);
+  box-shadow:0 14px 34px rgba(0,0,0,.65),0 0 28px rgba(34,229,138,.48);
+}
+.v-card:hover .v-card-ring{
+  transform:scale(1.13);
+  border-color:var(--accent);
+  box-shadow:0 16px 36px rgba(0,0,0,.68),0 0 30px color-mix(in srgb,var(--accent) 55%,transparent);
+}
+.v-card:focus-visible .v-card-ring{outline:3px solid var(--emerald);outline-offset:4px}
+
+.v-info{display:none}
+.v-thumb{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:#040a12;display:flex;align-items:center;justify-content:center}
+.v-thumb-bg{display:none}
+.v-thumb-fg{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
+.v-thumb-overlay{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(4,10,18,.18) 0%,rgba(4,10,18,.62) 100%);transition:background .22s ease}
+.v-card:hover .v-thumb-overlay,.v-card.is-active .v-thumb-overlay{background:radial-gradient(circle,rgba(4,10,18,.08) 0%,rgba(4,10,18,.44) 100%)}
+
+.v-play-pill{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:0;border:0;background:transparent;box-shadow:none;
+}
+.v-play-pill > span:last-child{display:none}
+.v-play-circle{
+  width:30px;height:30px;border-radius:50%;
+  background:linear-gradient(135deg,var(--emerald),var(--cyan));
+  display:grid;place-items:center;flex-shrink:0;
+  box-shadow:0 4px 14px rgba(0,0,0,.6),0 0 14px rgba(34,229,138,.45);
+  transition:transform .2s ease;
+}
+@media(min-width:640px){.v-play-circle{width:38px;height:38px}}
+.v-play-circle svg{margin-inline-start:2px;width:14px;height:14px}
+@media(min-width:640px){.v-play-circle svg{width:17px;height:17px}}
+.v-card:hover .v-play-circle,.v-card.is-active .v-play-circle{transform:scale(1.1)}
+
+.v-node-dur{
+  position:absolute;left:50%;bottom:5px;transform:translateX(-50%);z-index:3;
+  padding:1px 6px;border-radius:999px;
+  background:rgba(4,10,18,.88);border:1px solid rgba(255,255,255,.18);
+  color:#f0f7fc;font:800 .58rem/1.35 'Cairo',sans-serif;white-space:nowrap;
+}
+@media(min-width:640px){.v-node-dur{bottom:8px;padding:2px 8px;font-size:.66rem}}
+
+.v-node-title{
+  position:absolute;left:50%;top:calc(100% + 5px);transform:translateX(-50%);
+  width:max-content;max-width:98px;
+  padding:2px 7px;border-radius:999px;
+  background:rgba(6,13,20,.94);
+  border:1px solid rgba(34,211,238,.32);
+  color:#eaf4fc;font:800 .6rem/1.28 'Cairo',sans-serif;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  box-shadow:0 6px 16px rgba(0,0,0,.55);
+  pointer-events:none;
+  transition:border-color .22s ease,color .22s ease;
+}
+@media(min-width:640px){.v-node-title{top:calc(100% + 7px);max-width:148px;padding:3px 10px;font-size:.74rem}}
+.v-card.is-active .v-node-title,.v-card:hover .v-node-title{border-color:var(--emerald);color:#fff}
+
+.vp-orbit-hub{
+  position:absolute;left:50%;top:calc(var(--orbit-size) / 2);
+  width:var(--hub-size);height:var(--hub-size);
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  background:radial-gradient(circle at 50% 35%,rgba(16,42,60,.98),rgba(6,13,20,.98) 78%);
+  border:1.5px solid rgba(34,229,138,.42);
+  box-shadow:0 18px 46px rgba(0,0,0,.68),0 0 36px rgba(34,229,138,.16),inset 0 1px 0 rgba(255,255,255,.08);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:12px;gap:5px;
+  z-index:4;
+}
+@media(min-width:640px){.vp-orbit-hub{padding:22px 20px;gap:8px}}
+.vp-hub-badge{
+  padding:2px 8px;border-radius:999px;
+  background:rgba(4,10,18,.9);border:1px solid rgba(34,229,138,.36);
+  font:800 .56rem/1.3 'Cairo',sans-serif;color:var(--emerald);letter-spacing:.03em;
+  max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+@media(min-width:640px){.vp-hub-badge{padding:3px 10px;font-size:.7rem}}
+.vp-hub-title{
+  margin:0;color:#fff;font:900 .74rem/1.28 'Cairo',sans-serif;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+@media(min-width:640px){.vp-hub-title{font-size:1.05rem;line-height:1.3}}
+.vp-hub-desc{display:none;margin:0;color:var(--mu);font:600 .76rem/1.45 'Cairo',sans-serif}
+@media(min-width:640px){
+  .vp-hub-desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
+.vp-hub-play{
+  margin-top:2px;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  padding:5px 11px;min-height:30px;border-radius:999px;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--emerald),var(--cyan));
+  color:#03150d;font:900 .66rem/1 'Cairo',sans-serif;
+  box-shadow:0 6px 18px rgba(34,229,138,.34);
+  transition:transform .18s ease,filter .18s ease;
+}
+.vp-hub-play:hover{transform:scale(1.05);filter:brightness(1.06)}
+.vp-hub-play:active{transform:scale(.97)}
+@media(min-width:640px){.vp-hub-play{padding:8px 18px;min-height:38px;font-size:.82rem;margin-top:4px}}
+.vp-hub-play svg{width:11px;height:11px;flex-shrink:0}
+@media(min-width:640px){.vp-hub-play svg{width:14px;height:14px}}
+
+.vp-orbit-controls{
+  display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;
+  direction:ltr;
+}
+.vp-orbit-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:40px;padding:7px 14px;border-radius:999px;
+  border:1px solid rgba(34,211,238,.34);
+  background:rgba(11,22,32,.9);color:var(--tx);
+  font:800 .8rem/1 'Cairo',sans-serif;cursor:pointer;
+  transition:border-color .18s ease,color .18s ease,transform .18s ease;
+}
+.vp-orbit-btn:hover{border-color:var(--emerald);color:var(--emerald)}
+.vp-orbit-btn:active{transform:scale(.96)}
+.vp-orbit-btn.is-toggle{min-width:112px;border-color:rgba(34,229,138,.38);color:var(--emerald)}
+.vp-orbit-counter{font:800 .78rem/1 'Cairo',sans-serif;color:var(--mu);padding:0 4px}
+
+@media(prefers-reduced-motion:reduce){
+  .vp-orbit-track::after{animation:none!important}
+  .v-card-ring,.v-play-pill,.v-thumb-overlay,.v-play-circle,.vp-hub-play{transition:none!important}
+}
+
+.vp-foot{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative}
 .vp-foot .btn{min-height:44px}
 .ai-eval-banner-cta{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;padding:16px;border-radius:16px;background:linear-gradient(135deg,rgba(34,229,138,.10),rgba(34,211,238,.08));border:1px solid rgba(34,229,138,.22)}
 .ai-eval-banner-cta-title{display:inline-flex;align-items:center;gap:8px;color:var(--emerald);font:800 .92rem 'Cairo',sans-serif}
@@ -602,7 +739,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 
 /* === Video Lightbox Modal === */
 .vmodal{position:fixed;inset:0;z-index:60;background:rgba(3,8,14,.88);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:12px}
-.vm-card{width:100%;max-width:680px;max-height:92vh;background:#08131e;border:1.5px solid rgba(34,211,238,.45);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.78),0 0 32px rgba(34,229,138,.14)}
+.vm-card{width:100%;max-width:680px;max-height:92vh;background:#08131e;border:1px solid rgba(148,171,191,.28);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.78)}
 .vm-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .vm-title-wrap{display:flex;flex-direction:column;gap:4px;min-width:0}
 .vm-badge{align-self:flex-start;padding:3px 10px;border-radius:999px;background:rgba(6,13,20,.9);border:1px solid rgba(34,211,238,.32);font:800 .74rem 'Cairo',sans-serif;color:var(--emerald)}
@@ -649,29 +786,52 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 [dir="ltr"] .navlinks{font-size:.81rem;gap:1px}
 [dir="ltr"] .navlinks a,[dir="ltr"] .navlinks button{padding:6px 7px}
 
-/* ===== M-Tech updates: fonts, price, report CTA, no-JS fallback ===== */
-.price-strip{margin:0 0 14px;padding:10px 14px;border:1px solid rgba(34,229,138,.35);border-radius:12px;background:rgba(34,229,138,.08);color:#dff7ea;font-size:.98rem;line-height:1.7}
+/* ===== M-Tech updates: price, report CTA, AI band, clean SEO blocks, no-JS fallback ===== */
+.price-strip{margin:0 0 18px;padding:11px 16px;border:1px solid rgba(34,229,138,.28);border-radius:11px;background:rgba(34,229,138,.06);color:#dff7ea;font-size:.96rem;line-height:1.68}
 .price-strip strong{color:var(--emerald)}
-.price-strip--small{margin:10px 0 0;font-size:.92rem}
-.report-cta{margin:14px 0 20px}
-.report-card{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1px solid rgba(34,211,238,.28);border-radius:16px;background:linear-gradient(180deg,#0b1927,#060e17);color:var(--tx);transition:border-color .15s,box-shadow .15s}
-.report-card:hover{border-color:rgba(34,229,138,.55);box-shadow:0 0 18px rgba(34,229,138,.16)}
-.report-card img{width:76px;height:88px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid rgba(255,255,255,.12);flex-shrink:0;background:#fff}
-.report-card-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.price-strip--small{margin:10px 0 0;font-size:.9rem}
+.ai-band{padding:44px 0;background:radial-gradient(circle at 82% 18%,rgba(34,211,238,.08),transparent 42%),linear-gradient(180deg,#08131e,var(--bg));border-block:1px solid var(--line)}
+.ai-shell{max-width:960px;margin:0 auto;padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--bg2)}
+.ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0;padding-block:18px;border-block:1px solid var(--line)}
+.ai-feature b{display:block;color:var(--emerald);font-size:.96rem}
+.ai-feature .muted-p{font-size:.9rem;margin:4px 0 0}
+.ai-note{font-size:.86rem;margin:0 0 18px}
+.ai-actions{display:flex;gap:10px;flex-wrap:wrap}
+.report-cta{margin:16px 0 22px}
+.report-card{display:flex;align-items:center;gap:16px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);color:var(--tx);transition:border-color .18s var(--ease),background-color .18s var(--ease)}
+.report-card:hover{border-color:rgba(34,229,138,.48);background:var(--bg3)}
+.report-card img{width:76px;height:88px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);flex-shrink:0;background:#fff}
+.report-card-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
 .report-card-txt b{font-size:1rem}
 .report-card-txt small{color:var(--mu);font-weight:600;line-height:1.55}
-.report-card-btn{margin-inline-start:auto;flex-shrink:0;padding:8px 12px;border-radius:999px;background:rgba(34,229,138,.14);border:1px solid rgba(34,229,138,.45);color:var(--emerald);font-weight:800;font-size:.84rem;white-space:nowrap}
-@media (max-width:560px){.report-card{align-items:flex-start}.report-card-btn{margin-inline-start:0}}
-.sample-link{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:9px 14px;border-radius:10px;border:1px solid rgba(34,229,138,.45);background:rgba(34,229,138,.10);color:var(--emerald);font-weight:800;font-size:.9rem}
-.sample-link:hover{box-shadow:0 0 14px rgba(34,229,138,.2)}
+.report-card-btn{margin-inline-start:auto;flex-shrink:0;padding:8px 14px;border-radius:9px;background:rgba(34,229,138,.1);border:1px solid rgba(34,229,138,.36);color:var(--emerald);font-weight:800;font-size:.84rem;white-space:nowrap}
+@media (max-width:560px){.report-card{align-items:flex-start;flex-wrap:wrap}.report-card-btn{margin-inline-start:0}}
+.seo-report-summary{margin:0 0 22px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(10,20,31,.65)}
+.seo-report-summary h3{margin:0 0 6px;font-size:.98rem;color:#eaf2f8}
+.seo-report-summary p{margin:0 0 6px;font-size:.9rem;color:var(--mu);line-height:1.68}
+.seo-report-summary p:last-child{margin-bottom:0}
+.seo-report-summary a{color:var(--emerald);font-weight:800;border-bottom:1px dashed rgba(34,229,138,.45)}
+.seo-service-index{margin:14px 0 18px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(10,20,31,.55)}
+.seo-service-index h3{margin:0 0 10px;font-size:.94rem;color:#dce8f2}
+.seo-service-index ul{margin:0;padding:0;list-style:none;display:grid;gap:6px 20px;font-size:.84rem;color:var(--mu);line-height:1.55}
+@media(min-width:720px){.seo-service-index ul{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.seo-service-index ul{grid-template-columns:repeat(3,1fr)}}
+.seo-service-index li strong{color:#dbe8f3;font-weight:700}
+.sample-link{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:9px 14px;border-radius:10px;border:1px solid rgba(34,229,138,.42);background:rgba(34,229,138,.09);color:var(--emerald);font-weight:800;font-size:.9rem}
+.sample-link:hover{border-color:var(--emerald)}
 /* If JS fails/disabled, dynamic sections show a helpful notice instead of blank */
 .svc-track:empty::after,.svc:empty::after{content:'تُعرض الخدمات بتفعيل JavaScript — أو كلمنا واتساب 01126255508 لعرض كل الخدمات.';display:block;padding:16px;color:var(--mu);font-weight:700}
 
-.seo-service-links{margin:18px 0;padding:16px 18px;border:1px solid rgba(34,211,238,.2);border-radius:16px;background:rgba(255,255,255,.025);line-height:2}.seo-service-links h3{margin:0 0 6px}.seo-service-links a{font-weight:800}
+.seo-service-links{margin:16px 0 18px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(10,20,31,.55);line-height:1.95}
+.seo-service-links h3{margin:0 0 6px;font-size:.94rem;color:#dce8f2}
+.seo-service-links p{margin:0;font-size:.88rem;color:var(--mu)}
+.seo-service-links a{font-weight:700;color:var(--cyan);transition:color .16s ease}
+.seo-service-links a:hover{color:var(--emerald)}
+@media (max-width:639px){.ai-shell{padding:18px}.about-card{padding:18px}}
 </style>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://mtechegy.github.io/MTECH/#business","name":"M-Tech Cars Egypt","alternateName":"أم تك (M-Tech) سيارات مصر","url":"https://mtechegy.github.io/MTECH/","telephone":"+201126255508","priceRange":"EGP 600+","image":"https://mtechegy.github.io/MTECH/images/og-cover.jpg","logo":"https://mtechegy.github.io/MTECH/icons/icon.svg","description":"مركز متخصص في فحص السيارات المستعملة قبل الشراء، قياس سمك الدهان وفحص الزنك والجلفنة، تشخيص أعطال الكمبيوتر والبيانات الحية وبرمجة الأنظمة المدعومة في المحلة الكبرى، ويستقبل عملاء من جميع محافظات مصر للحضور إلى مقر المركز بالمحلة الكبرى، يوم الجمعة فحص البيع والشراء بموعد مسبق فقط.","address":{"@type":"PostalAddress","streetAddress":"شارع الفضالي، شارع البحر أمام مول خان الخليلي بجوار مستشفى القدس","addressLocality":"المحلة الكبرى","addressRegion":"الغربية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.968056,"longitude":31.165102},"hasMap":"https://share.google/319oDdEz1d9yRCA7","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/tel.01126255508/","https://share.google/319oDdEz1d9yRCA7"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم يستغرق الفحص الشامل؟","acceptedAnswer":{"@type":"Answer","text":"من 35 إلى 55 دقيقة حسب حالة العربية وعدد الأنظمة. تحصل على شرح شفهي فوري وتقرير صور/PDF عند الطلب."}},{"@type":"Question","name":"هل تعملون يوم الجمعة؟","acceptedAnswer":{"@type":"Answer","text":"الجمعة مخصص لفحص البيع والشراء فقط وبحجز مسبق من 10 صباحاً حتى 7 مساءً."}},{"@type":"Question","name":"هل أحتاج أحضر شيء معي؟","acceptedAnswer":{"@type":"Answer","text":"رخصة العربية وعداد الكيلومترات واضح، وأي مفاتيح إضافية. إن أمكن صور العداد والملصقات على القوائم."}},{"@type":"Question","name":"هل تقدمون ضمان على الفحص؟","acceptedAnswer":{"@type":"Answer","text":"الفحص توثيق فني لحالة العربية وقت الفحص بالصور والقياسات. نوضح لك نقاط القوة والضعف بوضوح قبل الشراء."}},{"@type":"Question","name":"هل يشمل الفحص تجربة قيادة؟","acceptedAnswer":{"@type":"Answer","text":"نركز على الفحص الثابت والتشخيص بالكمبيوتر والبيانات الحية. تجربة القيادة باتفاق الطرفين وخارج مسؤولية المركز."}}]},{"@type":"Service","name":"فحص السيارات قبل الشراء","description":"فحص شامل للهيكل والدهان والجلفنة والكمبيوتر قبل اتخاذ قرار الشراء.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص صاج العربية والجلفنة (+Zn)","description":"قياس سمك الدهان بالميكرون وفحص طبقة الزنك تحت البوية.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص كمبيوتر السيارة وكشف الأعطال","description":"قراءة أكواد الأعطال والبيانات الحية واختبارات تشغيل الأنظمة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص البطارية والدينامو وتسريب الكهرباء","description":"قياس الشحن وسحب التيار والعربية مقفولة وتحديد دوائر التسريب.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة وتكويد حساسات الإطارات TPMS","description":"تكويد حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص الموتور بكاميرا الأندوسكوب","description":"معاينة داخلية عند الحاجة من دون فك غير ضروري.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تتبع شورت الكهرباء والضفائر","description":"تحديد سبب الشورت ومكانه في الدوائر والضفائر.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"الاختبارات الوظيفية للأنظمة","description":"تشغيل الأنظمة إلكترونيًا بالجهاز للتحقق من الاستجابة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فك حماية الأنظمة الحديثة SGW","description":"التعامل مع بوابات الحماية في العربيات الحديثة حسب دعم الموديل والجهاز.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"قياس عمق ونقشة الكاوتش","description":"قياس عمق النقشة وملاحظة التآكل غير المنتظم.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة حساس زاوية الدركسيون","description":"معايرة حساس زاوية التوجيه بعد الإصلاح أو الضبط.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"سحب الهواء من فرامل ABS بالكمبيوتر","description":"تنفيذ إجراء نزف وحدة ABS بالجهاز عند الحاجة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تكويد الرشاشات","description":"إدخال أكواد الرشاشات ومطابقتها مع وحدة تحكم الموتور.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تسجيل ومطابقة البطارية","description":"تسجيل البطارية الجديدة ومطابقتها مع نظام إدارة الطاقة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تجديد فلتر الديزل DPF","description":"تنفيذ إجراءات التجديد المدعومة حسب حالة الفلتر والسيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"إعادة تعلُّم الترتل","description":"إعادة تعلم بوابة الهواء بعد التنظيف أو الاستبدال.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"معايرة التعليق الهوائي","description":"معايرة الحساسات والارتفاع حسب دعم السيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"VideoObject","name":"مساعد M-Tech الذكي عبر واتساب لتوجيه استفسارات أعطال السيارات","description":"فيديو تعريفي بمساعد M-Tech الذكي المتاح على مدار الساعة لاستقبال استفسارات العملاء وتقديم إرشادات فنية أولية لفهم أعراض أعطال السيارات، والتعريف بالخدمات والباقات والمواعيد. الإرشاد الأولي لا يُعد تشخيصاً نهائياً ولا يغني عن الفحص الفعلي.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/ai-eval.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/videos/mtech-whatsapp-ai-car-diagnostics-mahalla.mp4","uploadDate":"2026-12-25","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"قراءة البيانات الحية Live Data","description":"تشخيص لحظي للموتور والفتيس والحساسات أثناء التشغيل، لا مجرد كود عطل محفوظ.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-live-data.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/media/live-data.mp4","uploadDate":"2026-12-02","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"جهاز الدهان مقابل جهاز الزنك","description":"لماذا لا يكفي قياس الميكرون وحده، وكيف يكشف فحص الزنك الصنفرة واللحام وتغيير الصاج.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-paint-zinc.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/media/paint-zinc.mp4","uploadDate":"2026-12-02","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"التقرير المدعوم بالذكاء الاصطناعي","description":"تقرير PDF بالصور والقياسات وتقييم ذكي يربط الحالة بعمر العربية وممشاها ويساعد في التفاوض.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-ai-report.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/media/ai-report.mp4","uploadDate":"2026-12-02","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"برمجة حساسات الإطارات TPMS","description":"تكويد وبرمجة حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-tpms.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/media/tpms.mp4","uploadDate":"2026-12-02","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"فحص سحب البطارية","description":"قياس التيار المسحوب والعربية مقفولة لتحديد الدائرة التي تفرغ البطارية أثناء الركن.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-battery-drain.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/media/battery-drain.mp4","uploadDate":"2026-12-02","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://mtechegy.github.io/MTECH/#business","name":"M-Tech Cars Egypt","alternateName":"أم تك (M-Tech) سيارات مصر","url":"https://mtechegy.github.io/MTECH/","telephone":"+201126255508","priceRange":"EGP 600+","image":"https://mtechegy.github.io/MTECH/images/og-cover.jpg","logo":"https://mtechegy.github.io/MTECH/icons/icon.svg","description":"مركز متخصص في فحص السيارات المستعملة قبل الشراء، قياس سمك الدهان وفحص الزنك والجلفنة، تشخيص أعطال الكمبيوتر والبيانات الحية وبرمجة الأنظمة المدعومة في المحلة الكبرى، ويستقبل عملاء من جميع محافظات مصر للحضور إلى مقر المركز بالمحلة الكبرى، يوم الجمعة فحص البيع والشراء بموعد مسبق فقط.","address":{"@type":"PostalAddress","streetAddress":"شارع الفضالي، شارع البحر أمام مول خان الخليلي بجوار مستشفى القدس","addressLocality":"المحلة الكبرى","addressRegion":"الغربية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.968056,"longitude":31.165102},"hasMap":"https://share.google/319oDdEz1d9yRCA7","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/tel.01126255508/","https://share.google/319oDdEz1d9yRCA7"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم يستغرق الفحص الشامل؟","acceptedAnswer":{"@type":"Answer","text":"من 35 إلى 55 دقيقة حسب حالة العربية وعدد الأنظمة. تحصل على شرح شفهي فوري وتقرير صور/PDF عند الطلب."}},{"@type":"Question","name":"هل تعملون يوم الجمعة؟","acceptedAnswer":{"@type":"Answer","text":"الجمعة مخصص لفحص البيع والشراء فقط وبحجز مسبق من 10 صباحاً حتى 7 مساءً."}},{"@type":"Question","name":"هل أحتاج أحضر شيء معي؟","acceptedAnswer":{"@type":"Answer","text":"رخصة العربية وعداد الكيلومترات واضح، وأي مفاتيح إضافية. إن أمكن صور العداد والملصقات على القوائم."}},{"@type":"Question","name":"هل تقدمون ضمان على الفحص؟","acceptedAnswer":{"@type":"Answer","text":"الفحص توثيق فني لحالة العربية وقت الفحص بالصور والقياسات. نوضح لك نقاط القوة والضعف بوضوح قبل الشراء."}},{"@type":"Question","name":"هل يشمل الفحص تجربة قيادة؟","acceptedAnswer":{"@type":"Answer","text":"نركز على الفحص الثابت والتشخيص بالكمبيوتر والبيانات الحية. تجربة القيادة باتفاق الطرفين وخارج مسؤولية المركز."}}]},{"@type":"Service","name":"فحص السيارات قبل الشراء","description":"فحص شامل للهيكل والدهان والجلفنة والكمبيوتر قبل اتخاذ قرار الشراء.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص صاج العربية والجلفنة (+Zn)","description":"قياس سمك الدهان بالميكرون وفحص طبقة الزنك تحت البوية.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص كمبيوتر السيارة وكشف الأعطال","description":"قراءة أكواد الأعطال والبيانات الحية واختبارات تشغيل الأنظمة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص البطارية والدينامو وتسريب الكهرباء","description":"قياس الشحن وسحب التيار والعربية مقفولة وتحديد دوائر التسريب.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة وتكويد حساسات الإطارات TPMS","description":"تكويد حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص الموتور بكاميرا الأندوسكوب","description":"معاينة داخلية عند الحاجة من دون فك غير ضروري.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تتبع شورت الكهرباء والضفائر","description":"تحديد سبب الشورت ومكانه في الدوائر والضفائر.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"الاختبارات الوظيفية للأنظمة","description":"تشغيل الأنظمة إلكترونيًا بالجهاز للتحقق من الاستجابة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فك حماية الأنظمة الحديثة SGW","description":"التعامل مع بوابات الحماية في العربيات الحديثة حسب دعم الموديل والجهاز.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"قياس عمق ونقشة الكاوتش","description":"قياس عمق النقشة وملاحظة التآكل غير المنتظم.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة حساس زاوية الدركسيون","description":"معايرة حساس زاوية التوجيه بعد الإصلاح أو الضبط.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"سحب الهواء من فرامل ABS بالكمبيوتر","description":"تنفيذ إجراء نزف وحدة ABS بالجهاز عند الحاجة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تكويد الرشاشات","description":"إدخال أكواد الرشاشات ومطابقتها مع وحدة تحكم الموتور.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تسجيل ومطابقة البطارية","description":"تسجيل البطارية الجديدة ومطابقتها مع نظام إدارة الطاقة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تجديد فلتر الديزل DPF","description":"تنفيذ إجراءات التجديد المدعومة حسب حالة الفلتر والسيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"إعادة تعلُّم الترتل","description":"إعادة تعلم بوابة الهواء بعد التنظيف أو الاستبدال.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"معايرة التعليق الهوائي","description":"معايرة الحساسات والارتفاع حسب دعم السيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"VideoObject","name":"مساعد M-Tech الذكي عبر واتساب لتوجيه استفسارات أعطال السيارات","description":"فيديو تعريفي بمساعد M-Tech الذكي المتاح على مدار الساعة لاستقبال استفسارات العملاء وتقديم إرشادات فنية أولية لفهم أعراض أعطال السيارات، والتعريف بالخدمات والباقات والمواعيد. الإرشاد الأولي لا يُعد تشخيصاً نهائياً ولا يغني عن الفحص الفعلي.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/ai-eval.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/videos/mtech-whatsapp-ai-car-diagnostics-mahalla.mp4","duration":"PT59S","uploadDate":"2026-12-25T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"قراءة البيانات الحية Live Data","description":"تشخيص لحظي للموتور والفتيس والحساسات أثناء التشغيل، لا مجرد كود عطل محفوظ.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-live-data.jpg"],"contentUrl":"https://mtechegy.github.io/MTECH/media/live-data.mp4","duration":"PT20S","uploadDate":"2026-12-02T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"جهاز الدهان مقابل جهاز الزنك","description":"لماذا لا يكفي قياس الميكرون وحده، وكيف يكشف فحص الزنك الصنفرة واللحام وتغيير الصاج.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-paint-zinc.jpg"],"contentUrl":"https://mtechegy.github.io/MTECH/media/paint-zinc.mp4","duration":"PT22S","uploadDate":"2026-12-02T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"التقرير المدعوم بالذكاء الاصطناعي","description":"تقرير PDF بالصور والقياسات وتقييم ذكي يربط الحالة بعمر العربية وممشاها ويساعد في التفاوض.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-ai-report.jpg"],"contentUrl":"https://mtechegy.github.io/MTECH/media/ai-report.mp4","duration":"PT43S","uploadDate":"2026-12-02T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"برمجة حساسات الإطارات TPMS","description":"تكويد وبرمجة حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-tpms.jpg"],"contentUrl":"https://mtechegy.github.io/MTECH/media/tpms.mp4","duration":"PT49S","uploadDate":"2026-12-02T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},{"@type":"VideoObject","name":"فحص سحب البطارية","description":"قياس التيار المسحوب والعربية مقفولة لتحديد الدائرة التي تفرغ البطارية أثناء الركن.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/video-battery-drain.jpg"],"contentUrl":"https://mtechegy.github.io/MTECH/media/battery-drain.mp4","duration":"PT28S","uploadDate":"2026-12-02T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
 </head>
 <body>
 <div id="readProgress" aria-hidden="true"></div>
@@ -830,19 +990,19 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
     </div>
   </section>
 
-  <section id="ai-assistant" style="padding:34px 0;background:radial-gradient(circle at 85% 15%,rgba(34,211,238,.10),transparent 38%),linear-gradient(180deg,#091521,#060d14);border-top:1px solid rgba(34,211,238,.16);border-bottom:1px solid rgba(34,211,238,.16)">
+  <section id="ai-assistant" class="ai-band">
     <div class="w">
-      <div style="max-width:900px;margin:0 auto;padding:22px;border:1px solid rgba(34,211,238,.28);border-radius:20px;background:linear-gradient(145deg,rgba(16,33,48,.92),rgba(7,17,27,.96));box-shadow:0 16px 42px rgba(0,0,0,.28)">
+      <div class="ai-shell">
         <span class="eyebrow" style="color:var(--cyan)">خدمة ذكية على مدار الساعة</span>
         <h2 style="margin:6px 0 10px">مساعد M-Tech الذكي معاك 24 ساعة — حتى في أعطال السيارات</h2>
         <p class="muted-p" style="margin:0 0 14px">حتى لو المركز مغلق، تقدر تبعت استفسارك في أي وقت. مساعد M-Tech يستقبل أسئلتك عن أعراض أعطال السيارة ويقدم إرشادات فنية أولية تساعدك تفهم الموقف وتحدد الخطوة الآمنة التالية، بالإضافة إلى الرد على استفسارات الخدمات والباقات والأسعار والموقع والحجوزات.</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:16px 0">
-          <div style="padding:12px;border:1px solid rgba(34,211,238,.18);border-radius:12px;background:rgba(6,13,20,.48)"><b style="color:var(--emerald)">استفسارات الأعطال 24/7</b><div class="muted-p" style="font-size:.9rem;margin:4px 0 0">إرشادات فنية أولية لفهم الأعراض والتعامل الآمن معها.</div></div>
-          <div style="padding:12px;border:1px solid rgba(34,211,238,.18);border-radius:12px;background:rgba(6,13,20,.48)"><b style="color:var(--emerald)">الخدمات والباقات</b><div class="muted-p" style="font-size:.9rem;margin:4px 0 0">شرح خدمات الفحص ونطاق كل باقة وأسعارها.</div></div>
-          <div style="padding:12px;border:1px solid rgba(34,211,238,.18);border-radius:12px;background:rgba(6,13,20,.48)"><b style="color:var(--emerald)">الحجز والموقع</b><div class="muted-p" style="font-size:.9rem;margin:4px 0 0">معرفة المواعيد المتاحة وتسجيل بيانات الحجز والوصول للمركز.</div></div>
+        <div class="ai-grid">
+          <div class="ai-feature"><b>استفسارات الأعطال 24/7</b><div class="muted-p">إرشادات فنية أولية لفهم الأعراض والتعامل الآمن معها.</div></div>
+          <div class="ai-feature"><b>الخدمات والباقات</b><div class="muted-p">شرح خدمات الفحص ونطاق كل باقة وأسعارها.</div></div>
+          <div class="ai-feature"><b>الحجز والموقع</b><div class="muted-p">معرفة المواعيد المتاحة وتسجيل بيانات الحجز والوصول للمركز.</div></div>
         </div>
-        <p class="muted-p" style="font-size:.88rem;margin:0 0 16px">تنبيه: الإرشادات عن بُعد مساعدة أولية وليست تشخيصًا نهائيًا أو بديلًا عن الفحص الفعلي. توافر المساعد للرد 24 ساعة لا يعني أن استقبال وفحص السيارات بالمركز متاح طوال اليوم؛ مواعيد المركز من 10 صباحًا إلى 7 مساءً، والجمعة لفحص البيع والشراء بموعد مسبق.</p>
-        <div style="display:flex;gap:9px;flex-wrap:wrap">
+        <p class="muted-p ai-note">تنبيه: الإرشادات عن بُعد مساعدة أولية وليست تشخيصًا نهائيًا أو بديلًا عن الفحص الفعلي. توافر المساعد للرد 24 ساعة لا يعني أن استقبال وفحص السيارات بالمركز متاح طوال اليوم؛ مواعيد المركز من 10 صباحًا إلى 7 مساءً، والجمعة لفحص البيع والشراء بموعد مسبق.</p>
+        <div class="ai-actions">
           <a class="btn wa" href="https://wa.me/201126255508" target="_blank" rel="noopener noreferrer">اسأل مساعد M-Tech الآن</a>
           <a class="btn line" href="#contact-info">مواعيد وموقع المركز</a>
         </div>
@@ -855,154 +1015,202 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
       <div class="vp-head">
         <span class="eyebrow">شاهد الفحص الحقيقي</span>
         <h2>مش كلام إعلانات — <em>ده اللي بنعمله جوه المركز</em></h2>
-        <p>6 فيديوهات قصيرة من شغل M-Tech: اسحب الشريط يمين وشمال، واختار الفيديو اللي يهمك للمشاهدة فوراً.</p>
+        <p>6 فيديوهات قصيرة من شغل M-Tech ظاهرة قدامك في دايرة بتلف بهدوء — اضغط على أي دايرة أو على الفيديو اللي في النص للمشاهدة فوراً.</p>
       </div>
 
-      <div class="vp-grid">
+      <div class="vp-orbit-wrap">
+        <div class="vp-orbit-stage" id="vpOrbitStage" aria-label="عرض دائري دوار لفيديوهات الفحص">
+          <div class="vp-orbit-track" aria-hidden="true"></div>
+          <div class="vp-orbit-center-origin">
+            <div class="vp-grid">
 
-        <button type="button" class="v-card" data-vid-idx="0" aria-label="تشغيل فيديو: قراءة البيانات الحية Live Data">
-          <div class="v-info">
-            <div class="v-top-meta">
-              <span class="v-badge" style="color:var(--emerald);border-color:color-mix(in srgb, var(--emerald) 40%, transparent)">LIVE DATA</span>
-              <span class="v-dur tabular-nums">0:20</span>
-            </div>
-            <h3>قراءة البيانات الحية <bdi dir="ltr" style="color:var(--cyan)">Live Data</bdi></h3>
-            <p>تشخيص لحظي للموتور والفتيس والحساسات — بنشوف الأرقام وهي شغالة، مش مجرد كود عطل محفوظ.</p>
-            <div class="v-tags"><span>فحص كمبيوتر</span><span>حساسات لحظية</span><span>بدون تخمين</span></div>
-          </div>
-          <div class="v-thumb">
-            <img class="v-thumb-bg" src="" alt="" aria-hidden="true" decoding="async" loading="lazy">
-            <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/video-live-data.webp" alt="" decoding="async">
-            <div class="v-thumb-overlay">
-              <span class="v-play-pill">
-                <span class="v-play-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
-                </span>
-                <span>اضغط لتشغيل الفيديو</span>
-              </span>
-            </div>
-          </div>
-        </button>
+              <button type="button" class="v-card is-active" data-vid-idx="0" aria-label="تشغيل فيديو: قراءة البيانات الحية Live Data">
+                <div class="v-info">
+                  <div class="v-top-meta">
+                    <span class="v-badge" style="color:var(--emerald);border-color:color-mix(in srgb, var(--emerald) 40%, transparent)">LIVE DATA</span>
+                    <span class="v-dur tabular-nums">0:20</span>
+                  </div>
+                  <h3>قراءة البيانات الحية <bdi dir="ltr" style="color:var(--cyan)">Live Data</bdi></h3>
+                  <p>تشخيص لحظي للموتور والفتيس والحساسات — بنشوف الأرقام وهي شغالة، مش مجرد كود عطل محفوظ.</p>
+                  <div class="v-tags"><span>فحص كمبيوتر</span><span>حساسات لحظية</span><span>بدون تخمين</span></div>
+                </div>
+                <div class="v-card-ring">
+                  <div class="v-thumb">
+                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-live-data.webp" alt="قراءة البيانات الحية Live Data" decoding="async">
+                    <div class="v-thumb-overlay">
+                      <span class="v-play-pill">
+                        <span class="v-play-circle" aria-hidden="true">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+                        </span>
+                        <span>اضغط لتشغيل الفيديو</span>
+                      </span>
+                    </div>
+                  </div>
+                  <span class="v-node-dur tabular-nums">0:20</span>
+                </div>
+                <span class="v-node-title">البيانات الحية</span>
+              </button>
 
-        <button type="button" class="v-card" data-vid-idx="1" aria-label="تشغيل فيديو: جهاز الدهان vs جهاز الزنك">
-          <div class="v-info">
-            <div class="v-top-meta">
-              <span class="v-badge" style="color:var(--cyan);border-color:color-mix(in srgb, var(--cyan) 40%, transparent)">+Zn vs MICRON</span>
-              <span class="v-dur tabular-nums">0:22</span>
-            </div>
-            <h3>جهاز الدهان vs جهاز الزنك</h3>
-            <p>ليه قياس الميكرون لوحده مش كفاية؟ جهاز الزنك بيكشف الصنفرة واللحام وتغيير الصاج حتى لو الدهان مظبوط.</p>
-            <div class="v-tags"><span>ميكرون</span><span>جلفنة +Zn</span><span>كشف لحام</span></div>
-          </div>
-          <div class="v-thumb">
-            <img class="v-thumb-bg" src="" alt="" aria-hidden="true" decoding="async" loading="lazy">
-            <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/video-paint-zinc.webp" alt="" decoding="async">
-            <div class="v-thumb-overlay">
-              <span class="v-play-pill">
-                <span class="v-play-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
-                </span>
-                <span>اضغط لتشغيل الفيديو</span>
-              </span>
-            </div>
-          </div>
-        </button>
+              <button type="button" class="v-card" data-vid-idx="1" aria-label="تشغيل فيديو: جهاز الدهان vs جهاز الزنك">
+                <div class="v-info">
+                  <div class="v-top-meta">
+                    <span class="v-badge" style="color:var(--cyan);border-color:color-mix(in srgb, var(--cyan) 40%, transparent)">+Zn vs MICRON</span>
+                    <span class="v-dur tabular-nums">0:22</span>
+                  </div>
+                  <h3>جهاز الدهان vs جهاز الزنك</h3>
+                  <p>ليه قياس الميكرون لوحده مش كفاية؟ جهاز الزنك بيكشف الصنفرة واللحام وتغيير الصاج حتى لو الدهان مظبوط.</p>
+                  <div class="v-tags"><span>ميكرون</span><span>جلفنة +Zn</span><span>كشف لحام</span></div>
+                </div>
+                <div class="v-card-ring">
+                  <div class="v-thumb">
+                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-paint-zinc.webp" alt="جهاز الدهان مقابل جهاز الزنك" decoding="async">
+                    <div class="v-thumb-overlay">
+                      <span class="v-play-pill">
+                        <span class="v-play-circle" aria-hidden="true">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+                        </span>
+                        <span>اضغط لتشغيل الفيديو</span>
+                      </span>
+                    </div>
+                  </div>
+                  <span class="v-node-dur tabular-nums">0:22</span>
+                </div>
+                <span class="v-node-title">الدهان والزنك</span>
+              </button>
 
-        <button type="button" class="v-card" data-vid-idx="2" aria-label="تشغيل فيديو: التقرير المدعوم بالـ AI">
-          <div class="v-info">
-            <div class="v-top-meta">
-              <span class="v-badge" style="color:#a78bfa;border-color:color-mix(in srgb, #a78bfa 40%, transparent)">AI REPORT</span>
-              <span class="v-dur tabular-nums">0:43</span>
-            </div>
-            <h3>التقرير المدعوم بالـ AI</h3>
-            <p>تقريرك PDF بالصور والقياسات + تقييم ذكي يربط حالة العربية بعمرها وممشاها ويساعدك تتفاوض على السعر.</p>
-            <div class="v-tags"><span>PDF موثق</span><span>صور فحص</span><span>تقييم AI</span></div>
-          </div>
-          <div class="v-thumb">
-            <img class="v-thumb-bg" src="" alt="" aria-hidden="true" decoding="async" loading="lazy">
-            <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/video-ai-report.webp" alt="" decoding="async">
-            <div class="v-thumb-overlay">
-              <span class="v-play-pill">
-                <span class="v-play-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
-                </span>
-                <span>اضغط لتشغيل الفيديو</span>
-              </span>
-            </div>
-          </div>
-        </button>
+              <button type="button" class="v-card" data-vid-idx="2" aria-label="تشغيل فيديو: التقرير المدعوم بالـ AI">
+                <div class="v-info">
+                  <div class="v-top-meta">
+                    <span class="v-badge" style="color:#a78bfa;border-color:color-mix(in srgb, #a78bfa 40%, transparent)">AI REPORT</span>
+                    <span class="v-dur tabular-nums">0:43</span>
+                  </div>
+                  <h3>التقرير المدعوم بالـ AI</h3>
+                  <p>تقريرك PDF بالصور والقياسات + تقييم ذكي يربط حالة العربية بعمرها وممشاها ويساعدك تتفاوض على السعر.</p>
+                  <div class="v-tags"><span>PDF موثق</span><span>صور فحص</span><span>تقييم AI</span></div>
+                </div>
+                <div class="v-card-ring">
+                  <div class="v-thumb">
+                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-ai-report.webp" alt="التقرير المدعوم بالذكاء الاصطناعي" decoding="async">
+                    <div class="v-thumb-overlay">
+                      <span class="v-play-pill">
+                        <span class="v-play-circle" aria-hidden="true">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+                        </span>
+                        <span>اضغط لتشغيل الفيديو</span>
+                      </span>
+                    </div>
+                  </div>
+                  <span class="v-node-dur tabular-nums">0:43</span>
+                </div>
+                <span class="v-node-title">تقرير الـ AI</span>
+              </button>
 
-        <button type="button" class="v-card" data-vid-idx="3" aria-label="تشغيل فيديو: برمجة حساسات الإطارات TPMS">
-          <div class="v-info">
-            <div class="v-top-meta">
-              <span class="v-badge" style="color:#f59e0b;border-color:color-mix(in srgb, #f59e0b 40%, transparent)">TPMS</span>
-              <span class="v-dur tabular-nums">0:49</span>
-            </div>
-            <h3>برمجة حساسات الإطارات <bdi dir="ltr" style="color:var(--cyan)">TPMS</bdi></h3>
-            <p>تكويـد وبرمجة حساسات ضغط الكاوتش وربطها بكنترول العربية — لمبة التحذير تطفي وترجع تقرأ الضغط مظبوط.</p>
-            <div class="v-tags"><span>تكويـد TPMS</span><span>إطفاء لمبة</span><span>معايرة ضغط</span></div>
-          </div>
-          <div class="v-thumb">
-            <img class="v-thumb-bg" src="" alt="" aria-hidden="true" decoding="async" loading="lazy">
-            <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/video-tpms.webp" alt="" decoding="async">
-            <div class="v-thumb-overlay">
-              <span class="v-play-pill">
-                <span class="v-play-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
-                </span>
-                <span>اضغط لتشغيل الفيديو</span>
-              </span>
-            </div>
-          </div>
-        </button>
+              <button type="button" class="v-card" data-vid-idx="3" aria-label="تشغيل فيديو: برمجة حساسات الإطارات TPMS">
+                <div class="v-info">
+                  <div class="v-top-meta">
+                    <span class="v-badge" style="color:#f59e0b;border-color:color-mix(in srgb, #f59e0b 40%, transparent)">TPMS</span>
+                    <span class="v-dur tabular-nums">0:49</span>
+                  </div>
+                  <h3>برمجة حساسات الإطارات <bdi dir="ltr" style="color:var(--cyan)">TPMS</bdi></h3>
+                  <p>تكويـد وبرمجة حساسات ضغط الكاوتش وربطها بكنترول العربية — لمبة التحذير تطفي وترجع تقرأ الضغط مظبوط.</p>
+                  <div class="v-tags"><span>تكويـد TPMS</span><span>إطفاء لمبة</span><span>معايرة ضغط</span></div>
+                </div>
+                <div class="v-card-ring">
+                  <div class="v-thumb">
+                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-tpms.webp" alt="برمجة حساسات الإطارات TPMS" decoding="async">
+                    <div class="v-thumb-overlay">
+                      <span class="v-play-pill">
+                        <span class="v-play-circle" aria-hidden="true">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+                        </span>
+                        <span>اضغط لتشغيل الفيديو</span>
+                      </span>
+                    </div>
+                  </div>
+                  <span class="v-node-dur tabular-nums">0:49</span>
+                </div>
+                <span class="v-node-title">برمجة TPMS</span>
+              </button>
 
-        <button type="button" class="v-card" data-vid-idx="4" aria-label="تشغيل فيديو: فحص سحب البطارية">
-          <div class="v-info">
-            <div class="v-top-meta">
-              <span class="v-badge" style="color:#ef4444;border-color:color-mix(in srgb, #ef4444 40%, transparent)">BATTERY</span>
-              <span class="v-dur tabular-nums">0:28</span>
-            </div>
-            <h3>فحص سحب البطارية</h3>
-            <p>بنقيس التيار المسحوب والعربية مقفولة — نحدد لو فيه دائرة بتسحب البطارية وتفضيها وانت راكن.</p>
-            <div class="v-tags"><span>قياس أمبير</span><span>تهريب كهرباء</span><span>تشخيص دقيق</span></div>
-          </div>
-          <div class="v-thumb">
-            <img class="v-thumb-bg" src="" alt="" aria-hidden="true" decoding="async" loading="lazy">
-            <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/video-battery-drain.webp" alt="" decoding="async">
-            <div class="v-thumb-overlay">
-              <span class="v-play-pill">
-                <span class="v-play-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
-                </span>
-                <span>اضغط لتشغيل الفيديو</span>
-              </span>
-            </div>
-          </div>
-        </button>
+              <button type="button" class="v-card" data-vid-idx="4" aria-label="تشغيل فيديو: فحص سحب البطارية">
+                <div class="v-info">
+                  <div class="v-top-meta">
+                    <span class="v-badge" style="color:#ef4444;border-color:color-mix(in srgb, #ef4444 40%, transparent)">BATTERY</span>
+                    <span class="v-dur tabular-nums">0:28</span>
+                  </div>
+                  <h3>فحص سحب البطارية</h3>
+                  <p>بنقيس التيار المسحوب والعربية مقفولة — نحدد لو فيه دائرة بتسحب البطارية وتفضيها وانت راكن.</p>
+                  <div class="v-tags"><span>قياس أمبير</span><span>تهريب كهرباء</span><span>تشخيص دقيق</span></div>
+                </div>
+                <div class="v-card-ring">
+                  <div class="v-thumb">
+                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-battery-drain.webp" alt="فحص سحب البطارية" decoding="async">
+                    <div class="v-thumb-overlay">
+                      <span class="v-play-pill">
+                        <span class="v-play-circle" aria-hidden="true">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+                        </span>
+                        <span>اضغط لتشغيل الفيديو</span>
+                      </span>
+                    </div>
+                  </div>
+                  <span class="v-node-dur tabular-nums">0:28</span>
+                </div>
+                <span class="v-node-title">سحب البطارية</span>
+              </button>
 
-        <button type="button" class="v-card" data-vid-idx="5" aria-label="تشغيل فيديو: مساعد M-Tech الذكي لتشخيص أعطال السيارات عبر واتساب">
-          <div class="v-info">
-            <div class="v-top-meta">
-              <span class="v-badge" style="color:#a78bfa;border-color:color-mix(in srgb, #a78bfa 40%, transparent)">AI ASSISTANT</span>
-              <span class="v-dur">24/7</span>
+              <button type="button" class="v-card" data-vid-idx="5" aria-label="تشغيل فيديو: مساعد M-Tech الذكي لتشخيص أعطال السيارات عبر واتساب">
+                <div class="v-info">
+                  <div class="v-top-meta">
+                    <span class="v-badge" style="color:#a78bfa;border-color:color-mix(in srgb, #a78bfa 40%, transparent)">AI ASSISTANT</span>
+                    <span class="v-dur">24/7</span>
+                  </div>
+                  <h3>مساعد M-Tech الذكي عبر واتساب</h3>
+                  <p>استفسارات وخطوات أولية لفهم أعراض أعطال السيارة، ومعرفة الخدمات والباقات والمواعيد والحجز على مدار الساعة.</p>
+                  <div class="v-tags"><span>AI 24/7</span><span>WhatsApp</span><span>إرشاد فني أولي</span></div>
+                </div>
+                <div class="v-card-ring">
+                  <div class="v-thumb">
+                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/ai-eval.webp" alt="مساعد M-Tech الذكي لخدمة العملاء والإرشاد الفني الأولي">
+                    <div class="v-thumb-overlay">
+                      <span class="v-play-pill">
+                        <span class="v-play-circle" aria-hidden="true">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+                        </span>
+                        <span>اضغط لتشغيل الفيديو</span>
+                      </span>
+                    </div>
+                  </div>
+                  <span class="v-node-dur">24/7</span>
+                </div>
+                <span class="v-node-title">المساعد الذكي</span>
+              </button>
             </div>
-            <h3>مساعد M-Tech الذكي عبر واتساب</h3>
-            <p>استفسارات وخطوات أولية لفهم أعراض أعطال السيارة، ومعرفة الخدمات والباقات والمواعيد والحجز على مدار الساعة.</p>
-            <div class="v-tags"><span>AI 24/7</span><span>WhatsApp</span><span>إرشاد فني أولي</span></div>
           </div>
-          <div class="v-thumb">
-            <img class="v-thumb-bg" src="" alt="" aria-hidden="true" decoding="async" loading="lazy">
-            <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/ai-eval.webp" alt="مساعد M-Tech الذكي لخدمة العملاء والإرشاد الفني الأولي" >
-            <div class="v-thumb-overlay">
-              <span class="v-play-pill">
-                <span class="v-play-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#03150d"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
-                </span>
-                <span>اضغط لتشغيل الفيديو</span>
-              </span>
-            </div>
+
+          <div class="vp-orbit-hub" id="vpOrbitHub" aria-live="polite">
+            <span class="vp-hub-badge" id="vpHubBadge">LIVE DATA · 0:20</span>
+            <h3 class="vp-hub-title" id="vpHubTitle">قراءة البيانات الحية Live Data</h3>
+            <p class="vp-hub-desc" id="vpHubDesc">تشخيص لحظي للموتور والفتيس والحساسات — بنشوف الأرقام وهي شغالة، مش مجرد كود عطل محفوظ.</p>
+            <button type="button" class="vp-hub-play" id="vpHubPlay">
+              <svg viewBox="0 0 24 24" fill="#03150d" aria-hidden="true"><path d="M7 5.5l12 6.5-12 6.5z"/></svg>
+              <span id="vpHubPlayTxt">شاهد الفيديو</span>
+            </button>
           </div>
-        </button>
+        </div>
+
+        <div class="vp-orbit-controls" aria-label="التحكم في الدائرة الدوارة">
+          <button type="button" class="vp-orbit-btn" id="vpOrbitPrev" aria-label="الفيديو السابق">‹ السابق</button>
+          <button type="button" class="vp-orbit-btn is-toggle" id="vpOrbitToggle" aria-pressed="false">إيقاف الدوران</button>
+          <span class="vp-orbit-counter tabular-nums" id="vpOrbitCounter" dir="ltr">1 / 6</span>
+          <button type="button" class="vp-orbit-btn" id="vpOrbitNext" aria-label="الفيديو التالي">التالي ›</button>
+        </div>
       </div>
 
       <div class="vp-foot">
@@ -1782,7 +1990,7 @@ function rebuildMobileCarousel() {
   dotsBox.innerHTML = titles.map((t, i) =>
     '<button type="button" role="tab" aria-label="' + esc(t) + '"' + (i === activeSlide ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + '></button>').join('');
   dots = [...dotsBox.querySelectorAll('button')];
-  dots.forEach((b, i) => b.addEventListener('click', () => goCarSlide(i)));
+  dots.forEach((b, i) => b.addEventListener('click', () => { goCarSlide(i); carPauseAuto(3000); }));
 }
 rebuildMobileCarousel();
 
@@ -1830,12 +2038,12 @@ function goCarSlide(idx) {
   car.scrollTo({ left: slotEl ? slotEl.offsetLeft : trackSlot * w, behavior: 'smooth' });
 }
 
-car.addEventListener('pointerdown', () => { isCarPointerDown = true; }, { passive: true });
-car.addEventListener('pointerup', () => { isCarPointerDown = false; clearTimeout(settleTimer); settleTimer = setTimeout(recenterCarIfIdle, 260); }, { passive: true });
-car.addEventListener('pointercancel', () => { isCarPointerDown = false; }, { passive: true });
-car.addEventListener('touchstart', () => { isCarPointerDown = true; }, { passive: true });
-car.addEventListener('touchend', () => { isCarPointerDown = false; clearTimeout(settleTimer); settleTimer = setTimeout(recenterCarIfIdle, 260); }, { passive: true });
-car.addEventListener('touchcancel', () => { isCarPointerDown = false; }, { passive: true });
+car.addEventListener('pointerdown', () => { isCarPointerDown = true; carStopAuto(); }, { passive: true });
+car.addEventListener('pointerup', () => { isCarPointerDown = false; clearTimeout(settleTimer); settleTimer = setTimeout(recenterCarIfIdle, 260); carPauseAuto(3000); }, { passive: true });
+car.addEventListener('pointercancel', () => { isCarPointerDown = false; carPauseAuto(3000); }, { passive: true });
+car.addEventListener('touchstart', () => { isCarPointerDown = true; carStopAuto(); }, { passive: true });
+car.addEventListener('touchend', () => { isCarPointerDown = false; clearTimeout(settleTimer); settleTimer = setTimeout(recenterCarIfIdle, 260); carPauseAuto(3000); }, { passive: true });
+car.addEventListener('touchcancel', () => { isCarPointerDown = false; carPauseAuto(3000); }, { passive: true });
 car.addEventListener('scrollend', () => { clearTimeout(settleTimer); recenterCarIfIdle(); }, { passive: true });
 car.addEventListener('scroll', () => {
   if (isJumping) return;
@@ -1848,10 +2056,107 @@ car.addEventListener('scroll', () => {
   settleTimer = setTimeout(recenterCarIfIdle, 260);
 }, { passive: true });
 
-document.getElementById('carPrev').addEventListener('click', () => goCarSlide(activeSlide - 1));
-document.getElementById('carNext').addEventListener('click', () => goCarSlide(activeSlide + 1));
-window.addEventListener('resize', () => jumpCarTrack(activeSlide + 1));
+document.getElementById('carPrev').addEventListener('click', () => { goCarSlide(activeSlide - 1); carPauseAuto(3000); });
+document.getElementById('carNext').addEventListener('click', () => { goCarSlide(activeSlide + 1); carPauseAuto(3000); });
+window.addEventListener('resize', () => { jumpCarTrack(activeSlide + 1); if (!carAutoTimer && !carResumeTimer) carStartAuto(); });
 jumpCarTrack(1);
+
+/* التقليب الأوتوماتيكي لشرائح الموبايل الـ 4 كل 5 ثواني بشكل لا نهائي */
+const carWrap = car.closest('.car-wrap');
+const CAR_AUTO_MS = 5000;
+const carReduceMql = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+let carAutoTimer = null;
+let carResumeTimer = null;
+let carAutoInView = !('IntersectionObserver' in window);
+let isCarHovered = false;
+let isCarKbFocused = false;
+
+function carCanAuto() {
+  return !!(
+    carWrap &&
+    car.clientWidth > 0 &&
+    carAutoInView &&
+    !document.hidden &&
+    !isCarPointerDown &&
+    !isCarHovered &&
+    !isCarKbFocused &&
+    !document.body.classList.contains('modal-open') &&
+    !(carReduceMql && carReduceMql.matches)
+  );
+}
+function carStopAuto() {
+  clearTimeout(carAutoTimer);
+  carAutoTimer = null;
+  if (carWrap) carWrap.classList.remove('is-progressing');
+}
+function carStartAuto() {
+  carStopAuto();
+  clearTimeout(carResumeTimer);
+  carResumeTimer = null;
+  if (!carCanAuto()) return;
+  void carWrap.offsetWidth;
+  carWrap.classList.add('is-progressing');
+  carAutoTimer = setTimeout(() => {
+    carAutoTimer = null;
+    if (!carCanAuto()) { carStopAuto(); return; }
+    if (isJumping) { carStartAuto(); return; }
+    goCarSlide(activeSlide + 1);
+    carStartAuto();
+  }, CAR_AUTO_MS);
+}
+function carPauseAuto(graceMs) {
+  carStopAuto();
+  clearTimeout(carResumeTimer);
+  carResumeTimer = setTimeout(() => {
+    carResumeTimer = null;
+    carStartAuto();
+  }, graceMs || 3000);
+}
+if (carWrap && 'IntersectionObserver' in window) {
+  const carObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      carAutoInView = entry.isIntersecting && entry.intersectionRatio >= 0.2;
+      if (carAutoInView) carStartAuto();
+      else { clearTimeout(carResumeTimer); carResumeTimer = null; carStopAuto(); }
+    });
+  }, { threshold: [0, 0.2, 0.5] });
+  carObs.observe(carWrap);
+}
+if (carWrap) {
+  carWrap.addEventListener('mouseenter', () => { isCarHovered = true; clearTimeout(carResumeTimer); carStopAuto(); });
+  carWrap.addEventListener('mouseleave', () => { isCarHovered = false; carPauseAuto(1200); });
+  carWrap.addEventListener('focusin', (e) => {
+    if (e.target && e.target.matches && e.target.matches(':focus-visible')) {
+      isCarKbFocused = true;
+      clearTimeout(carResumeTimer);
+      carStopAuto();
+    }
+  });
+  carWrap.addEventListener('focusout', (e) => {
+    if (isCarKbFocused && (!e.relatedTarget || !carWrap.contains(e.relatedTarget))) {
+      isCarKbFocused = false;
+      carPauseAuto(1200);
+    }
+  });
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { clearTimeout(carResumeTimer); carStopAuto(); }
+  else carStartAuto();
+});
+if ('MutationObserver' in window) {
+  const carModalObs = new MutationObserver(() => {
+    if (document.body.classList.contains('modal-open')) { clearTimeout(carResumeTimer); carStopAuto(); }
+    else carStartAuto();
+  });
+  carModalObs.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+}
+if (carReduceMql) {
+  carReduceMql.addEventListener?.('change', () => {
+    if (carReduceMql.matches) { clearTimeout(carResumeTimer); carStopAuto(); }
+    else carStartAuto();
+  });
+}
+carStartAuto();
 
 /* ---------- 6) شريط الـ 25 خدمة الدائري + الشبكة الكاملة ---------- */
 const allKeys = Object.keys(S);
@@ -2346,64 +2651,171 @@ document.querySelectorAll('.v-card[data-vid-idx]').forEach((card) => {
   });
 });
 
-// Auto-advance only the horizontal video rail; never scroll the document vertically.
-const videoRail = document.querySelector('#video-proof .vp-grid');
-if (videoRail && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const railCards = Array.from(videoRail.querySelectorAll('.v-card[data-vid-idx]'));
-  let railIndex = 0;
-  let railResumeTimer = 0;
-  let railPaused = false;
-  let railInView = false;
-  const pauseRail = () => {
-    railPaused = true;
-    window.clearTimeout(railResumeTimer);
-  };
-  const resumeRailSoon = () => {
-    window.clearTimeout(railResumeTimer);
-    railResumeTimer = window.setTimeout(() => { railPaused = false; }, 6500);
-  };
-  const advanceRail = () => {
-    if (railPaused || !railInView || document.hidden || videoModal.classList.contains('on') ||
-        !railCards.length || !videoRail.isConnected) return;
-    railIndex = (railIndex + 1) % railCards.length;
-    const railRect = videoRail.getBoundingClientRect();
-    const cardRect = railCards[railIndex].getBoundingClientRect();
-    const delta = (cardRect.left + cardRect.right) / 2 -
-                  (railRect.left + railRect.right) / 2;
-    // scrollBy acts on this overflow container only; unlike scrollIntoView it cannot move the page.
-    videoRail.scrollBy({ left: delta, top: 0, behavior: 'smooth' });
-  };
-  if ('IntersectionObserver' in window) {
-    const railObserver = new IntersectionObserver((entries) => {
-      railInView = entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= 0.25);
-    }, { threshold: [0, 0.25, 0.5] });
-    railObserver.observe(videoRail);
-  } else {
-    railInView = true;
+// Circular rotating orbital video showcase (counter-rotating upright cards + center spotlight hub).
+const vpOrbitStage = document.getElementById('vpOrbitStage');
+if (vpOrbitStage) {
+  const orbitCards = Array.from(vpOrbitStage.querySelectorAll('.v-card[data-vid-idx]'));
+  const vpHubBadge = document.getElementById('vpHubBadge');
+  const vpHubTitle = document.getElementById('vpHubTitle');
+  const vpHubDesc = document.getElementById('vpHubDesc');
+  const vpHubPlay = document.getElementById('vpHubPlay');
+  const vpHubPlayTxt = document.getElementById('vpHubPlayTxt');
+  const vpOrbitPrev = document.getElementById('vpOrbitPrev');
+  const vpOrbitNext = document.getElementById('vpOrbitNext');
+  const vpOrbitToggle = document.getElementById('vpOrbitToggle');
+  const vpOrbitCounter = document.getElementById('vpOrbitCounter');
+  const count = orbitCards.length || 6;
+  const stepDeg = 360 / count;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SHORT_EN = ['Live Data', 'Paint & Zinc', 'AI Report', 'TPMS Coding', 'Battery Drain', 'AI Assistant'];
+
+  let orbitAngle = 0; // degrees
+  let targetAngle = null;
+  let spotlightIdx = 0;
+  let userPaused = reduceMotion;
+  let hoverPaused = false;
+  let inView = true;
+  let lastTs = 0;
+
+  function normAngle(deg) {
+    return ((deg % 360) + 360) % 360;
   }
-  videoRail.addEventListener('pointerenter', pauseRail);
-  videoRail.addEventListener('pointerleave', resumeRailSoon);
-  videoRail.addEventListener('pointerdown', pauseRail, {passive:true});
-  videoRail.addEventListener('touchstart', pauseRail, {passive:true});
-  videoRail.addEventListener('touchend', resumeRailSoon, {passive:true});
-  videoRail.addEventListener('wheel', pauseRail, {passive:true});
-  videoRail.addEventListener('focusin', pauseRail);
-  videoRail.addEventListener('focusout', resumeRailSoon);
-  videoRail.addEventListener('scroll', () => {
-    const center = videoRail.getBoundingClientRect().left + videoRail.clientWidth / 2;
-    let nearest = 0, distance = Infinity;
-    railCards.forEach((card, i) => {
-      const r = card.getBoundingClientRect();
-      const d = Math.abs((r.left + r.right) / 2 - center);
-      if (d < distance) { distance = d; nearest = i; }
+
+  function updateSpotlightHub(idx) {
+    const item = VIDEO_ITEMS[idx];
+    if (!item) return;
+    spotlightIdx = idx;
+    const isEn = currentLang === 'en';
+    orbitCards.forEach((c, i) => c.classList.toggle('is-active', i === idx));
+    if (vpHubBadge) {
+      vpHubBadge.textContent = item.badge + ' · ' + item.dur;
+      vpHubBadge.style.color = item.accent;
+      vpHubBadge.style.borderColor = item.accent;
+    }
+    if (vpHubTitle) vpHubTitle.innerHTML = isEn ? item.enTitleHtml : item.titleHtml;
+    if (vpHubDesc) vpHubDesc.textContent = isEn ? item.enDesc : item.desc;
+    if (vpHubPlayTxt) vpHubPlayTxt.textContent = isEn ? 'Watch Video' : 'شاهد الفيديو';
+    if (vpOrbitCounter) vpOrbitCounter.textContent = (idx + 1) + ' / ' + count;
+    if (vpOrbitToggle) {
+      vpOrbitToggle.setAttribute('aria-pressed', String(userPaused));
+      vpOrbitToggle.textContent = isEn
+        ? (userPaused ? 'Play Orbit' : 'Pause Orbit')
+        : (userPaused ? 'تشغيل الدوران' : 'إيقاف الدوران');
+    }
+    if (vpOrbitPrev) vpOrbitPrev.textContent = isEn ? '‹ Prev' : '‹ السابق';
+    if (vpOrbitNext) vpOrbitNext.textContent = isEn ? 'Next ›' : 'التالي ›';
+  }
+
+  window.syncVideoOrbitLang = () => {
+    const isEn = currentLang === 'en';
+    orbitCards.forEach((card, i) => {
+      const nt = card.querySelector('.v-node-title');
+      if (!nt) return;
+      saveOrigHTML(nt);
+      if (isEn) nt.textContent = SHORT_EN[i] || '';
+      else restoreOrigHTML(nt);
     });
-    railIndex = nearest;
-  }, {passive:true});
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) pauseRail();
-    else if (!videoModal.classList.contains('on')) resumeRailSoon();
+    updateSpotlightHub(spotlightIdx);
+  };
+
+  function applyOrbitAngle(deg) {
+    orbitAngle = deg;
+    vpOrbitStage.style.setProperty('--orbit-deg', orbitAngle.toFixed(2) + 'deg');
+    // Card nearest to 0deg (12 o'clock top spotlight)
+    let bestIdx = 0;
+    let bestDist = Infinity;
+    for (let i = 0; i < count; i++) {
+      const pos = normAngle(i * stepDeg + orbitAngle);
+      const dist = Math.min(pos, 360 - pos);
+      if (dist < bestDist) {
+        bestDist = dist;
+        bestIdx = i;
+      }
+    }
+    if (bestIdx !== spotlightIdx) updateSpotlightHub(bestIdx);
+  }
+
+  function stepToIndex(nextIdx) {
+    const idx = ((nextIdx % count) + count) % count;
+    const desired = normAngle(-idx * stepDeg);
+    const cur = normAngle(orbitAngle);
+    let delta = desired - cur;
+    if (delta > 180) delta -= 360;
+    if (delta < -180) delta += 360;
+    targetAngle = orbitAngle + delta;
+    if (reduceMotion) {
+      applyOrbitAngle(targetAngle);
+      targetAngle = null;
+    }
+    updateSpotlightHub(idx);
+  }
+
+  function tick(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min((ts - lastTs) / 1000, 0.08);
+    lastTs = ts;
+
+    const modalOpen = videoModal.classList.contains('on');
+    const pausedState = userPaused || hoverPaused || modalOpen || document.hidden || !inView;
+    vpOrbitStage.classList.toggle('is-paused', pausedState && targetAngle === null);
+
+    if (targetAngle !== null) {
+      const diff = targetAngle - orbitAngle;
+      if (Math.abs(diff) < 0.25) {
+        applyOrbitAngle(targetAngle);
+        targetAngle = null;
+      } else {
+        applyOrbitAngle(orbitAngle + diff * Math.min(1, dt * 8));
+      }
+    } else if (!pausedState) {
+      // Smooth calm orbital spin (~11 deg/sec = 1 full loop every ~33s)
+      applyOrbitAngle(orbitAngle + dt * 11);
+    }
+
+    window.requestAnimationFrame(tick);
+  }
+
+  if (vpHubPlay) {
+    vpHubPlay.addEventListener('click', () => openVideoModal(spotlightIdx, vpHubPlay));
+  }
+  if (vpOrbitPrev) {
+    vpOrbitPrev.addEventListener('click', () => stepToIndex(spotlightIdx - 1));
+  }
+  if (vpOrbitNext) {
+    vpOrbitNext.addEventListener('click', () => stepToIndex(spotlightIdx + 1));
+  }
+  if (vpOrbitToggle) {
+    vpOrbitToggle.addEventListener('click', () => {
+      userPaused = !userPaused;
+      updateSpotlightHub(spotlightIdx);
+    });
+  }
+
+  orbitCards.forEach((card, i) => {
+    card.addEventListener('pointerenter', () => {
+      hoverPaused = true;
+      updateSpotlightHub(i);
+    });
+    card.addEventListener('focus', () => {
+      hoverPaused = true;
+      updateSpotlightHub(i);
+    });
   });
-  window.setInterval(advanceRail, 4000);
+
+  vpOrbitStage.addEventListener('pointerenter', () => { hoverPaused = true; });
+  vpOrbitStage.addEventListener('pointerleave', () => { hoverPaused = false; });
+  vpOrbitStage.addEventListener('focusin', () => { hoverPaused = true; });
+  vpOrbitStage.addEventListener('focusout', () => { hoverPaused = false; });
+
+  if ('IntersectionObserver' in window) {
+    const orbitObserver = new IntersectionObserver((entries) => {
+      inView = entries.some((entry) => entry.isIntersecting);
+    }, { threshold: 0.1 });
+    orbitObserver.observe(vpOrbitStage);
+  }
+
+  updateSpotlightHub(0);
+  window.requestAnimationFrame(tick);
 }
 
 vmClose.addEventListener('click', closeVideoModal);
@@ -2485,7 +2897,7 @@ const EN_SINGLE_HTML = [
   ['#about-us .about-card:nth-child(2) h3', 'Our Journey in Brief'],
   ['#video-proof .vp-head .eyebrow', 'Watch Real Inspections'],
   ['#video-proof .vp-head h2', 'Not Just Claims — <em>See How We Inspect</em>'],
-  ['#video-proof .vp-head p', '6 short M-Tech videos — swipe horizontally and choose a clip to watch.'],
+  ['#video-proof .vp-head p', 'All 6 short M-Tech videos rotating in one circle — tap any node or the center spotlight to play instantly.'],
   ['#video-proof .vp-foot .btn.wa', 'Book Your Inspection &amp; See Your Report'],
   ['#video-proof .vp-foot .btn.line:not(.video-detail-link)', 'Learn More About Zinc Testing'],
   ['#video-proof .vp-foot .video-detail-link', 'Explore the M-Tech AI Assistant'],
@@ -2692,6 +3104,7 @@ function applyLang(lang){
       restoreOrigAttrs(card);
     }
   });
+  if (typeof window.syncVideoOrbitLang === 'function') window.syncVideoOrbitLang();
 
   // Search placeholder & dynamic labels/aria-labels
   if (svcSearch) {
