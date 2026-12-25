@@ -60,4 +60,15 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://mtechegy.github.io/MTECH/videos/whatsapp-ai-car-diagnostics/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://mtechegy.github.io/MTECH/images/ai-eval.webp</video:thumbnail_loc>
+      <video:title>مساعد M-Tech الذكي عبر واتساب لتوجيه استفسارات أعطال السيارات</video:title>
+      <video:description>مساعد متاح على مدار الساعة لاستقبال استفسارات العملاء وتقديم إرشادات فنية أولية لفهم أعراض أعطال السيارات، والتعريف بالخدمات والباقات والمواعيد. الإرشاد الأولي لا يُعد تشخيصاً نهائياً ولا يغني عن الفحص الفعلي.</video:description>
+      <video:content_loc>https://mtechegy.github.io/MTECH/videos/mtech-whatsapp-ai-car-diagnostics-mahalla.mp4</video:content_loc>
+      <video:publication_date>2026-12-25T00:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
