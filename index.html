@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head><meta charset="utf-8">
+<script>/* Prevent browsers from restoring a stale vertical position on a fresh root-page load. Keep explicit hash navigation intact. */
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.addEventListener("pageshow", function (event) {
+  if (!event.persisted && !location.hash) requestAnimationFrame(function () { window.scrollTo(0, 0); });
+});
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>فحص سيارات قبل الشراء بالمحلة الكبرى | كمبيوتر وزنك وUV – M-Tech</title>
 <meta name="description" content="M-Tech لفحص السيارات قبل الشراء في المحلة الكبرى: فحص الهيكل والدهان بالميكرون والزنك وUV، وتشخيص الكمبيوتر وLive Data وبرمجة TPMS. احجز على واتساب.">
