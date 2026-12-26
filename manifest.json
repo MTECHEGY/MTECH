@@ -27,6 +27,11 @@
       "url": "./buyer-checklist/"
     },
     {
+      "name": "خريطة الدهان والميكرون",
+      "short_name": "خريطة الدهان",
+      "url": "./paint-map/"
+    },
+    {
       "name": "فحص قبل الشراء",
       "short_name": "قبل الشراء",
       "url": "./pre-purchase-car-inspection/"

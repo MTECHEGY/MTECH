@@ -31,3 +31,11 @@ https://mtechegy.github.io/MTECH/delta/tanta/
 https://mtechegy.github.io/MTECH/delta/mansoura/
 https://mtechegy.github.io/MTECH/delta/kafr-el-sheikh/
 https://mtechegy.github.io/MTECH/delta/samanoud-zifta/
+https://mtechegy.github.io/MTECH/paint-map/
+https://mtechegy.github.io/MTECH/brands/
+https://mtechegy.github.io/MTECH/brands/hyundai/
+https://mtechegy.github.io/MTECH/brands/kia/
+https://mtechegy.github.io/MTECH/brands/toyota/
+https://mtechegy.github.io/MTECH/brands/nissan/
+https://mtechegy.github.io/MTECH/brands/skoda-vw/
+https://mtechegy.github.io/MTECH/brands/mg-chery/
