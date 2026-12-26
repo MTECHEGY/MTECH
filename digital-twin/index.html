@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060d14">
+<title>M-Tech Digital Twin — فحص رقمي تفاعلي لحالات حقيقية | سيارات مصر</title>
+<meta name="description" content="استكشف نسختين رقميتين تفاعليتين (2D Digital Twin) من تقارير فحص حقيقية مُخفاة البيانات: إم جي 5 موديل 2022 (99%) وسكودا أوكتافيا 2005 (95% مع حظر جوهري). اضغط على أي جزء لعرض القياسات الفعلية.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://mtechegy.github.io/MTECH/digital-twin/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="M-Tech سيارات مصر">
+<meta property="og:url" content="https://mtechegy.github.io/MTECH/digital-twin/">
+<meta property="og:title" content="M-Tech Digital Twin — تصفّح تقارير فحص حقيقية على مجسم السيارة">
+<meta property="og:description" content="اضغط على أي قطعة أو نظام (المحرك، الفتيس، الكمبيوتر، الصاج والزنك) وشاهد القراءات الحقيقية وقارن بين سيارة 99% وحالة حظر جوهري 95%.">
+<meta property="og:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://mtechegy.github.io/MTECH/digital-twin/#app","name":"M-Tech Digital Twin — مستكشف الفحص التفاعلي","url":"https://mtechegy.github.io/MTECH/digital-twin/","applicationCategory":"UtilitiesApplication","operatingSystem":"All","inLanguage":"ar-EG","isAccessibleForFree":true,"description":"نسخة رقمية تفاعلية 2D مرتبطة ببيانات فحص حقيقية مُخفاة الهوية من مقر M-Tech بالمحلة الكبرى لاستعراض قراءات الميكرون والزنك (+Zn) والـ UV وأنظمة المحرك والفتيس والكمبيوتر.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mtechegy.github.io/MTECH/"},{"@type":"ListItem","position":2,"name":"حالات فحص حقيقية","item":"https://mtechegy.github.io/MTECH/case-studies/"},{"@type":"ListItem","position":3,"name":"Digital Twin التفاعلي","item":"https://mtechegy.github.io/MTECH/digital-twin/"}]}
+]}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#050c14;--panel:#0c1c2b;--panel2:#081420;--line:#1f3d50;--text:#edf5f8;--muted:#adc2ce;--cyan:#38d4e8;--green:#20d58a;--gold:#f5c451;--red:#ef5350;--orange:#ff9f43}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 18% 0%,rgba(56,212,232,.14),transparent 42%),radial-gradient(circle at 85% 20%,rgba(32,213,138,.09),transparent 40%),linear-gradient(170deg,#050c14,#091927 60%,#050c14);color:var(--text);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.75}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1080px,calc(100% - 26px));margin:0 auto}
+.top{padding:14px 0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(5,12,20,.92);backdrop-filter:blur(10px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:900;color:#fff;font-size:19px}
+.brand b{color:var(--cyan)}
+.top-nav{display:flex;gap:14px;font-size:13px;font-weight:700}
+.top-nav a{color:var(--muted)}
+.crumb{color:var(--muted);font-size:13px;margin:18px 0 8px}
+.eyebrow{color:var(--cyan);font-weight:800;font-size:13px}
+h1{font-size:clamp(24px,4.5vw,38px);line-height:1.35;margin:6px 0 8px}
+.lead{color:var(--muted);font-size:16px;margin:0;max-width:780px}
+.switcher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.car-switch{background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:14px 16px;text-align:right;cursor:pointer;color:var(--text);font-family:inherit;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:all .18s}
+.car-switch:hover{border-color:var(--cyan)}
+.car-switch.on-good{border-color:var(--green);background:rgba(32,213,138,.11);box-shadow:0 0 28px rgba(32,213,138,.12)}
+.car-switch.on-hold{border-color:var(--red);background:rgba(239,83,80,.11);box-shadow:0 0 28px rgba(239,83,80,.12)}
+.car-switch strong{display:block;font-size:16px;color:#fff}
+.car-switch small{display:block;font-size:12px;color:var(--muted)}
+.score-pill{min-width:64px;text-align:center;font-weight:900;font-size:22px;padding:6px 10px;border-radius:12px;border:1px solid var(--line);background:var(--panel2)}
+.score-pill.g{color:var(--green);border-color:rgba(32,213,138,.55)}
+.score-pill.r{color:#ff8a88;border-color:rgba(239,83,80,.55)}
+.verdict-bar{border-radius:14px;padding:12px 16px;margin-bottom:16px;font-size:14px;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.verdict-bar.g{background:rgba(32,213,138,.09);border-color:rgba(32,213,138,.45);color:#d7f5e8}
+.verdict-bar.r{background:rgba(239,83,80,.09);border-color:rgba(239,83,80,.48);color:#ffdad9}
+.grid-main{display:grid;grid-template-columns:minmax(290px,430px) minmax(0,1fr);gap:18px;align-items:start}
+.card{background:rgba(12,28,43,.92);border:1px solid var(--line);border-radius:18px;padding:18px}
+.blueprint-box{position:relative;background:radial-gradient(circle at 50% 50%,rgba(56,212,232,.09),transparent 70%),linear-gradient(rgba(56,212,232,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(56,212,232,.04) 1px,transparent 1px);background-size:auto,24px 24px,24px 24px;border-radius:14px;padding:12px;border:1px solid rgba(56,212,232,.18)}
+.car-svg{width:100%;max-width:330px;margin:0 auto;display:block;user-select:none}
+.pz{stroke-width:2.2;cursor:pointer;transition:fill .18s,stroke .18s,filter .18s}
+.pz:hover{filter:brightness(1.22);stroke:#fff}
+.pz.sel{stroke:#fff !important;stroke-width:4;filter:drop-shadow(0 0 8px rgba(56,212,232,.65))}
+.pz.ok{fill:rgba(32,213,138,.30);stroke:#20d58a}
+.pz.warn{fill:rgba(245,196,81,.36);stroke:#f5c451}
+.pz.crit{fill:rgba(239,83,80,.42);stroke:#ef5350}
+.plbl{fill:#fff;font-size:10.5px;font-weight:800;text-anchor:middle;pointer-events:none;font-family:'Cairo',Tahoma,sans-serif}
+.pval{fill:#daf3fa;font-size:9.5px;font-weight:700;text-anchor:middle;pointer-events:none}
+.sys-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}
+.sys-btn{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:8px 10px;color:var(--text);font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;text-align:center;transition:all .16s}
+.sys-btn:hover{border-color:var(--cyan)}
+.sys-btn.ok{border-color:rgba(32,213,138,.45)}
+.sys-btn.warn{border-color:rgba(245,196,81,.55);color:#ffe4a0}
+.sys-btn.crit{border-color:rgba(239,83,80,.55);color:#ffaaa8}
+.sys-btn.sel{background:rgba(56,212,232,.18);border-color:#fff;color:#fff}
+.sys-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:5px}
+.sys-dot.ok{background:var(--green)}
+.sys-dot.warn{background:var(--gold)}
+.sys-dot.crit{background:var(--red)}
+.detail-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.detail-head h2{margin:0;font-size:22px;color:#fff}
+.st-badge{padding:4px 12px;border-radius:999px;font-size:12px;font-weight:800}
+.st-badge.ok{background:rgba(32,213,138,.14);color:var(--green);border:1px solid rgba(32,213,138,.5)}
+.st-badge.warn{background:rgba(245,196,81,.14);color:var(--gold);border:1px solid rgba(245,196,81,.5)}
+.st-badge.crit{background:rgba(239,83,80,.15);color:#ff9492;border:1px solid rgba(239,83,80,.55)}
+.kv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.kv{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.kv small{display:block;font-size:12px;color:var(--muted)}
+.kv strong{display:block;font-size:16px;color:#fff;margin-top:2px}
+.detail-note{background:rgba(6,13,20,.65);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14px;color:#d6e7f0;margin-top:10px}
+.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:10px;font-weight:800;font-size:14px;text-decoration:none}
+.btn.primary{background:var(--green);color:#052116}
+.btn.alt{background:transparent;border:1px solid var(--cyan);color:var(--cyan)}
+.cmp-wrap{overflow-x:auto}
+table.cmp{width:100%;border-collapse:collapse;font-size:14px}
+table.cmp th,table.cmp td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--line)}
+table.cmp th{color:var(--cyan);background:#091826;font-weight:800}
+.ok-t{color:var(--green);font-weight:800}
+.warn-t{color:var(--gold);font-weight:800}
+.crit-t{color:#ff8a88;font-weight:800}
+.privacy{border-right:4px solid var(--cyan);background:rgba(56,212,232,.07);padding:11px 14px;border-radius:10px;color:#cdeaf0;font-size:13px;margin:16px 0}
+footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media(max-width:860px){.grid-main,.switcher{grid-template-columns:1fr}.top-nav{display:none}}
+@media(max-width:520px){.kv-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">M-<b>Tech</b> سيارات مصر</a>
+    <nav class="top-nav" aria-label="روابط سريعة">
+      <a href="../case-studies/">الحالات الحقيقية</a>
+      <a href="../paint-map/">خريطة الدهان</a>
+      <a href="../brands/">أدلة الماركات</a>
+      <a href="../buyer-checklist/">قائمة المعاينة</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="../">الرئيسية</a> ← <a href="../case-studies/">حالات فحص حقيقية</a> ← Digital Twin التفاعلي</div>
+  <section>
+    <div class="eyebrow">M-Tech Digital Twin · بيانات فحص حقيقية 100% · خفيف وسريع على الموبايل</div>
+    <h1>استكشف السيارة رقميًا قبل ما تشتري</h1>
+    <p class="lead">بدل ما تقرأ أرقام جامدة، اختار حالة فحص حقيقية واضغط على أي قطعة في مجسم السيارة أو أي نظام (المحرك، الفتيس، الكمبيوتر، الأمان، الكهرباء) لتشوف القراءة الفعلية بالميكرون وحالة الزنك والـ UV وكود السكانر.</p>
+    <div class="privacy">جميع القراءات مأخوذة من تقارير فحص حقيقية داخل مقر M-Tech بالمحلة الكبرى بعد حذف كافة البيانات الشخصية وأرقام اللوحات والتقارير.</div>
+  </section>
+
+  <div class="switcher" role="tablist" aria-label="اختيار حالة الفحص">
+    <button type="button" class="car-switch on-good" id="btnMg" role="tab" aria-selected="true">
+      <div><strong>إم جي 5 — 2022</strong><small>97,411 كم · 52/52 بند · ثقة 92%</small></div>
+      <span class="score-pill g">99%</span>
+    </button>
+    <button type="button" class="car-switch" id="btnSkoda" role="tab" aria-selected="false">
+      <div><strong>سكودا أوكتافيا — 2005</strong><small>257,931 كم · 52/52 بند · قرار حظر جوهري</small></div>
+      <span class="score-pill r">95%</span>
+    </button>
+  </div>
+
+  <div class="verdict-bar g" id="verdictBar">
+    <span id="verdictTxt"><strong>القرار الهندسي:</strong> ممتاز — فابريكا بالكامل ويُنصح بالشراء مع استيضاح ملاحظتين بسيطتين.</span>
+    <a id="verdictLink" href="../case-studies/mg-5-2022/" style="font-weight:800">اقرأ التقرير الكامل ←</a>
+  </div>
+
+  <div class="grid-main">
+    <section class="card">
+      <div class="blueprint-box">
+        <svg class="car-svg" viewBox="0 0 320 500" role="img" aria-label="مجسم السيارة الرقمي التفاعلي">
+          <rect x="26" y="84" width="18" height="60" rx="6" fill="#091623" stroke="#2c4e64" stroke-width="2"/>
+          <rect x="276" y="84" width="18" height="60" rx="6" fill="#091623" stroke="#2c4e64" stroke-width="2"/>
+          <rect x="26" y="346" width="18" height="60" rx="6" fill="#091623" stroke="#2c4e64" stroke-width="2"/>
+          <rect x="276" y="346" width="18" height="60" rx="6" fill="#091623" stroke="#2c4e64" stroke-width="2"/>
+          <path d="M98 158 Q160 138 222 158 L212 192 Q160 180 108 192 Z" fill="#07121d" stroke="#274b62" stroke-width="2"/>
+          <path d="M108 322 Q160 334 212 322 L222 354 Q160 370 98 354 Z" fill="#07121d" stroke="#274b62" stroke-width="2"/>
+          <path d="M88 30 Q160 10 232 30 L244 46 L76 46 Z" fill="#0d2132" stroke="#2a4c63" stroke-width="2"/>
+          <path d="M76 456 L244 456 L232 474 Q160 490 88 474 Z" fill="#0d2132" stroke="#2a4c63" stroke-width="2"/>
+
+          <g data-zone="hood"><path class="pz" d="M88 48 L232 48 L222 152 Q160 134 98 152 Z"/><text class="plbl" x="160" y="96">الكبوت</text><text class="pval" x="160" y="112" data-zv="hood">—</text></g>
+          <g data-zone="roof"><path class="pz" d="M106 196 Q160 186 214 196 L214 318 Q160 328 106 318 Z"/><text class="plbl" x="160" y="254">السقف</text><text class="pval" x="160" y="270" data-zv="roof">—</text></g>
+          <g data-zone="trunk"><path class="pz" d="M98 358 Q160 374 222 358 L232 452 L88 452 Z"/><text class="plbl" x="160" y="402">الشنطة والحوض</text><text class="pval" x="160" y="418" data-zv="trunk">—</text></g>
+
+          <g data-zone="fender_fl"><path class="pz" d="M46 68 Q62 50 84 48 L92 156 L46 162 Z"/><text class="plbl" x="68" y="102">رفرف</text><text class="pval" x="68" y="117" data-zv="fender_fl">—</text></g>
+          <g data-zone="fender_fr"><path class="pz" d="M236 48 Q258 50 274 68 L274 162 L228 156 Z"/><text class="plbl" x="252" y="102">رفرف</text><text class="pval" x="252" y="117" data-zv="fender_fr">—</text></g>
+
+          <g data-zone="door_fl"><path class="pz" d="M46 166 L96 164 L102 254 L46 254 Z"/><text class="plbl" x="72" y="206">باب أ.ش</text><text class="pval" x="72" y="222" data-zv="door_fl">—</text></g>
+          <g data-zone="door_fr"><path class="pz" d="M224 164 L274 166 L274 254 L218 254 Z"/><text class="plbl" x="248" y="206">باب أ.ي</text><text class="pval" x="248" y="222" data-zv="door_fr">—</text></g>
+
+          <g data-zone="door_rl"><path class="pz" d="M46 258 L102 258 L96 342 L46 342 Z"/><text class="plbl" x="72" y="298">باب خ.ش</text><text class="pval" x="72" y="314" data-zv="door_rl">—</text></g>
+          <g data-zone="door_rr"><path class="pz" d="M218 258 L274 258 L274 342 L224 342 Z"/><text class="plbl" x="248" y="298">باب خ.ي</text><text class="pval" x="248" y="314" data-zv="door_rr">—</text></g>
+
+          <g data-zone="quarter_rl"><path class="pz" d="M46 346 L94 346 L84 452 Q58 450 46 428 Z"/><text class="plbl" x="68" y="394">رفرف خ</text><text class="pval" x="68" y="409" data-zv="quarter_rl">—</text></g>
+          <g data-zone="quarter_rr"><path class="pz" d="M226 346 L274 346 L274 428 Q262 450 236 452 Z"/><text class="plbl" x="252" y="394">رفرف خ</text><text class="pval" x="252" y="409" data-zv="quarter_rr">—</text></g>
+
+          <text x="160" y="495" fill="#8fb0c2" font-size="10" font-weight="800" text-anchor="middle" font-family="Cairo,Tahoma,sans-serif">اضغط على أي قطعة أو اختر نظامًا من الأسفل</text>
+        </svg>
+      </div>
+
+      <div class="sys-strip" id="sysStrip"></div>
+    </section>
+
+    <section class="card" id="detailCard" aria-live="polite"></section>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2 style="margin:0 0 10px;font-size:21px">مقارنة سريعة: إم جي 5 (99%) vs سكودا أوكتافيا (95%)</h2>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <thead><tr><th>البند</th><th>إم جي 5 — 2022</th><th>سكودا أوكتافيا — 2005</th></tr></thead>
+        <tbody>
+          <tr><td>النتيجة الإجمالية</td><td class="ok-t">99% — ممتاز</td><td class="warn-t">95% (موقوف مؤقتًا بحظر جوهري)</td></tr>
+          <tr><td>مرجع الميكرون / الأساس</td><td>90–125 µm / 114 µm</td><td>90–130 µm / 86 µm</td></tr>
+          <tr><td>الصاج والزنك الخارجي</td><td class="ok-t">كله فابريكا + زنك سليم</td><td class="warn-t">رفرف أ.ي 200 µm + معجون خفيف</td></tr>
+          <tr><td>أرضية الشنطة وحوض الاستبن</td><td class="ok-t">114 µm — زنك سليم</td><td class="crit-t">105 µm + خبطة بسيطة (Zn غير متاح)</td></tr>
+          <tr><td>فحص UV 365nm</td><td class="ok-t">سليم بدون لحام مخفي</td><td class="ok-t">سليم بدون لحام مخفي</td></tr>
+          <tr><td>أعطال الكمبيوتر</td><td class="warn-t">U1785 Pending (TCM)</td><td class="warn-t">ملاحظة Live Data لحساس شكمان البيئة</td></tr>
+          <tr><td>المحرك والترشيح</td><td class="ok-t">ممتاز وجاف تمامًا</td><td class="warn-t">صوت خفيف + ترشيح زيت بسيط</td></tr>
+          <tr><td>السوائل والكاوتش</td><td class="warn-t">نقص زيت فرامل · نقشة 7/6 مم</td><td class="ok-t">زيت فرامل آمن · نقشة 6 مم</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">M-Tech سيارات مصر — المقر الثابت: المحلة الكبرى، شارع الفضالي · <a href="../">الرئيسية</a> · <a href="../case-studies/">الحالات الحقيقية</a> · <a href="../paint-map/">خريطة الدهان الخاصة بك</a> · <a href="../brands/">أدلة الماركات</a></div>
+</footer>
+
+<script>
+(function(){
+  const WA = 'https://wa.me/201126255508';
+  const CARS = {
+    mg: {
+      tone:'g',
+      name:'إم جي 5 — 2022',
+      ref:'90–125 µm (الأساس 114 µm)',
+      verdict:'<strong>القرار الهندسي:</strong> ممتاز (99%) — فابريكا بالكامل ويُنصح بالشراء مع استيضاح ملاحظتين بسيطتين قبل الاستلام.',
+      reportUrl:'../case-studies/mg-5-2022/',
+      zones:{
+        hood:{t:'الكبوت',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم (UV 365nm)',n:'ضمن النطاق المرجعي للسيارة مع طبقة زنك سليمة وتلميع متجانس.'},
+        roof:{t:'السقف',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم (UV 365nm)',n:'سليم فابريكا بالكامل دون أي مؤشرات إعادة دهان أو إصلاح.'},
+        trunk:{t:'الشنطة وأرضية الحوض',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم (UV 365nm)',n:'الشنطة الخارجية وأرضية الشنطة وحوض الإطار الاحتياطي كلها فابريكا بالكامل وزنك سليم.'},
+        fender_fr:{t:'رفرف أمامي يمين',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم',n:'قراءة متماسكة مع متوسط السيارة (114 µm) وزنك سليم.'},
+        fender_fl:{t:'رفرف أمامي شمال',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل ضمن النطاق المرجعي.'},
+        door_fr:{t:'باب أمامي يمين',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل دون أي ملاحظات.'},
+        door_fl:{t:'باب أمامي شمال',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل دون أي ملاحظات.'},
+        door_rr:{t:'باب خلفي يمين',st:'ok',lbl:'سليم / فابريكا',m:'108 µm',z:'سليم (+Zn)',uv:'سليم',n:'تباين مصنعي طفيف ومقبول جدًا (108 µm) مع زنك سليم.'},
+        door_rl:{t:'باب خلفي شمال',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        quarter_rr:{t:'رفرف خلفي يمين',st:'ok',lbl:'سليم / فابريكا',m:'120 µm',z:'سليم (+Zn)',uv:'سليم',n:'داخل النطاق المرجعي (90–125 µm) مع زنك سليم بالكامل.'},
+        quarter_rl:{t:'رفرف خلفي شمال',st:'ok',lbl:'سليم / فابريكا',m:'114 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        engine:{t:'المحرك والترشيحات',st:'ok',lbl:'ممتاز وجاف',m:'أداء ممتاز',z:'—',uv:'—',n:'لا توجد أصوات غير طبيعية أو ترشيحات زيت أو مياه تبريد.'},
+        gearbox:{t:'الفتيس (ناقل الحركة)',st:'ok',lbl:'ممتاز',m:'نقلات ناعمة',z:'—',uv:'—',n:'الأداء العملي ممتاز أثناء الفحص والتجربة، مع توصية بمتابعة كود الاتصال Pending بوحدة TCM.'},
+        ecu:{t:'الكمبيوتر والأكواد (OBD)',st:'warn',lbl:'ملاحظة انتظار (Pending)',m:'U1785',z:'9/10 أنظمة سليمة',uv:'TCM',n:'رصد كود U1785 (CAN Frame Invalid 0x185) في حالة Pending على وحدة TCM دون لمبة عطل نشطة — يُنصح بإعادة القراءة للتأكد قبل التوقيع.'},
+        safety:{t:'الأمان والعفشة والكاوتش',st:'ok',lbl:'سليم بالكامل',m:'7/6 مم نقشة',z:'ABS/SRS/TPMS سليم',uv:'لا توجد آثار غرق',n:'أنظمة الأمان والعفشة والفرامل والتوجيه ممتازة، ونقشة الإطارات 7 مم أمامي / 6 مم خلفي.'},
+        fluids:{t:'البطارية والسوائل',st:'warn',lbl:'ملاحظة زيت فرامل',m:'زيت ناقص',z:'بطارية وشحن ممتاز',uv:'600–1,500 ج.م تقديري',n:'رُصد نقص في زيت الفرامل — يُنصح بفحص سبب النقص وسمك التيل واستبدال الزيت بالكامل قبل الاستلام.'}
+      }
+    },
+    skoda: {
+      tone:'r',
+      name:'سكودا أوكتافيا — 2005',
+      ref:'90–130 µm (الأساس 86 µm)',
+      verdict:'<strong>القرار الهندسي:</strong> إيقاف مؤقت لحين الفحص التخصصي — رغم النسبة 95% بسبب ملاحظة أرضية الشنطة وحوض الاستبن.',
+      reportUrl:'../case-studies/skoda-octavia-2005/',
+      zones:{
+        hood:{t:'الكبوت',st:'ok',lbl:'سليم / فابريكا',m:'96 µm',z:'سليم (+Zn)',uv:'سليم (UV 365nm)',n:'ضمن النطاق المرجعي مع طبقة زنك سليمة.'},
+        roof:{t:'السقف',st:'ok',lbl:'سليم / فابريكا',m:'80 µm',z:'سليم (+Zn)',uv:'سليم (UV 365nm)',n:'سليم فابريكا بالكامل.'},
+        trunk:{t:'أرضية الشنطة وحوض الاستبن',st:'crit',lbl:'حظر جوهري — يلزم فحص',m:'105 µm (100–110)',z:'غير متاح للقياس',uv:'الشنطة الخارجية 80 µm سليم',n:'رُصدت خبطة بسيطة في أرضية الشنطة وحوض الإطار الاحتياطي مع عدم توفر قراءة الزنك — تم تفعيل قرار إيقاف التوصية بالشراء لحين الفحص الإنشائي التخصصي.'},
+        fender_fr:{t:'رفرف أمامي يمين',st:'warn',lbl:'رش / معجون خفيف',m:'200 µm',z:'غير متاح للقياس',uv:'سليم بدون لحام مخفي',n:'أعلى من المرجع (200 µm) مع آثار تلميع ورش ومعجون خفيف دون تأثير على سلامة الهيكل الأساسي.'},
+        fender_fl:{t:'رفرف أمامي شمال',st:'ok',lbl:'سليم / فابريكا',m:'86 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        door_fr:{t:'باب أمامي يمين',st:'ok',lbl:'سليم / فابريكا',m:'80 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        door_fl:{t:'باب أمامي شمال',st:'ok',lbl:'سليم / فابريكا',m:'88 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        door_rr:{t:'باب خلفي يمين',st:'ok',lbl:'سليم / فابريكا',m:'86 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        door_rl:{t:'باب خلفي شمال',st:'ok',lbl:'سليم / فابريكا',m:'84 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        quarter_rr:{t:'رفرف خلفي يمين',st:'ok',lbl:'سليم / فابريكا',m:'103 µm',z:'سليم (+Zn)',uv:'سليم',n:'ضمن النطاق المرجعي مع زنك سليم.'},
+        quarter_rl:{t:'رفرف خلفي شمال',st:'ok',lbl:'سليم / فابريكا',m:'86 µm',z:'سليم (+Zn)',uv:'سليم',n:'سليم فابريكا بالكامل.'},
+        engine:{t:'المحرك والترشيحات',st:'warn',lbl:'ملاحظة صوت + ترشيح',m:'صوت خفيف',z:'ترشيح زيت بسيط',uv:'يلزم كشف ميكانيكي',n:'صوت خفيف يحتاج فحصًا ميكانيكيًا دقيقًا (شدادات/سير توقيت/محرك) مع ترشيح زيت بسيط عند ممشى 257,931 كم.'},
+        gearbox:{t:'الفتيس (ناقل الحركة)',st:'ok',lbl:'سليم وممتاز',m:'نقلات ناعمة',z:'—',uv:'—',n:'استجابة الفتيس ونعومة النقلات ممتازة أثناء الفحص والتجربة.'},
+        ecu:{t:'الكمبيوتر وLive Data',st:'warn',lbl:'ملاحظة حساس شكمان',m:'لا توجد أكواد محفوظة',z:'حساس علبة البيئة',uv:'Live Data',n:'لم تُسجّل أكواد أعطال محفوظة، لكن البيانات الحية أظهرت ملاحظة على حساس شكمان علبة البيئة تحتاج فحصًا تفصيليًا.'},
+        safety:{t:'الأمان والعفشة والإضاءة',st:'warn',lbl:'إضاءة ومساحات',m:'6 مم نقشة',z:'ABS/SRS/TPMS سليم',uv:'600–1,800 ج.م تقديري',n:'الفرامل والتوجيه والعفشة والأمان ممتازة، بينما سُجّل عطل فانوس شبورة ومساحات تالفة تحتاج مراجعة.'},
+        fluids:{t:'البطارية والسوائل',st:'ok',lbl:'ممتاز وآمن',m:'رطوبة <1%',z:'بطارية وشحن ممتاز',uv:'لا توجد آثار غرق',n:'شحن البطارية ونسبة رطوبة زيت الفرامل ضمن الحدود الآمنة تمامًا.'}
+      }
+    }
+  };
+
+  const SYS_LIST = [
+    {id:'engine', label:'المحرك'},
+    {id:'gearbox', label:'الفتيس'},
+    {id:'ecu', label:'الكمبيوتر'},
+    {id:'safety', label:'الأمان والعفشة'},
+    {id:'fluids', label:'البطارية والسوائل'}
+  ];
+
+  let curCar = 'mg';
+  let curZone = 'trunk';
+
+  function render(){
+    const car = CARS[curCar];
+    const btnMg = document.getElementById('btnMg');
+    const btnSk = document.getElementById('btnSkoda');
+    btnMg.className = 'car-switch' + (curCar==='mg'?' on-good':'');
+    btnMg.setAttribute('aria-selected', curCar==='mg'?'true':'false');
+    btnSk.className = 'car-switch' + (curCar==='skoda'?' on-hold':'');
+    btnSk.setAttribute('aria-selected', curCar==='skoda'?'true':'false');
+
+    const vb = document.getElementById('verdictBar');
+    vb.className = 'verdict-bar ' + car.tone;
+    document.getElementById('verdictTxt').innerHTML = car.verdict;
+    document.getElementById('verdictLink').href = car.reportUrl;
+
+    document.querySelectorAll('[data-zone]').forEach(g => {
+      const z = g.dataset.zone;
+      const d = car.zones[z];
+      const sh = g.querySelector('.pz');
+      sh.setAttribute('class', 'pz ' + d.st + (curZone===z?' sel':''));
+      const tv = g.querySelector('[data-zv]');
+      if (tv) tv.textContent = d.m.split(' ')[0] + (d.m.includes('µm')?' µm':'');
+    });
+
+    const sysEl = document.getElementById('sysStrip');
+    sysEl.innerHTML = SYS_LIST.map(s => {
+      const d = car.zones[s.id];
+      return `<button type="button" class="sys-btn ${d.st}${curZone===s.id?' sel':''}" data-sys="${s.id}"><span class="sys-dot ${d.st}"></span>${s.label}</button>`;
+    }).join('');
+    sysEl.querySelectorAll('[data-sys]').forEach(b => b.addEventListener('click', () => {
+      curZone = b.dataset.sys;
+      render();
+    }));
+
+    const d = car.zones[curZone];
+    const waText = `السلام عليكم M-Tech، شفت نظام Digital Twin (${car.name} - بند: ${d.t}) وأرغب في حجز فحص لسيارتي.`;
+    document.getElementById('detailCard').innerHTML = `
+      <div class="detail-head">
+        <h2>${d.t}</h2>
+        <span class="st-badge ${d.st}">${d.lbl}</span>
+      </div>
+      <p style="margin:0 0 8px;color:var(--muted);font-size:13px">${car.name} · مرجع الميكرون: ${car.ref}</p>
+      <div class="kv-grid">
+        <div class="kv"><small>القراءة / الحالة</small><strong dir="auto">${d.m}</strong></div>
+        <div class="kv"><small>طبقة الزنك / التفاصيل</small><strong dir="auto">${d.z}</strong></div>
+        <div class="kv"><small>فحص UV / نطاق إضافي</small><strong dir="auto">${d.uv}</strong></div>
+        <div class="kv"><small>النتيجة لهذا البند</small><strong>${d.st==='ok'?'سليم ومطابق':d.st==='warn'?'ملاحظة للمراجعة':'حظر جوهري / تخصصي'}</strong></div>
+      </div>
+      <div class="detail-note">${d.n}</div>
+      <div class="detail-actions">
+        <a class="btn primary" href="${WA}?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener">احجز فحصًا بنفس المستوى (واتساب)</a>
+        <a class="btn alt" href="${car.reportUrl}">التقرير الكامل</a>
+        <a class="btn alt" href="../paint-map/">سجّل قراءات عربيتك</a>
+      </div>`;
+  }
+
+  document.getElementById('btnMg').addEventListener('click', () => { curCar = 'mg'; render(); });
+  document.getElementById('btnSkoda').addEventListener('click', () => { curCar = 'skoda'; render(); });
+  document.querySelectorAll('[data-zone]').forEach(g => g.addEventListener('click', () => {
+    curZone = g.dataset.zone;
+    render();
+  }));
+
+  render();
+})();
+</script>
+</body>
+</html>
