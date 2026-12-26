@@ -887,6 +887,162 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 .seo-service-links a{font-weight:700;color:var(--cyan);transition:color .16s ease}
 .seo-service-links a:hover{color:var(--emerald)}
 @media (max-width:639px){.ai-shell{padding:18px}.about-card{padding:18px}}
+
+/* ---- 18) Interactive M-Tech Lab (5 flagship tools) ---- */
+#interactive-lab{scroll-margin-top:78px;position:relative;overflow-x:clip;border-block:1px solid var(--line);background:radial-gradient(ellipse 70% 45% at 50% 0%,rgba(34,211,238,0.08),transparent 65%),linear-gradient(180deg,#060e17 0%,#050b11 100%)}
+.lab-head{max-width:740px;margin:0 auto 20px;text-align:center}
+.lab-head .eyebrow{justify-content:center}
+.lab-head h2{margin:6px 0 10px;font-size:clamp(1.42rem,3.6vw,2.08rem)}
+.lab-head h2 em{color:var(--emerald);font-style:normal}
+.lab-head p{margin:0;color:var(--mu);font-weight:600}
+
+.lab-tabs{display:flex;align-items:stretch;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 0 2px;margin:0 0 18px;border-bottom:1px solid var(--line)}
+.lab-tabs::-webkit-scrollbar{display:none}
+@media(min-width:900px){.lab-tabs{justify-content:center}}
+.lab-tab{position:relative;flex:0 0 auto;min-height:46px;padding:10px 15px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--mu);font:800 .88rem/1.3 'Cairo',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;transition:color .18s var(--ease),border-color .18s var(--ease),background-color .18s var(--ease);border-radius:10px 10px 0 0}
+.lab-tab svg{width:17px;height:17px;flex-shrink:0}
+.lab-tab:hover{color:var(--tx);background:rgba(34,211,238,0.05)}
+.lab-tab.on{color:var(--emerald);border-bottom-color:var(--emerald);background:rgba(34,229,138,0.07)}
+.lab-tab:focus-visible{outline:2px solid var(--emerald);outline-offset:-2px}
+
+.lab-shell{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(11,22,33,.94),rgba(6,13,20,.96));padding:18px;box-shadow:0 18px 46px rgba(0,0,0,.38);position:relative;overflow:hidden}
+.lab-shell::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(34,229,138,.55),rgba(34,211,238,.55),transparent)}
+@media(min-width:760px){.lab-shell{padding:26px}}
+.lab-panel{display:none;animation:labFade .26s var(--ease)}
+.lab-panel.on{display:block}
+@keyframes labFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+.lab-subhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.lab-subhead h3{margin:0;font-size:1.12rem;font-weight:800;color:#f3f8fc}
+.lab-subhead p{margin:3px 0 0;font-size:.88rem;color:var(--mu)}
+.lab-filter{display:flex;flex-wrap:wrap;gap:6px}
+.lab-filter button{min-height:36px;padding:5px 12px;border-radius:8px;border:1px solid var(--line);background:rgba(5,11,17,.6);color:#c9dbe9;font:700 .8rem 'Cairo',sans-serif;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease)}
+.lab-filter button.on{border-color:rgba(34,229,138,.5);background:rgba(34,229,138,.12);color:var(--emerald)}
+
+/* Tool 1: Dashboard Warning Lights */
+.dash-layout{display:grid;gap:16px}
+@media(min-width:860px){.dash-layout{grid-template-columns:1.25fr .95fr;align-items:start}}
+.dash-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:520px){.dash-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.dash-grid{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:860px){.dash-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1060px){.dash-grid{grid-template-columns:repeat(5,1fr)}}
+.dash-btn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:12px 8px;min-height:92px;border-radius:12px;border:1px solid var(--line);background:#07111a;color:#dbe8f3;font:700 .78rem/1.3 'Cairo',sans-serif;cursor:pointer;text-align:center;transition:transform .16s var(--ease),border-color .16s var(--ease),background-color .16s var(--ease)}
+.dash-btn:hover{transform:translateY(-2px);background:#0b1a28}
+.dash-btn .d-ic{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.dash-btn .d-ic svg{width:24px;height:24px}
+.dash-btn.sev-red{--sc:#ef4444}
+.dash-btn.sev-amber{--sc:#f59e0b}
+.dash-btn.sev-cyan{--sc:#22d3ee}
+.dash-btn .d-ic{color:var(--sc)}
+.dash-btn::before{content:"";position:absolute;top:8px;inset-inline-end:8px;width:7px;height:7px;border-radius:50%;background:var(--sc);opacity:.78}
+.dash-btn.on{border-color:var(--sc);background:color-mix(in srgb,var(--sc) 12%,#07111a);box-shadow:0 0 18px color-mix(in srgb,var(--sc) 24%,transparent)}
+.dash-btn.on::before{animation:labBeacon 1.6s ease-in-out infinite}
+@keyframes labBeacon{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.45}}
+
+.lab-card{border:1px solid var(--line);border-radius:14px;background:rgba(5,11,17,.86);padding:18px;display:flex;flex-direction:column;gap:12px}
+.lab-card.sev-red{border-color:rgba(239,68,68,.42)}
+.lab-card.sev-amber{border-color:rgba(245,158,11,.42)}
+.lab-card.sev-cyan{border-color:rgba(34,211,238,.42)}
+.dash-det-head{display:flex;align-items:center;gap:12px}
+.dash-det-ic{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.dash-det-ic svg{width:28px;height:28px}
+.lab-card.sev-red .dash-det-ic{color:#ef4444;border-color:rgba(239,68,68,.45);background:rgba(239,68,68,.1)}
+.lab-card.sev-amber .dash-det-ic{color:#f59e0b;border-color:rgba(245,158,11,.45);background:rgba(245,158,11,.1)}
+.lab-card.sev-cyan .dash-det-ic{color:#22d3ee;border-color:rgba(34,211,238,.45);background:rgba(34,211,238,.1)}
+.dash-det-head h4{margin:0;font-size:1.05rem;font-weight:800;color:#f3f8fc}
+.dash-det-head small{color:var(--mu);font-size:.82rem;font-weight:700;direction:ltr;display:inline-block}
+.sev-tag{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:8px;font-size:.82rem;font-weight:800;width:fit-content}
+.lab-card.sev-red .sev-tag{color:#fecaca;background:rgba(239,68,68,.15);border:1px solid rgba(239,68,68,.42)}
+.lab-card.sev-amber .sev-tag{color:#fde68a;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.4)}
+.lab-card.sev-cyan .sev-tag{color:#a5f3fc;background:rgba(34,211,238,.13);border:1px solid rgba(34,211,238,.38)}
+.lab-list{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:.88rem;color:#d6e4f0}
+.lab-list li{position:relative;padding-inline-start:16px;line-height:1.55}
+.lab-list li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--emerald)}
+.lab-note{font-size:.84rem;color:#b8cfe0;padding:10px 12px;border-radius:10px;background:rgba(16,33,48,.55);border-inline-start:3px solid var(--cyan);line-height:1.6;margin:0}
+.lab-cta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.lab-cta-row .btn{min-height:42px;padding:8px 16px;font-size:.88rem;border-radius:10px}
+
+/* Tool 2: 3-Tap Inspection Matcher */
+.matcher-grid{display:grid;gap:16px}
+@media(min-width:860px){.matcher-grid{grid-template-columns:1.15fr .85fr;align-items:start}}
+.matcher-steps{display:grid;gap:14px}
+.m-step{padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(5,11,17,.62)}
+.m-step-title{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:.92rem;font-weight:800;color:#eaf4fb}
+.m-step-num{width:24px;height:24px;border-radius:6px;background:rgba(34,229,138,.12);border:1px solid rgba(34,229,138,.4);color:var(--emerald);font-size:.76rem;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
+.m-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px}
+.m-opt{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#08131e;color:#d0e1ee;font:700 .84rem/1.35 'Cairo',sans-serif;cursor:pointer;text-align:center;transition:border-color .16s var(--ease),background-color .16s var(--ease),color .16s var(--ease)}
+.m-opt:hover{border-color:rgba(34,211,238,.45);color:#fff}
+.m-opt.on{border-color:var(--emerald);background:rgba(34,229,138,.12);color:var(--emerald)}
+.m-rec-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;font-weight:800}
+.m-rec-meta span{padding:5px 10px;border-radius:8px;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.28);color:var(--cyan)}
+.m-rec-title{margin:0;font-size:1.18rem;font-weight:900;color:var(--emerald);line-height:1.35}
+
+/* Tool 3: Zinc (+Zn) vs Micron Before/After Slider */
+.zn-compare-grid{display:grid;gap:16px}
+@media(min-width:900px){.zn-compare-grid{grid-template-columns:1.3fr .7fr;align-items:start}}
+.zn-stage{--zn-split:50%;direction:ltr;position:relative;border:1px solid var(--line-strong);border-radius:16px;overflow:hidden;background:#040a11;aspect-ratio:16/10;min-height:240px;user-select:none;touch-action:pan-y}
+.zn-layer{position:absolute;inset:0;width:100%;height:100%;display:block}
+.zn-layer-after{clip-path:inset(0 0 0 var(--zn-split));-webkit-clip-path:inset(0 0 0 var(--zn-split))}
+.zn-stage svg{width:100%;height:100%;display:block}
+.zn-divider{position:absolute;top:0;bottom:0;left:var(--zn-split);width:2px;background:var(--emerald);box-shadow:0 0 14px rgba(34,229,138,.8);pointer-events:none;transform:translateX(-1px);z-index:3}
+.zn-handle{position:absolute;top:50%;left:var(--zn-split);width:42px;height:42px;border-radius:50%;transform:translate(-50%,-50%);background:#061119;border:2px solid var(--emerald);box-shadow:0 0 20px rgba(34,229,138,.45);display:flex;align-items:center;justify-content:center;color:var(--emerald);font:900 15px/1 sans-serif;pointer-events:none;z-index:4}
+.zn-badge-l,.zn-badge-r{position:absolute;top:12px;z-index:2;padding:5px 10px;border-radius:8px;font-size:.76rem;font-weight:800;backdrop-filter:blur(6px);pointer-events:none}
+.zn-badge-l{left:12px;background:rgba(6,24,18,.88);border:1px solid rgba(34,229,138,.55);color:var(--emerald)}
+.zn-badge-r{right:12px;background:rgba(36,12,14,.9);border:1px solid rgba(239,68,68,.55);color:#fca5a5}
+.zn-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:5}
+.zn-range:focus-visible ~ .zn-handle{outline:3px solid var(--cyan);outline-offset:3px}
+.zn-readouts{display:grid;gap:10px}
+.zn-meter{padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(5,11,17,.85)}
+.zn-meter b{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;margin-bottom:4px}
+.zn-meter small{color:var(--mu);font-size:.82rem;line-height:1.5;display:block}
+.zn-meter.good b span{color:var(--emerald)}
+.zn-meter.warn b span{color:#f87171}
+.zn-quick-btns{display:flex;gap:8px;flex-wrap:wrap}
+.zn-quick-btns button{flex:1 1 110px;min-height:38px;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:#08131e;color:#d6e4f0;font:700 .8rem 'Cairo',sans-serif;cursor:pointer}
+.zn-quick-btns button:hover{border-color:var(--emerald);color:var(--emerald)}
+
+/* Tool 4: Interactive Car Blueprint Map */
+.carmap-grid{display:grid;gap:16px;align-items:start}
+@media(min-width:860px){.carmap-grid{grid-template-columns:1.15fr .95fr}}
+.carmap-stage{position:relative;border:1px solid var(--line);border-radius:16px;background:radial-gradient(circle at 50% 50%,rgba(34,211,238,.08),transparent 65%),#060f18;padding:16px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.carmap-svg{width:100%;max-width:460px;height:auto;display:block}
+.car-zone{cursor:pointer;outline:none}
+.car-zone .cz-hit{fill:rgba(34,211,238,.07);stroke:rgba(34,211,238,.36);stroke-width:1.4;transition:fill .18s var(--ease),stroke .18s var(--ease)}
+.car-zone:hover .cz-hit,.car-zone:focus-visible .cz-hit{fill:rgba(34,229,138,.18);stroke:var(--emerald)}
+.car-zone.on .cz-hit{fill:rgba(34,229,138,.26);stroke:var(--emerald);stroke-width:2.2}
+.car-zone .cz-dot{fill:var(--cyan);transition:fill .18s var(--ease)}
+.car-zone.on .cz-dot{fill:var(--emerald)}
+.car-zone .cz-pulse{fill:none;stroke:var(--emerald);stroke-width:1.8;opacity:0;transform-origin:center;transform-box:fill-box}
+.car-zone.on .cz-pulse{animation:czPulse 1.8s ease-out infinite}
+@keyframes czPulse{0%{transform:scale(.75);opacity:.9}100%{transform:scale(2.1);opacity:0}}
+.car-zone-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.car-zone-pills button{min-height:34px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:#08131e;color:#c9dbe9;font:700 .78rem 'Cairo',sans-serif;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease)}
+.car-zone-pills button.on{border-color:var(--emerald);background:rgba(34,229,138,.12);color:var(--emerald)}
+
+/* Tool 5: Pre-Purchase Risk & Negotiation Meter */
+.risk-grid{display:grid;gap:16px}
+@media(min-width:860px){.risk-grid{grid-template-columns:1.15fr .85fr;align-items:start}}
+.risk-items{display:grid;gap:8px;grid-template-columns:1fr}
+@media(min-width:520px){.risk-items{grid-template-columns:1fr 1fr}}
+.risk-check{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#07111a;color:#d6e4f0;font:700 .84rem/1.4 'Cairo',sans-serif;cursor:pointer;transition:border-color .16s var(--ease),background-color .16s var(--ease);text-align:right}
+.risk-check input{accent-color:var(--emerald);width:18px;height:18px;margin:2px 0 0;flex-shrink:0;cursor:pointer}
+.risk-check.checked{border-color:rgba(245,158,11,.55);background:rgba(245,158,11,.08);color:#fff7e6}
+.risk-check small{display:block;color:var(--mu);font-size:.76rem;font-weight:600;margin-top:2px}
+.risk-gauge-wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.risk-svg{width:190px;max-width:100%;height:auto;display:block}
+.risk-arc-bg{fill:none;stroke:rgba(148,171,191,.18);stroke-width:14;stroke-linecap:round}
+.risk-arc-val{fill:none;stroke:var(--emerald);stroke-width:14;stroke-linecap:round;transition:stroke-dashoffset .4s var(--ease),stroke .3s ease}
+.risk-score-num{font:900 2rem/1 'Cairo',sans-serif;color:#f3f8fc;font-variant-numeric:tabular-nums;margin-top:-26px}
+.risk-level{font-size:1rem;font-weight:900;margin-top:4px}
+.risk-reset-btn{min-height:38px;padding:6px 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--mu);font:700 .8rem 'Cairo',sans-serif;cursor:pointer}
+.risk-reset-btn:hover{color:var(--tx);border-color:var(--line-strong)}
+.age-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;align-items:center}
+.age-row > span{font-size:.82rem;font-weight:800;color:var(--mu);margin-inline-end:4px}
+.age-row button{min-height:34px;padding:4px 11px;border-radius:8px;border:1px solid var(--line);background:#08131e;color:#c9dbe9;font:700 .78rem 'Cairo',sans-serif;cursor:pointer}
+.age-row button.on{border-color:var(--cyan);background:rgba(34,211,238,.12);color:var(--cyan)}
+html[dir="ltr"] .lab-card,html[dir="ltr"] .risk-check,html[dir="ltr"] .m-opt{text-align:left}
+html[dir="ltr"] .lab-tabs{direction:ltr}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://mtechegy.github.io/MTECH/#business","name":"M-Tech Cars Egypt","alternateName":"أم تك (M-Tech) سيارات مصر","url":"https://mtechegy.github.io/MTECH/","telephone":"+201126255508","priceRange":"EGP 600+","image":"https://mtechegy.github.io/MTECH/images/og-cover.jpg","logo":"https://mtechegy.github.io/MTECH/icons/icon.svg","description":"مركز متخصص في فحص السيارات المستعملة قبل الشراء، قياس سمك الدهان وفحص الزنك والجلفنة، تشخيص أعطال الكمبيوتر والبيانات الحية وبرمجة الأنظمة المدعومة في المحلة الكبرى، ويستقبل عملاء من جميع محافظات مصر للحضور إلى مقر المركز بالمحلة الكبرى، يوم الجمعة فحص البيع والشراء بموعد مسبق فقط.","address":{"@type":"PostalAddress","streetAddress":"شارع الفضالي، شارع البحر أمام مول خان الخليلي بجوار مستشفى القدس","addressLocality":"المحلة الكبرى","addressRegion":"الغربية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.968056,"longitude":31.165102},"hasMap":"https://share.google/319oDdEz1d9yRCA7","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/tel.01126255508/","https://share.google/319oDdEz1d9yRCA7"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم يستغرق الفحص الشامل؟","acceptedAnswer":{"@type":"Answer","text":"من 35 إلى 55 دقيقة حسب حالة العربية وعدد الأنظمة. تحصل على شرح شفهي فوري وتقرير صور/PDF عند الطلب."}},{"@type":"Question","name":"هل تعملون يوم الجمعة؟","acceptedAnswer":{"@type":"Answer","text":"الجمعة مخصص لفحص البيع والشراء فقط وبحجز مسبق من 10 صباحاً حتى 7 مساءً."}},{"@type":"Question","name":"هل أحتاج أحضر شيء معي؟","acceptedAnswer":{"@type":"Answer","text":"رخصة العربية وعداد الكيلومترات واضح، وأي مفاتيح إضافية. إن أمكن صور العداد والملصقات على القوائم."}},{"@type":"Question","name":"هل تقدمون ضمان على الفحص؟","acceptedAnswer":{"@type":"Answer","text":"الفحص توثيق فني لحالة العربية وقت الفحص بالصور والقياسات. نوضح لك نقاط القوة والضعف بوضوح قبل الشراء."}},{"@type":"Question","name":"هل يشمل الفحص تجربة قيادة؟","acceptedAnswer":{"@type":"Answer","text":"نركز على الفحص الثابت والتشخيص بالكمبيوتر والبيانات الحية. تجربة القيادة باتفاق الطرفين وخارج مسؤولية المركز."}}]},{"@type":"Service","name":"فحص السيارات قبل الشراء","description":"فحص شامل للهيكل والدهان والجلفنة والكمبيوتر قبل اتخاذ قرار الشراء.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص صاج العربية والجلفنة (+Zn)","description":"قياس سمك الدهان بالميكرون وفحص طبقة الزنك تحت البوية.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص كمبيوتر السيارة وكشف الأعطال","description":"قراءة أكواد الأعطال والبيانات الحية واختبارات تشغيل الأنظمة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص البطارية والدينامو وتسريب الكهرباء","description":"قياس الشحن وسحب التيار والعربية مقفولة وتحديد دوائر التسريب.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة وتكويد حساسات الإطارات TPMS","description":"تكويد حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص الموتور بكاميرا الأندوسكوب","description":"معاينة داخلية عند الحاجة من دون فك غير ضروري.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تتبع شورت الكهرباء والضفائر","description":"تحديد سبب الشورت ومكانه في الدوائر والضفائر.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"الاختبارات الوظيفية للأنظمة","description":"تشغيل الأنظمة إلكترونيًا بالجهاز للتحقق من الاستجابة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فك حماية الأنظمة الحديثة SGW","description":"التعامل مع بوابات الحماية في العربيات الحديثة حسب دعم الموديل والجهاز.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"قياس عمق ونقشة الكاوتش","description":"قياس عمق النقشة وملاحظة التآكل غير المنتظم.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة حساس زاوية الدركسيون","description":"معايرة حساس زاوية التوجيه بعد الإصلاح أو الضبط.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"سحب الهواء من فرامل ABS بالكمبيوتر","description":"تنفيذ إجراء نزف وحدة ABS بالجهاز عند الحاجة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تكويد الرشاشات","description":"إدخال أكواد الرشاشات ومطابقتها مع وحدة تحكم الموتور.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تسجيل ومطابقة البطارية","description":"تسجيل البطارية الجديدة ومطابقتها مع نظام إدارة الطاقة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تجديد فلتر الديزل DPF","description":"تنفيذ إجراءات التجديد المدعومة حسب حالة الفلتر والسيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"إعادة تعلُّم الترتل","description":"إعادة تعلم بوابة الهواء بعد التنظيف أو الاستبدال.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"معايرة التعليق الهوائي","description":"معايرة الحساسات والارتفاع حسب دعم السيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"VideoObject","name":"مساعد M-Tech الذكي عبر واتساب لتوجيه استفسارات أعطال السيارات","description":"فيديو تعريفي بمساعد M-Tech الذكي المتاح على مدار الساعة لاستقبال استفسارات العملاء وتقديم إرشادات فنية أولية لفهم أعراض أعطال السيارات، والتعريف بالخدمات والباقات والمواعيد. الإرشاد الأولي لا يُعد تشخيصاً نهائياً ولا يغني عن الفحص الفعلي.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/ai-eval.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/videos/mtech-whatsapp-ai-car-diagnostics-mahalla.mp4","duration":"PT59S","uploadDate":"2026-12-25T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
@@ -915,6 +1071,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
       <a href="#services-carousel">خدماتنا (25)</a>
       <a href="#zinc-check">فحص الجلفنة <bdi dir="ltr" class="bidi-ltr">(+Zn)</bdi></a>
       <a href="#used-check">قبل الشراء</a>
+      <a href="#interactive-lab">أدوات تفاعلية</a>
       <a href="#contact-info">العنوان والحجز</a>
     </nav>
     <div class="bar-actions">
@@ -948,6 +1105,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
   <button type="button" data-k="all">كل الخدمات (25)</button>
   <a href="#zinc-check">فحص الجلفنة <bdi dir="ltr" class="bidi-ltr">(+Zn)</bdi></a>
   <a href="#used-check">قبل الشراء</a>
+  <a href="#interactive-lab">أدوات تفاعلية</a>
   <a href="#services-carousel">الكمبيوتر والبرمجة</a>
   <a href="#contact-info">العنوان</a>
 </nav>
@@ -1368,6 +1526,48 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
           </button>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <!-- === Interactive M-Tech Lab (5 flagship static client-side tools) === -->
+  <section id="interactive-lab">
+    <div class="w">
+      <div class="lab-head">
+        <span class="eyebrow" id="labEyebrow">مختبر M-Tech التفاعلي</span>
+        <h2 id="labTitle">5 أدوات ذكية تساعدك <em>قبل ما تاخد قرارك</em></h2>
+        <p id="labLead">اكتشف معنى لمبات الطبلون، اعرف الفحص الأنسب لحالتك، قارن الزنك (+Zn) بالدهان، تصفح خريطة فحص السيارة، واحسب خطورة شراء أي سيارة مستعملة.</p>
+      </div>
+
+      <div class="lab-tabs" role="tablist" aria-label="أدوات M-Tech التفاعلية" id="labTabs">
+        <button type="button" class="lab-tab on" role="tab" aria-selected="true" data-lab-tab="lights">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>لمبات الطبلون</span>
+        </button>
+        <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="matcher">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>أنهي فحص يناسبك؟</span>
+        </button>
+        <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="zinc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span>مقارنة +Zn والدهان</span>
+        </button>
+        <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="carmap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="4"/><line x1="6" y1="9" x2="18" y2="9"/><line x1="6" y1="15" x2="18" y2="15"/></svg>
+          <span>خريطة فحص السيارة</span>
+        </button>
+        <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="risk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+          <span>حاسبة قرار الشراء</span>
+        </button>
+      </div>
+
+      <div class="lab-shell">
+        <div class="lab-panel on" id="labPanelLights" role="tabpanel"></div>
+        <div class="lab-panel" id="labPanelMatcher" role="tabpanel"></div>
+        <div class="lab-panel" id="labPanelZinc" role="tabpanel"></div>
+        <div class="lab-panel" id="labPanelCarmap" role="tabpanel"></div>
+        <div class="lab-panel" id="labPanelRisk" role="tabpanel"></div>
+      </div>
     </div>
   </section>
 
@@ -3013,8 +3213,8 @@ const EN_SINGLE_HTML = [
 ];
 
 const EN_LIST_HTML = [
-  ['.navlinks a, .navlinks button', ['About', 'Videos', 'AI Rating', 'Services (25)', 'Zinc <bdi dir="ltr" class="bidi-ltr">(+Zn)</bdi>', 'Pre-Purchase', 'Contact']],
-  ['.mob-subnav a, .mob-subnav button', ['About', '🎬 Videos', 'AI Rating', 'All Services (25)', 'Zinc <bdi dir="ltr" class="bidi-ltr">(+Zn)</bdi>', 'Pre-Purchase', 'ECU &amp; Coding', 'Location']],
+  ['.navlinks a, .navlinks button', ['About', 'Videos', 'AI Rating', 'Services (25)', 'Zinc <bdi dir="ltr" class="bidi-ltr">(+Zn)</bdi>', 'Pre-Purchase', 'Interactive Lab', 'Contact']],
+  ['.mob-subnav a, .mob-subnav button', ['About', '🎬 Videos', 'AI Rating', 'All Services (25)', 'Zinc <bdi dir="ltr" class="bidi-ltr">(+Zn)</bdi>', 'Pre-Purchase', 'Interactive Lab', 'ECU &amp; Coding', 'Location']],
   ['.hero .trust-bar span', ['<b>5.0★</b> 5-Star Google Maps Rating', '<b>3,200+</b> Cars Inspected', '<b>PDF + Photos</b> Verified Report', '<b>Trusted</b> Inspection']],
   ['.hero .cta a', ['Book on WhatsApp', 'View Location on Map', 'Visit Our Facebook Page']],
   ['.hero .types button', ['European', 'Asian', 'American']],
@@ -3164,6 +3364,7 @@ function applyLang(lang){
     }
   });
   if (typeof window.syncVideoOrbitLang === 'function') window.syncVideoOrbitLang();
+  if (typeof window.syncInteractiveLabLang === 'function') window.syncInteractiveLabLang();
 
   // Search placeholder & dynamic labels/aria-labels
   if (svcSearch) {
@@ -3223,6 +3424,580 @@ function applyLang(lang){
 
   try { localStorage.setItem('mtech_lang_v2', currentLang); } catch {}
 }
+/* ---------- 9b) مختبر M-Tech التفاعلي (5 أدوات بدون سيرفر) ---------- */
+(function initInteractiveLab() {
+  const labEl = document.getElementById('interactive-lab');
+  if (!labEl) return;
+
+  const isEn = () => currentLang === 'en';
+  const waHref = (msg) => WA_URL + '?text=' + encodeURIComponent(msg);
+
+  const LIGHTS = [
+    { id:'engine', sev:'amber', en:'Check Engine', ar:'لمبة الموتور (Check Engine)',
+      svg:'<path d="M5 10h2V8h5V6h2v2h4l2 2v6l-2 2H9l-2-2H5v-2H3v-2h2z"/><path d="M12 10v4"/>',
+      vAr:'امشي بحذر للفحص — وتوقف فورًا لو بترمش', vEn:'Drive cautiously for scan — stop immediately if flashing',
+      cAr:['حساس شكمان (O2) أو بوابة هواء (Throttle) متسخة','ضعف إشعال (بوجيهات / موبينات) أو تسريب هواء','عطل في حساس حرارة أو ضغط أو رشاش وقود'],
+      cEn:['O2 sensor fault or dirty throttle body','Misfire (spark plugs / ignition coils) or vacuum leak','Temperature, pressure, or injector fault'],
+      aAr:'قراءة أكواد الأعطال والبيانات الحية (Live Data) لتحديد السبب الفعلي بدل تغيير قطع بالتخمين.',
+      aEn:'Live Data scan + fault codes to pinpoint root cause instead of guessing parts.' },
+    { id:'abs', sev:'amber', en:'ABS Brake System', ar:'لمبة ABS (مانع انغلاق الفرامل)',
+      svg:'<circle cx="12" cy="12" r="7"/><path d="M3.5 9a10 10 0 0 0 0 6M20.5 9a10 10 0 0 1 0 6"/><text x="12" y="14.5" text-anchor="middle" font-size="6.4" font-weight="900" fill="currentColor" stroke="none">ABS</text>',
+      vAr:'الفرامل العادية تعمل لكن ABS معطّل — افحص قريبًا', vEn:'Normal brakes work, ABS disabled — inspect soon',
+      cAr:['اتساخ أو تلف حساس سرعة العجلة','قطع في سلك الحساس أو مشكلة بفيشة الوحدة','هواء داخل وحدة ABS أو ضعف فولت البطارية'],
+      cEn:['Dirty or faulty wheel speed sensor','Damaged sensor wiring or connector issue','Air trapped in ABS module or low voltage'],
+      aAr:'فحص سرعة كل عجلة حيًا على الجهاز + اختبار وظيفي وتنفيذ نزف ABS بالكمبيوتر عند الحاجة.',
+      aEn:'Live wheel speed graph + functional test and computer ABS bleeding if needed.' },
+    { id:'airbag', sev:'red', en:'Airbag / SRS', ar:'لمبة الإيرباج (Airbag / SRS)',
+      svg:'<circle cx="14.5" cy="6.5" r="2"/><path d="M13 10.5l-2 5h4l2 4"/><circle cx="7.5" cy="11" r="3.4"/><path d="M9 19l1.8-3.5"/>',
+      vAr:'خطر أمان: الإيرباج قد لا يعمل وقت الحادث — افحصها فورًا', vEn:'Safety risk: airbag may not deploy — inspect immediately',
+      cAr:['تلف شريط الدركسيون (Clock Spring) أو فيشة أسفل الكرسي','حادث سابق أو تغيير/إخفاء إيرباج بمقاومة','ضعف تواصل وحدة SRS مع كنترول العربية'],
+      cEn:['Faulty clock spring or under-seat connector','Prior crash or bypassed airbag module','SRS module communication or power fault'],
+      aAr:'مهمة جدًا قبل شراء أي عربية مستعملة! فحص وحدة SRS وقراءة المقاومات الفعلية للوسائد.',
+      aEn:'Critical before buying a used car — SRS scan and real circuit resistance check.' },
+    { id:'tpms', sev:'amber', en:'TPMS Tire Pressure', ar:'لمبة ضغط الكاوتش (TPMS)',
+      svg:'<path d="M6 5c-2.5 3-2.5 9 0 12h12c2.5-3 2.5-9 0-12"/><path d="M6 17v2M9 17v2M12 17v2M15 17v2M18 17v2"/><line x1="12" y1="8.5" x2="12" y2="12.5"/><circle cx="12" cy="14.5" r=".6" fill="currentColor"/>',
+      vAr:'راجع ضغط الكاوتش فورًا ثم افحص الحساس', vEn:'Check tire pressure right away, then test sensor',
+      cAr:['انخفاض فعلي في ضغط أحد الإطارات أو ثقب بطيء','انتهاء بطارية أحد حساسات TPMS داخل الجنط','تغيير الكاوتش أو تدويره بدون إعادة برمجة وتكويد'],
+      cEn:['Low air pressure or slow puncture','Depleted battery inside a rim TPMS sensor','Tire swap or rotation without sensor relearn'],
+      aAr:'قراءة كل حساس لاسلكيًا وتكويد وبرمجة TPMS وربطه بكنترول العربية وإطفاء اللمبة.',
+      aEn:'Wireless sensor reading, TPMS coding/relearn, and dashboard light reset.' },
+    { id:'battery', sev:'red', en:'Charging / Battery', ar:'لمبة البطارية والدينامو',
+      svg:'<rect x="4" y="8" width="16" height="11" rx="2"/><path d="M8 8V6h2v2M14 8V6h2v2M8 13.5h2M14 13.5h2M15 12.5v2"/>',
+      vAr:'توقف في مكان آمن قريبًا — قد تتوقف العربية فجأة', vEn:'Pull over safely soon — car may stall when battery drains',
+      cAr:['عطل في الدينامو أو كتاوت الشحن','انقطاع أو ارتخاء سير المجموعة','ضعف أو تلف البطارية أو تهريب كهرباء مستمر'],
+      cEn:['Alternator or voltage regulator failure','Broken or slipping serpentine belt','Weak battery or parasitic overnight drain'],
+      aAr:'اختبار شحن الدينامو تحت الحمل + قياس الأمبير المسحوب والعربية مقفولة لتحديد أي تسريب.',
+      aEn:'Load charging test + standby parasitic current draw test to catch leaks.' },
+    { id:'oil', sev:'red', en:'Oil Pressure', ar:'لمبة ضغط الزيت',
+      svg:'<path d="M4 15l3-4h6l3 2 5-3-1.5 5-4.5 3H6z"/><path d="M8 11V8M6 8h4"/><circle cx="21" cy="14" r=".9" fill="currentColor"/>',
+      vAr:'قف فورًا وأطفئ الموتور! السير يعرّضه للتلف الكامل', vEn:'Stop and shut off engine immediately! Risk of severe damage',
+      cAr:['نقص شديد في مستوى زيت الموتور أو تسريب','تلف طلمبة الزيت أو انسداد فلتر الزيت','عطل في حساس ضغط الزيت (الأخف احتمالًا)'],
+      cEn:['Critically low oil level or leak','Failing oil pump or clogged oil filter','Faulty oil pressure switch (less common)'],
+      aAr:'لا تحرك السيارة قبل التأكد من مقياس الزيت؛ ونقوم بفحص الحساسات والقراءات الحية بعد التأمين.',
+      aEn:'Check dipstick before restarting; once safe, verify pressure sensor & Live Data.' },
+    { id:'dpf', sev:'amber', en:'DPF / Exhaust Filter', ar:'لمبة فلتر البيئة / الديزل (DPF)',
+      svg:'<rect x="3" y="9" width="18" height="6" rx="2"/><path d="M8 11h1M11 11h1M14 11h1M9 13h1M12 13h1M15 13h1"/><path d="M1 12h2M21 12h2"/>',
+      vAr:'افحص قريبًا قبل انسداد الفلتر الكامل', vEn:'Inspect soon before complete filter blockage',
+      cAr:['رحلات قصيرة داخل المدينة تمنع التنظيف الذاتي للفلتر','تراكم كربون أو عطل في حساس ضغط الفرق','استخدام وقود/زيت غير مطابق للمواصفات'],
+      cEn:['Frequent short city trips preventing auto-regeneration','Soot buildup or bad differential pressure sensor','Wrong oil/fuel grade for the engine'],
+      aAr:'قراءة نسبة الانسداد وتنفيذ إجراءات تجديد فلتر الديزل DPF المدعومة بالجهاز.',
+      aEn:'Check soot load via Live Data and run supported computer DPF regeneration.' },
+    { id:'epb', sev:'amber', en:'EPB Parking Brake', ar:'لمبة فرامل اليد الكهربائية (EPB)',
+      svg:'<circle cx="12" cy="12" r="6.5"/><path d="M4.2 8.5a9.5 9.5 0 0 0 0 7M19.8 8.5a9.5 9.5 0 0 1 0 7"/><text x="12" y="14.7" text-anchor="middle" font-size="7.5" font-weight="900" fill="currentColor" stroke="none">P</text>',
+      vAr:'تأكد من تحرير الفرامل تمامًا وافحصها قريبًا', vEn:'Verify brake releases fully and inspect soon',
+      cAr:['تغيير تيل الفرامل بدون وضع الصيانة وإعادة الضبط','ضعف موتور الكاليبر الخلفي أو قطع في السلك','انخفاض فولت البطارية يؤثر على استجابة EPB'],
+      cEn:['Brake pad replacement without EPB service mode','Rear caliper actuator or wiring issue','Low battery voltage affecting EPB calibration'],
+      aAr:'ضبط وإعادة معايرة فرامل اليد الكهربائية EPB بالجهاز واختبار كل موتور على حدة.',
+      aEn:'Computer EPB reset/calibration and individual actuator testing.' },
+    { id:'esc', sev:'cyan', en:'ESC / Traction Control', ar:'لمبة الثبات الإلكتروني (ESC / ESP)',
+      svg:'<path d="M7 9l10 0 1 4H6z"/><path d="M8 13v2M16 13v2"/><path d="M8 18c1-1.5 2-1.5 1-3M15 18c1-1.5 2-1.5 1-3"/>',
+      vAr:'تومض أثناء الانزلاق طبيعي؛ لو ثابتة افحصها قريبًا', vEn:'Blinking on slick roads is normal; if solid, inspect soon',
+      cAr:['انحراف حساس زاوية الدركسيون بعد ضبط زوايا','عطل مرتبط بنظام ABS أو حساسات العجلات','ضغط زر إيقاف ESC بالخطأ أو ضعف اتصال'],
+      cEn:['Steering angle sensor out of calibration after alignment','Linked ABS or wheel speed sensor fault','ESC accidentally switched off or wiring fault'],
+      aAr:'برمجة ومعايرة حساس زاوية الدركسيون وفحص ABS واختبار القراءات الحية للثبات.',
+      aEn:'Steering angle sensor calibration + ABS and stability Live Data check.' },
+    { id:'coolant', sev:'red', en:'Coolant Temp', ar:'لمبة حرارة الموتور (التبريد)',
+      svg:'<path d="M12 4v10"/><circle cx="12" cy="16.5" r="2.8"/><path d="M5 19c1.5-1.2 3-1.2 4.5 0M14.5 19c1.5-1.2 3-1.2 4.5 0"/><path d="M15 7h3M15 10h2"/>',
+      vAr:'قف فورًا! لا تفتح غطاء القربة والموتور سخن', vEn:'Stop immediately! Never open coolant cap while hot',
+      cAr:['نقص مياه الردياتير أو تسريب من الخراطيم/الطلمبة','عطل مروحة التبريد أو الثرموستات أو الكتاوت','انسداد الردياتير أو ضعف قراءة حساس الحرارة'],
+      cEn:['Low coolant or leak from hoses / water pump','Cooling fan, relay, or thermostat fault','Clogged radiator or faulty temp sensor'],
+      aAr:'فحص درجة الحرارة الحية بالكمبيوتر واختبار تشغيل المراوح بالاختبار الوظيفي بالجهاز.',
+      aEn:'Live coolant temperature reading + bi-directional fan actuation test.' }
+  ];
+
+  const ZONES = [
+    { id:'engine', cx:150, cy:82, r:26, ar:'الموتور والحقن', en:'Engine & Injection',
+      dAr:'قراءة البيانات الحية (Live Data)، فحص البوجيهات والموبينات والرشاشات، كشف التسريبات ومعاينة داخلية بالأندوسكوب عند الحاجة.',
+      dEn:'Live Data parameters, misfire & injector checks, leak inspection, plus internal endoscope camera when needed.',
+      tAr:'جهاز فحص كمبيوتر متقدم · كاميرا أندوسكوب · قياس Live Data',
+      tEn:'Advanced ECU scanner · Endoscope camera · Live Data',
+      rect:'<rect x="108" y="48" width="84" height="66" rx="14"/>' },
+    { id:'battery', cx:102, cy:62, r:16, ar:'البطارية والدينامو', en:'Battery & Alternator',
+      dAr:'قياس كفاءة البطارية، كفاءة شحن الدينامو تحت الحمل، وقياس الأمبير المسحوب والعربية مقفولة لكشف أي تهريب كهرباء.',
+      dEn:'Battery health check, alternator load charging test, and standby parasitic current draw test.',
+      tAr:'جهاز اختبار البطارية والشحن · مقياس أمبير التسريب',
+      tEn:'Battery/charging tester · Parasitic draw clamp meter',
+      rect:'<rect x="76" y="42" width="44" height="36" rx="8"/>' },
+    { id:'gearbox', cx:150, cy:138, r:20, ar:'الفتيس والحساسات', en:'Gearbox & Sensors',
+      dAr:'قراءة أكواد كنترول الفتيس، درجات الحرارة وضغط التشغيل، وحالة الحساسات واستجابة النقلات إلكترونيًا.',
+      dEn:'TCU fault codes, operating temps, pressure readings, sensor health, and shift adaptation data.',
+      tAr:'فحص كمبيوتر شامل TCU · Live Data · الاختبارات الوظيفية',
+      tEn:'TCU scan · Live Data · Actuation tests',
+      rect:'<rect x="122" y="120" width="56" height="36" rx="10"/>' },
+    { id:'pillars', cx:75, cy:200, r:18, ar:'القوايم والشاسيه', en:'Pillars & Chassis',
+      dAr:'أهم جزء في فحص ما قبل الشراء! كشف السمكرة واللحام أو تغيير الأجزاء ومقارنة تماثل طبقة الزنك (+Zn) والدهان.',
+      dEn:'The core of pre-purchase safety! Detects body repair, welding, or panel swaps by comparing +Zn galvanization & paint.',
+      tAr:'جهاز الزنك (+Zn) · جهاز قياس الميكرون · فحص UV',
+      tEn:'Zinc (+Zn) tester · Micron paint gauge · UV lamp',
+      rect:'<rect x="64" y="126" width="22" height="148" rx="8"/>' },
+    { id:'roof', cx:150, cy:205, r:28, ar:'السقف والصاج الخارجي', en:'Roof & Body Panels',
+      dAr:'مسح كل أجزاء الصاج بالميكرون والزنك ومقارنة الجوانب المتماثلة لكشف الرش أو المعجون أو الصنفرة المخفية.',
+      dEn:'Full-body micron and zinc sweep across symmetric panels to expose hidden filler, sanding, or repaints.',
+      tAr:'قياس ميكرون رقمي · فحص الجلفنة (+Zn) · إضاءة فحص دقيقة',
+      tEn:'Digital micron gauge · +Zn galvanization test · Inspection light',
+      rect:'<rect x="96" y="162" width="108" height="90" rx="14"/>' },
+    { id:'cabin', cx:150, cy:272, r:18, ar:'المقصورة والإيرباج', en:'Cabin & Airbag SRS',
+      dAr:'فحص وحدة الوسائد الهوائية (SRS)، الأزرار، المكيف، الأنظمة الكهربائية الداخلية وحساس زاوية الدركسيون.',
+      dEn:'SRS airbag system scan, cabin switches, A/C performance, interior electronics, and steering angle sensor.',
+      tAr:'فحص كمبيوتر SRS/BCM · اختبارات وظيفية للمقصورة',
+      tEn:'SRS/BCM scan · Interior actuation tests',
+      rect:'<rect x="104" y="256" width="92" height="32" rx="10"/>' },
+    { id:'trunk', cx:150, cy:320, r:24, ar:'الشنطة والحوض الخلفي', en:'Trunk & Rear Apron',
+      dAr:'فحص أرضية الشنطة، مكان الاستبن، القوايم الخلفية واللحامات الأصلية للتأكد من سلامة الخلفية من أي حوادث.',
+      dEn:'Rear floor pan, spare well, rear pillars, and factory spot welds inspected for rear-end crash history.',
+      tAr:'جهاز الزنك (+Zn) · ميكرون · فحص بصري للسيليكون واللحامات',
+      tEn:'Zinc (+Zn) tester · Micron gauge · Seam/weld check',
+      rect:'<rect x="94" y="294" width="112" height="52" rx="14"/>' },
+    { id:'tires', cx:244, cy:93, r:18, ar:'الكاوتش وTPMS', en:'Tires & TPMS',
+      dAr:'قياس عمق ونقشة الكاوتش لكشف التآكل غير المنتظم، وقراءة وتكويد حساسات ضغط الإطارات TPMS.',
+      dEn:'Tread depth measurement for uneven wear plus wireless TPMS reading, coding, and ECU relearn.',
+      tAr:'مقياس عمق النقشة · جهاز قراءة وبرمجة TPMS',
+      tEn:'Tread depth gauge · TPMS programming tool',
+      rect:'<rect x="234" y="62" width="20" height="62" rx="7"/>' }
+  ];
+
+  const RISK_FLAGS = [
+    { id:'color', w:15, ar:'فرق لون أو ملمس في الدهان', sAr:'احتمال رش أو سمكرة جزئية', en:'Color or texture mismatch', sEn:'Possible repaint or filler' },
+    { id:'pillars', w:25, ar:'شك في القوايم أو اللحامات', sAr:'أخطر مؤشر على حادث مؤثر', en:'Suspicious pillars or welds', sEn:'Major structural risk indicator' },
+    { id:'lights', w:18, ar:'لمبة عطل منوّرة بالطبلون', sAr:'عطل مسجّل في أحد الكنترولات', en:'Dashboard warning light on', sEn:'Stored ECU fault code' },
+    { id:'smoke', w:22, ar:'دخان أو صوت غير طبيعي', sAr:'مؤشر مشكلة موتور أو فتيس', en:'Smoke or unusual engine noise', sEn:'Engine or gearbox warning sign' },
+    { id:'history', w:10, ar:'تاريخ صيانة غير موثق', sAr:'لا توجد فواتير صيانة واضحة', en:'Missing service history', sEn:'No verified maintenance records' },
+    { id:'battery', w:10, ar:'بطارية ضعيفة أو تفريغ/تكييف', sAr:'احتمال تهريب كهرباء أو دينامو', en:'Weak battery / drain / A/C', sEn:'Possible leak or charging fault' },
+    { id:'tires', w:8, ar:'تآكل غير متساوٍ في الكاوتش', sAr:'زوايا أو عفشة تحتاج مراجعة', en:'Uneven tire tread wear', sEn:'Alignment or suspension issue' },
+    { id:'mileage', w:12, ar:'ممشى عالي جدًا أو مشكوك فيه', sAr:'قارن العداد بحالة المقصورة', en:'High or questionable mileage', sEn:'Cross-check odometer vs. wear' }
+  ];
+
+  const state = {
+    tab: 'lights',
+    lightFilter: 'all',
+    lightId: 'engine',
+    mGoal: 'used',
+    mOrigin: 'eu',
+    mPrio: 'full',
+    znSplit: 50,
+    zoneId: 'pillars',
+    age: 'mid',
+    risks: {}
+  };
+
+  function renderLights() {
+    const el = document.getElementById('labPanelLights');
+    if (!el) return;
+    const en = isEn();
+    const filtered = LIGHTS.filter(l => state.lightFilter === 'all' || l.sev === state.lightFilter);
+    const active = filtered.find(l => l.id === state.lightId) || filtered[0] || LIGHTS[0];
+    state.lightId = active.id;
+    const sevTxt = active.sev === 'red'
+      ? (en ? 'HIGH RISK · Stop & Inspect' : 'خطر مرتفع · توقف أو افحص فورًا')
+      : active.sev === 'amber'
+        ? (en ? 'CAUTION · Inspect Soon' : 'تحذير · افحص قريبًا')
+        : (en ? 'SYSTEM ALERT · Check Status' : 'تنبيه تشغيلي · راجع الحالة');
+    const waMsg = en
+      ? `Hello M-Tech, I have the (${active.en}) warning light on my dashboard and would like to book a diagnostic scan.`
+      : `السلام عليكم M-Tech، عندي (${active.ar}) منوّرة في الطبلون وعايز أحجز فحص كمبيوتر.`;
+
+    el.innerHTML =
+      `<div class="lab-subhead">
+        <div>
+          <h3>${en ? 'Interactive Dashboard Warning Lights Decoder' : 'موسوعة لمبات الطبلون التفاعلية'}</h3>
+          <p>${en ? 'Tap any warning light on your dashboard to see urgency, likely causes, and next step.' : 'اضغط على اللمبة المنوّرة في عربيتك لتعرف فورًا خطورتها والسبب المحتمل والخطوة الصحيحة.'}</p>
+        </div>
+        <div class="lab-filter">
+          <button type="button" data-lf="all" class="${state.lightFilter==='all'?'on':''}">${en?'All (10)':'الكل (10)'}</button>
+          <button type="button" data-lf="red" class="${state.lightFilter==='red'?'on':''}">${en?'Red · Urgent':'أحمر · عاجل'}</button>
+          <button type="button" data-lf="amber" class="${state.lightFilter==='amber'?'on':''}">${en?'Amber · Caution':'أصفر · تحذير'}</button>
+        </div>
+      </div>
+      <div class="dash-layout">
+        <div class="dash-grid">
+          ${filtered.map(l => `
+            <button type="button" class="dash-btn sev-${l.sev} ${l.id===active.id?'on':''}" data-lid="${l.id}">
+              <span class="d-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${l.svg}</svg></span>
+              <span>${en ? l.en : l.ar.replace(/ \(.*\)/,'')}</span>
+            </button>`).join('')}
+        </div>
+        <div class="lab-card sev-${active.sev}">
+          <div class="dash-det-head">
+            <div class="dash-det-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${active.svg}</svg></div>
+            <div><h4>${en ? active.en : active.ar}</h4><small>${en ? active.ar : active.en}</small></div>
+          </div>
+          <span class="sev-tag">${sevTxt}</span>
+          <p class="lab-note"><strong>${en ? 'Can I drive?' : 'هل أمشي بالعربية؟'}</strong> ${en ? active.vEn : active.vAr}</p>
+          <ul class="lab-list">${(en ? active.cEn : active.cAr).map(c => `<li>${c}</li>`).join('')}</ul>
+          <p style="margin:0;font-size:.86rem;color:var(--mu)"><strong style="color:var(--cyan)">${en ? 'At M-Tech:' : 'في M-Tech:'}</strong> ${en ? active.aEn : active.aAr}</p>
+          <div class="lab-cta-row">
+            <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book Scan on WhatsApp' : 'احجز فحص اللمبة واتساب'}</a>
+          </div>
+        </div>
+      </div>`;
+
+    el.querySelectorAll('[data-lf]').forEach(b => b.addEventListener('click', () => { state.lightFilter = b.dataset.lf; renderLights(); }));
+    el.querySelectorAll('[data-lid]').forEach(b => b.addEventListener('click', () => { state.lightId = b.dataset.lid; renderLights(); }));
+  }
+
+  function renderMatcher() {
+    const el = document.getElementById('labPanelMatcher');
+    if (!el) return;
+    const en = isEn();
+    const goals = [
+      { id:'used', ar:'بشتري عربية مستعملة', en:'Buying a used car' },
+      { id:'fault', ar:'لمبة عطل أو تقطيع', en:'Warning light / fault' },
+      { id:'elec', ar:'بطارية بتفضى / شورت', en:'Battery drain / short' },
+      { id:'prog', ar:'برمجة وريست أو TPMS', en:'Coding / reset / TPMS' }
+    ];
+    const origins = [
+      { id:'eu', ar:'أوروبي', en:'European' },
+      { id:'as', ar:'آسيوي (ياباني/كوري)', en:'Asian' },
+      { id:'us', ar:'أمريكي / صيني / أخرى', en:'American / Other' }
+    ];
+    const prios = [
+      { id:'fast', ar:'تشخيص سريع ومحدد', en:'Focused quick check' },
+      { id:'full', ar:'فحص شامل + تقرير PDF', en:'Full scan + PDF report' },
+      { id:'deep', ar:'تشخيص جذري للكهرباء والأنظمة', en:'Deep root-cause check' }
+    ];
+
+    let rec = { tAr:'', tEn:'', durAr:'35–55 دقيقة', durEn:'35–55 min', ptsAr:[], ptsEn:[], noteAr:'', noteEn:'' };
+    if (state.mGoal === 'used') {
+      rec = {
+        tAr: state.mPrio === 'fast' ? 'فحص سريع للهيكل والكمبيوتر قبل الشراء' : 'باقة الفحص الشامل قبل الشراء (+Zn + PDF + AI)',
+        tEn: state.mPrio === 'fast' ? 'Focused Body & ECU Pre-Purchase Check' : 'Full Pre-Purchase Package (+Zn + PDF + AI)',
+        durAr: state.mPrio === 'fast' ? '25–35 دقيقة' : '35–55 دقيقة',
+        durEn: state.mPrio === 'fast' ? '25–35 min' : '35–55 min',
+        ptsAr:['قياس ميكرون الدهان + طبقة الزنك (+Zn) لجميع الأجزاء','فحص كمبيوتر شامل + Live Data + أنظمة ABS وSRS','تقييم البطارية والشحن وعمق الكاوتش','تقرير موثق بالصور وPDF عند الطلب لتسهيل التفاوض'],
+        ptsEn:['Paint micron + zinc (+Zn) check on all body panels','Full ECU scan + Live Data + ABS/SRS check','Battery/alternator test & tire tread measurement','Photo & PDF documented report option for negotiation'],
+        noteAr:'ملاحظة: يوم الجمعة مخصص لفحص البيع والشراء فقط وبحجز مسبق.',
+        noteEn:'Note: Friday is dedicated to pre-purchase inspections by prior booking.'
+      };
+    } else if (state.mGoal === 'fault') {
+      rec = {
+        tAr: 'تشخيص أعطال الكمبيوتر والبيانات الحية (Live Data)',
+        tEn: 'Computer Diagnostics & Live Data Analysis',
+        durAr: state.mPrio === 'deep' ? '40–60 دقيقة' : '25–40 دقيقة',
+        durEn: state.mPrio === 'deep' ? '40–60 min' : '25–40 min',
+        ptsAr:['قراءة الأكواد المخزنة والحالية لجميع الكنترولات','متابعة قراءات الحساسات والموتور والفتيس حيًا','اختبارات وظيفية (Actuation Tests) للتأكد من المكون الفعلي','فحص كاميرا أندوسكوب عند الحاجة بدون فك غير ضروري'],
+        ptsEn:['Read stored & active DTCs across control modules','Live monitoring of engine, gearbox & sensor values','Bi-directional actuation tests to confirm faulty part','Endoscope camera check when needed without teardown'],
+        noteAr:'بنساعدك تحل السبب الجذري بدل تغيير قطع غيار بالتجربة.',
+        noteEn:'Find the true root cause instead of guessing and swapping parts.'
+      };
+    } else if (state.mGoal === 'elec') {
+      rec = {
+        tAr: 'فحص البطارية والدينامو وتتبع شورت/تسريب الكهرباء',
+        tEn: 'Battery, Alternator & Parasitic Drain Check',
+        durAr: '30–55 دقيقة',
+        durEn: '30–55 min',
+        ptsAr:['اختبار كفاءة البطارية وشحن الدينامو تحت الحمل','قياس التيار المسحوب والسيارة مقفولة (Parasitic Drain)','تحديد الدائرة أو الفيوز المسبب لتفريغ البطارية','فحص ضفائر الكهرباء وتسجيل البطارية الجديدة إن لزم'],
+        ptsEn:['Battery health & alternator load charging test','Standby parasitic current draw measurement','Pinpoint the exact circuit/fuse draining the battery','Wiring trace & new battery registration if required'],
+        noteAr:'يُفضّل إبلاغنا لو تم تركيب شاشة أو جهاز تتبع أو كاميرا مؤخرًا.',
+        noteEn:'Let us know if aftermarket alarms, cameras, or trackers were recently installed.'
+      };
+    } else {
+      rec = {
+        tAr: 'خدمات البرمجة والريست المتقدمة وتكويد TPMS',
+        tEn: 'Advanced Reset, Coding & TPMS Programming',
+        durAr: '20–45 دقيقة',
+        durEn: '20–45 min',
+        ptsAr:['تكويد وبرمجة حساسات TPMS وربطها بكنترول السيارة','16 وظيفة ريست (EPB / SAS / ABS Bleed / DPF / Throttle…)','التعامل مع بوابات الحماية SGW حسب دعم الموديل','فحص سريع قبل وبعد البرمجة للتأكد من ثبات القراءات'],
+        ptsEn:['TPMS sensor coding & ECU pairing','16 reset functions (EPB / SAS / ABS Bleed / DPF / Throttle…)','SGW security gateway handling by model support','Pre- and post-coding verification scan'],
+        noteAr:'ابعت موديل السيارة وسنتها على واتساب لتأكيد دعم الوظيفة قبل الحضور.',
+        noteEn:'Send car make/model/year on WhatsApp to confirm support before visiting.'
+      };
+    }
+
+    const gObj = goals.find(x => x.id === state.mGoal);
+    const oObj = origins.find(x => x.id === state.mOrigin);
+    const pObj = prios.find(x => x.id === state.mPrio);
+    const waMsg = en
+      ? `Hello M-Tech, I used the Inspection Matcher:\n- Goal: ${gObj.en}\n- Origin: ${oObj.en}\n- Priority: ${pObj.en}\nRecommended: ${rec.tEn}. Can we confirm availability & cost?`
+      : `السلام عليكم M-Tech، استخدمت أداة اختيار الفحص:\n- الهدف: ${gObj.ar}\n- نوع العربية: ${oObj.ar}\n- الأولوية: ${pObj.ar}\nالترشيح: ${rec.tAr}. ممكن تأكيد الموعد والتفاصيل؟`;
+
+    el.innerHTML =
+      `<div class="lab-subhead"><div><h3>${en ? 'Find Your Ideal Inspection in 3 Taps' : 'اعرف أنهي فحص يناسبك في 3 ضغطات'}</h3><p>${en ? 'Select your goal, car origin, and priority for an instant tailored recommendation.' : 'اختر حالتك ونوع عربيتك وأولويتك ليظهر لك أنسب فحص مع رسالة حجز واتساب جاهزة.'}</p></div></div>
+      <div class="matcher-grid">
+        <div class="matcher-steps">
+          <div class="m-step">
+            <div class="m-step-title"><span class="m-step-num">1</span>${en ? 'What brings you in?' : 'إيه السبب الأساسي للفحص؟'}</div>
+            <div class="m-opts">${goals.map(g => `<button type="button" class="m-opt ${state.mGoal===g.id?'on':''}" data-mg="${g.id}">${en?g.en:g.ar}</button>`).join('')}</div>
+          </div>
+          <div class="m-step">
+            <div class="m-step-title"><span class="m-step-num">2</span>${en ? 'Car origin' : 'فئة السيارة'}</div>
+            <div class="m-opts">${origins.map(o => `<button type="button" class="m-opt ${state.mOrigin===o.id?'on':''}" data-mo="${o.id}">${en?o.en:o.ar}</button>`).join('')}</div>
+          </div>
+          <div class="m-step">
+            <div class="m-step-title"><span class="m-step-num">3</span>${en ? 'Inspection depth' : 'مستوى الفحص المطلوب'}</div>
+            <div class="m-opts">${prios.map(p => `<button type="button" class="m-opt ${state.mPrio===p.id?'on':''}" data-mp="${p.id}">${en?p.en:p.ar}</button>`).join('')}</div>
+          </div>
+        </div>
+        <div class="lab-card" style="border-color:rgba(34,229,138,.42)">
+          <div class="m-rec-meta">
+            <span>${en ? 'Est. Time: ' + rec.durEn : 'المدة التقريبية: ' + rec.durAr}</span>
+            <span>${en ? 'From EGP 600+' : 'يبدأ من 600 ج.م'}</span>
+          </div>
+          <h4 class="m-rec-title">${en ? rec.tEn : rec.tAr}</h4>
+          <ul class="lab-list">${(en ? rec.ptsEn : rec.ptsAr).map(p => `<li>${p}</li>`).join('')}</ul>
+          <p class="lab-note">${en ? rec.noteEn : rec.noteAr}</p>
+          <div class="lab-cta-row">
+            <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book This Package on WhatsApp' : 'احجز الباقة دي واتساب'}</a>
+          </div>
+        </div>
+      </div>`;
+
+    el.querySelectorAll('[data-mg]').forEach(b => b.addEventListener('click', () => { state.mGoal = b.dataset.mg; renderMatcher(); }));
+    el.querySelectorAll('[data-mo]').forEach(b => b.addEventListener('click', () => { state.mOrigin = b.dataset.mo; renderMatcher(); }));
+    el.querySelectorAll('[data-mp]').forEach(b => b.addEventListener('click', () => { state.mPrio = b.dataset.mp; renderMatcher(); }));
+  }
+
+  function renderZinc() {
+    const el = document.getElementById('labPanelZinc');
+    if (!el) return;
+    const en = isEn();
+    const waMsg = en
+      ? 'Hello M-Tech, I would like to book a paint micron and zinc (+Zn) body galvanization inspection.'
+      : 'السلام عليكم M-Tech، عايز أحجز فحص دهان بالميكرون وطبقة الجلفنة (+Zn) قبل الشراء.';
+    const svgBefore = `<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="zbg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072219"/><stop offset="1" stop-color="#040d12"/></linearGradient>
+        <linearGradient id="zcoat1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+        <linearGradient id="zzn1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#22e58a"/></linearGradient>
+      </defs>
+      <rect width="640" height="400" fill="url(#zbg1)"/>
+      <g opacity=".09" stroke="#22e58a"><path d="M0 80h640M0 160h640M0 240h640M0 320h640M160 0v400M320 0v400M480 0v400"/></g>
+      <rect x="34" y="132" width="572" height="58" rx="8" fill="url(#zcoat1)"/>
+      <rect x="34" y="198" width="572" height="54" rx="8" fill="url(#zzn1)"/>
+      <rect x="34" y="260" width="572" height="72" rx="8" fill="#334155"/>
+      <text x="56" y="168" fill="#03131b" font-family="Cairo,sans-serif" font-size="22" font-weight="900">01 · ${en?'Factory Paint ~115 μm':'دهان فابريكا ~115 ميكرون'}</text>
+      <text x="56" y="232" fill="#03180f" font-family="Cairo,sans-serif" font-size="22" font-weight="900">02 · ${en?'Zinc (+Zn) Layer INTACT ✓':'طبقة الزنك (+Zn) سليمة 100% ✓'}</text>
+      <text x="56" y="303" fill="#e2edf7" font-family="Cairo,sans-serif" font-size="21" font-weight="800">03 · ${en?'Original Factory Steel':'صاج المصنع الأصلي'}</text>
+      <rect x="34" y="64" width="248" height="46" rx="10" fill="rgba(34,229,138,.16)" stroke="#22e58a" stroke-width="1.5"/>
+      <text x="158" y="94" text-anchor="middle" fill="#22e58a" font-family="Cairo,sans-serif" font-size="18" font-weight="900">${en?'Micron: PASS · +Zn: PASS':'الميكرون: سليم · الزنك: سليم'}</text>
+    </svg>`;
+    const svgAfter = `<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="zbg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#230d12"/><stop offset="1" stop-color="#0a080c"/></linearGradient>
+        <linearGradient id="zcoat2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+      </defs>
+      <rect width="640" height="400" fill="url(#zbg2)"/>
+      <g opacity=".08" stroke="#ef4444"><path d="M0 80h640M0 160h640M0 240h640M0 320h640M160 0v400M320 0v400M480 0v400"/></g>
+      <rect x="34" y="132" width="572" height="58" rx="8" fill="url(#zcoat2)"/>
+      <rect x="34" y="198" width="572" height="54" rx="8" fill="#7c2d12" stroke="#ef4444" stroke-width="2" stroke-dasharray="10 7"/>
+      <rect x="34" y="260" width="572" height="72" rx="8" fill="#3f2c2f"/>
+      <text x="584" y="168" text-anchor="end" fill="#03131b" font-family="Cairo,sans-serif" font-size="22" font-weight="900">01 · ${en?'Repaint ~120 μm (Looks Normal!)':'دهان ~120 ميكرون (يخدع الجهاز العادي!)'}</text>
+      <text x="584" y="232" text-anchor="end" fill="#fecaca" font-family="Cairo,sans-serif" font-size="22" font-weight="900">02 · ${en?'+Zn DAMAGED / SANDED ✕':'+Zn مفقود / مصنفر أو مغير ✕'}</text>
+      <text x="584" y="303" text-anchor="end" fill="#f1d5d8" font-family="Cairo,sans-serif" font-size="21" font-weight="800">03 · ${en?'Welded / Replaced Steel':'صاج معالج / لحام أو تغيير'}</text>
+      <rect x="346" y="64" width="260" height="46" rx="10" fill="rgba(239,68,68,.18)" stroke="#ef4444" stroke-width="1.5"/>
+      <text x="476" y="94" text-anchor="middle" fill="#fca5a5" font-family="Cairo,sans-serif" font-size="18" font-weight="900">${en?'Micron: TRICKY · +Zn: FAIL':'الميكرون: مظبوط · الزنك: غير سليم'}</text>
+    </svg>`;
+
+    el.innerHTML =
+      `<div class="lab-subhead"><div><h3>${en ? 'Why Micron Alone Isn’t Enough — Drag to Compare (+Zn)' : 'اسحب للمقارنة: ليه جهاز الدهان لوحده مش كفاية؟'}</h3><p>${en ? 'Drag the slider left and right to compare intact factory galvanization vs. a sanded or replaced panel.' : 'اسحب المؤشر يمينًا وشمالًا وشوف إزاي طبقة الزنك (+Zn) تكشف الصنفرة واللحام حتى لو سمك الدهان يبدو طبيعيًا.'}</p></div></div>
+      <div class="zn-compare-grid">
+        <div class="zn-stage" id="znStage" style="--zn-split:${state.znSplit}%">
+          <div class="zn-layer">${svgBefore}</div>
+          <div class="zn-layer zn-layer-after">${svgAfter}</div>
+          <span class="zn-badge-l">${en ? 'Factory +Zn' : 'فابريكا +Zn'}</span>
+          <span class="zn-badge-r">${en ? 'Sanded / Swapped' : 'مرشوش / مغير'}</span>
+          <div class="zn-divider"></div>
+          <div class="zn-handle" aria-hidden="true">↔</div>
+          <input class="zn-range" id="znSlider" type="range" min="8" max="92" value="${state.znSplit}" aria-label="${en ? 'Compare factory zinc layer vs repainted panel' : 'مقارنة طبقة الزنك الفابريكا بالمرشوش'}">
+        </div>
+        <div class="zn-readouts">
+          <div class="zn-meter good">
+            <b><span>${en ? 'Factory Panel (+Zn)' : 'صاج فابريكا (+Zn)'}</span><span class="tabular-nums">~115 μm</span></b>
+            <small>${en ? 'Symmetric micron readings and continuous protective zinc layer directly beneath factory paint.' : 'قراءة ميكرون متناسقة مع وجود طبقة الجلفنة (+Zn) الأصلية متصلة تحت البوية بدون صنفرة.'}</small>
+          </div>
+          <div class="zn-meter warn">
+            <b><span>${en ? 'Repaired / Swapped' : 'مرشوش / مصنفر / مغير'}</span><span class="tabular-nums">~120 μm</span></b>
+            <small>${en ? 'A standard micron gauge can be fooled by thin resprays; the +Zn tester catches missing galvanization immediately.' : 'ممكن الدهان الرقيق يعطي رقم قريب من الفابريكا، لكن جهاز الزنك (+Zn) بيكشف فقدان الجلفنة فورًا!'}</small>
+          </div>
+          <div class="zn-quick-btns">
+            <button type="button" data-zs="18">${en ? 'Show Repaired' : 'اعرض المصنفر'}</button>
+            <button type="button" data-zs="50">${en ? '50 / 50' : 'نصف بنصف'}</button>
+            <button type="button" data-zs="82">${en ? 'Show Factory' : 'اعرض الفابريكا'}</button>
+          </div>
+          <a class="btn wa" style="width:100%;justify-content:center;min-height:44px" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book +Zn & Micron Check' : 'احجز فحص الزنك والميكرون'}</a>
+        </div>
+      </div>`;
+
+    const stage = el.querySelector('#znStage');
+    const slider = el.querySelector('#znSlider');
+    const setSplit = (v) => { state.znSplit = Number(v); stage.style.setProperty('--zn-split', state.znSplit + '%'); slider.value = state.znSplit; };
+    slider.addEventListener('input', () => setSplit(slider.value));
+    el.querySelectorAll('[data-zs]').forEach(b => b.addEventListener('click', () => setSplit(b.dataset.zs)));
+  }
+
+  function renderCarmap() {
+    const el = document.getElementById('labPanelCarmap');
+    if (!el) return;
+    const en = isEn();
+    const active = ZONES.find(z => z.id === state.zoneId) || ZONES[0];
+    const waMsg = en
+      ? `Hello M-Tech, I would like to ask about inspecting the (${active.en}) area on my car.`
+      : `السلام عليكم M-Tech، عايز أستفسر عن فحص (${active.ar}) ضمن باقة الفحص في المركز.`;
+
+    el.innerHTML =
+      `<div class="lab-subhead"><div><h3>${en ? 'Interactive Car Inspection Blueprint' : 'خريطة فحص السيارة التفاعلية'}</h3><p>${en ? 'Tap any zone on the car to see exactly what we inspect and which device we use.' : 'اضغط على أي جزء في رسم السيارة لتعرف بنفحصه إزاي وبأنهي أجهزة داخل M-Tech.'}</p></div></div>
+      <div class="carmap-grid">
+        <div class="carmap-stage">
+          <svg class="carmap-svg" viewBox="0 0 300 390" role="img" aria-label="${en ? 'Top-down car inspection blueprint' : 'مخطط علوي لفحص السيارة'}">
+            <rect x="64" y="28" width="172" height="334" rx="54" fill="#091623" stroke="rgba(148,171,191,.36)" stroke-width="2"/>
+            <path d="M90 120 Q150 96 210 120 L198 164 L102 164 Z" fill="#0c1f31" stroke="rgba(34,211,238,.25)"/>
+            <path d="M102 254 L198 254 L208 294 Q150 314 92 294 Z" fill="#0c1f31" stroke="rgba(34,211,238,.25)"/>
+            <rect x="48" y="64" width="16" height="58" rx="6" fill="#0e2233" stroke="rgba(148,171,191,.3)"/>
+            <rect x="236" y="64" width="16" height="58" rx="6" fill="#0e2233" stroke="rgba(148,171,191,.3)"/>
+            <rect x="48" y="256" width="16" height="58" rx="6" fill="#0e2233" stroke="rgba(148,171,191,.3)"/>
+            <rect x="236" y="256" width="16" height="58" rx="6" fill="#0e2233" stroke="rgba(148,171,191,.3)"/>
+            ${ZONES.map(z => `
+              <g class="car-zone ${z.id===active.id?'on':''}" data-zid="${z.id}" tabindex="0" role="button" aria-label="${en?z.en:z.ar}">
+                ${z.rect.replace('<rect ', '<rect class="cz-hit" ')}
+                <circle class="cz-pulse" cx="${z.cx}" cy="${z.cy}" r="10"/>
+                <circle class="cz-dot" cx="${z.cx}" cy="${z.cy}" r="5.5"/>
+              </g>`).join('')}
+          </svg>
+          <div class="car-zone-pills">
+            ${ZONES.map(z => `<button type="button" class="${z.id===active.id?'on':''}" data-zid="${z.id}">${en?z.en:z.ar}</button>`).join('')}
+          </div>
+        </div>
+        <div class="lab-card" style="border-color:rgba(34,211,238,.42)">
+          <div class="dash-det-head">
+            <div class="dash-det-ic" style="color:var(--emerald);border-color:rgba(34,229,138,.45);background:rgba(34,229,138,.1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+            </div>
+            <div><h4>${en ? active.en : active.ar}</h4><small>${en ? active.ar : active.en}</small></div>
+          </div>
+          <p style="margin:0;color:#dceaf5;font-size:.94rem;line-height:1.7">${en ? active.dEn : active.dAr}</p>
+          <p class="lab-note"><strong>${en ? 'Tools used:' : 'الأجهزة المستخدمة:'}</strong> ${en ? active.tEn : active.tAr}</p>
+          <div class="lab-cta-row">
+            <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Ask About This Check' : 'استفسر واحجز الفحص واتساب'}</a>
+          </div>
+        </div>
+      </div>`;
+
+    el.querySelectorAll('[data-zid]').forEach(node => {
+      const pick = () => { state.zoneId = node.dataset.zid; renderCarmap(); };
+      node.addEventListener('click', pick);
+      node.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+    });
+  }
+
+  function renderRisk() {
+    const el = document.getElementById('labPanelRisk');
+    if (!el) return;
+    const en = isEn();
+    const ageBonus = state.age === 'old' ? 12 : state.age === 'mid' ? 5 : 0;
+    const raw = ageBonus + RISK_FLAGS.reduce((acc, f) => acc + (state.risks[f.id] ? f.w : 0), 0);
+    const score = Math.min(100, raw);
+    const arcLen = 251.2;
+    const offset = arcLen - (arcLen * score / 100);
+    let col = '#22e58a', lvlAr = 'مخاطرة منخفضة — مؤشرات مطمئنة', lvlEn = 'Low Risk — Good Initial Signs',
+        tipAr = 'حتى لو المؤشرات الأولية كويسة، الفحص الموثق بالزنك والكمبيوتر يضمن لك عدم وجود عيوب مخفية قبل دفع العربون.',
+        tipEn = 'Even when signs look clean, a documented +Zn & ECU inspection confirms no hidden defects before paying a deposit.';
+    if (score >= 65) {
+      col = '#ef4444'; lvlAr = 'مخاطرة حرجة — تمهّل قبل الدفع!'; lvlEn = 'Critical Risk — Pause Before Paying!';
+      tipAr = 'وجود هذه العلامات مجتمعة يستدعي فحصًا فنيًا كاملًا (شاسيه + زنك + كمبيوتر) وإعادة تقييم السعر أو البحث عن بديل أنظف.';
+      tipEn = 'Multiple major flags require a full structural/+Zn/ECU inspection and serious price reconsideration or walking away.';
+    } else if (score >= 38) {
+      col = '#f59e0b'; lvlAr = 'مخاطرة مرتفعة — فرص تفاوض قوية'; lvlEn = 'High Risk — Strong Negotiation Leverage';
+      tipAr = 'وثّق كل ملاحظة في تقرير رسمي PDF لتقدير تكلفة الإصلاح والتفاوض على السعر بثقة أمام البائع.';
+      tipEn = 'Document every issue in an official PDF report to estimate repair cost and negotiate firmly.';
+    } else if (score >= 16) {
+      col = '#22d3ee'; lvlAr = 'مخاطرة متوسطة — تحتاج تأكيد فني'; lvlEn = 'Moderate Risk — Needs Verification';
+      tipAr = 'ملاحظات بسيطة قابلة للتوضيح بالفحص؛ تأكد من القوايم وطبقة الزنك وقراءات الكمبيوتر الحية قبل الاتفاق.';
+      tipEn = 'Minor items worth verifying — confirm pillars, +Zn layer, and Live Data before finalizing the deal.';
+    }
+
+    const picked = RISK_FLAGS.filter(f => state.risks[f.id]).map(f => en ? f.en : f.ar);
+    const waMsg = en
+      ? `Hello M-Tech, I used the Pre-Purchase Risk Calculator (${score}% risk). Notes: ${picked.length ? picked.join(', ') : 'General check'}. I want to book an inspection before buying.`
+      : `السلام عليكم M-Tech، استخدمت حاسبة قرار الشراء (نسبة الخطورة المبدئية ${score}%). الملاحظات: ${picked.length ? picked.join('، ') : 'فحص اطمئنان شامل'}. عايز أحجز فحص موثق قبل دفع العربون.`;
+
+    el.innerHTML =
+      `<div class="lab-subhead">
+        <div><h3>${en ? 'Pre-Purchase Risk & Negotiation Calculator' : 'حاسبة قرار الشراء والتفاوض المبدئي'}</h3><p>${en ? 'Tick any signs you noticed to estimate risk before paying a deposit (guidance only, not a final verdict).' : 'علّم على أي ملاحظة شفتها في العربية لتعرف درجة الخطورة المبدئية ونصيحة التفاوض قبل دفع العربون.'}</p></div>
+        <button type="button" class="risk-reset-btn" id="riskReset">${en ? 'Reset' : 'إعادة تعيين'}</button>
+      </div>
+      <div class="age-row">
+        <span>${en ? 'Car Age:' : 'عمر العربية:'}</span>
+        <button type="button" data-age="new" class="${state.age==='new'?'on':''}">${en?'Recent (0–5 yrs)':'حديثة (0–5 سنين)'}</button>
+        <button type="button" data-age="mid" class="${state.age==='mid'?'on':''}">${en?'Mid (6–12 yrs)':'متوسطة (6–12 سنة)'}</button>
+        <button type="button" data-age="old" class="${state.age==='old'?'on':''}">${en?'Older (12+ yrs)':'أقدم (+12 سنة)'}</button>
+      </div>
+      <div class="risk-grid">
+        <div class="risk-items">
+          ${RISK_FLAGS.map(f => `
+            <label class="risk-check ${state.risks[f.id]?'checked':''}">
+              <input type="checkbox" data-rid="${f.id}" ${state.risks[f.id]?'checked':''}>
+              <span>${en?f.en:f.ar}<small>${en?f.sEn:f.sAr}</small></span>
+            </label>`).join('')}
+        </div>
+        <div class="lab-card" style="border-color:${col}66">
+          <div class="risk-gauge-wrap">
+            <svg class="risk-svg" viewBox="0 0 200 118" aria-hidden="true">
+              <path class="risk-arc-bg" d="M20 100 A80 80 0 0 1 180 100"/>
+              <path class="risk-arc-val" d="M20 100 A80 80 0 0 1 180 100" stroke-dasharray="${arcLen}" stroke-dashoffset="${offset}" style="stroke:${col}"/>
+            </svg>
+            <div class="risk-score-num">${score}%</div>
+            <div class="risk-level" style="color:${col}">${en ? lvlEn : lvlAr}</div>
+          </div>
+          <p class="lab-note">${en ? tipEn : tipAr}</p>
+          <p style="margin:0;font-size:.76rem;color:var(--mu)">${en ? 'This estimate is preliminary and does not replace a physical M-Tech inspection.' : 'هذا التقدير استرشادي فقط ولا يغني عن الفحص الفعلي داخل المركز.'}</p>
+          <div class="lab-cta-row">
+            <a class="btn wa" style="width:100%;justify-content:center" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book Official PDF Inspection' : 'احجز فحص موثق PDF قبل العربون'}</a>
+          </div>
+        </div>
+      </div>`;
+
+    el.querySelectorAll('[data-rid]').forEach(cb => cb.addEventListener('change', () => { state.risks[cb.dataset.rid] = cb.checked; renderRisk(); }));
+    el.querySelectorAll('[data-age]').forEach(b => b.addEventListener('click', () => { state.age = b.dataset.age; renderRisk(); }));
+    el.querySelector('#riskReset').addEventListener('click', () => { state.risks = {}; state.age = 'mid'; renderRisk(); });
+  }
+
+  function syncLabHeaderAndTabs() {
+    const en = isEn();
+    const eye = document.getElementById('labEyebrow');
+    const ttl = document.getElementById('labTitle');
+    const lead = document.getElementById('labLead');
+    if (eye) eye.textContent = en ? 'Interactive M-Tech Lab' : 'مختبر M-Tech التفاعلي';
+    if (ttl) ttl.innerHTML = en ? '5 Smart Tools Before <em>You Decide</em>' : '5 أدوات ذكية تساعدك <em>قبل ما تاخد قرارك</em>';
+    if (lead) lead.textContent = en
+      ? 'Decode warning lights, find the right inspection, compare +Zn vs. micron, explore our inspection map, and estimate used-car risk.'
+      : 'اكتشف معنى لمبات الطبلون، اعرف الفحص الأنسب لحالتك، قارن الزنك (+Zn) بالدهان، تصفح خريطة فحص السيارة، واحسب خطورة شراء أي سيارة مستعملة.';
+    const labels = en
+      ? { lights:'Warning Lights', matcher:'Inspection Matcher', zinc:'+Zn vs. Micron', carmap:'Car Blueprint', risk:'Risk Calculator' }
+      : { lights:'لمبات الطبلون', matcher:'أنهي فحص يناسبك؟', zinc:'مقارنة +Zn والدهان', carmap:'خريطة فحص السيارة', risk:'حاسبة قرار الشراء' };
+    labEl.querySelectorAll('.lab-tab').forEach(btn => {
+      const sp = btn.querySelector('span');
+      if (sp && labels[btn.dataset.labTab]) sp.textContent = labels[btn.dataset.labTab];
+    });
+  }
+
+  function switchLabTab(tabId) {
+    state.tab = tabId;
+    labEl.querySelectorAll('.lab-tab').forEach(b => {
+      const on = b.dataset.labTab === tabId;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    const map = { lights:'labPanelLights', matcher:'labPanelMatcher', zinc:'labPanelZinc', carmap:'labPanelCarmap', risk:'labPanelRisk' };
+    Object.entries(map).forEach(([k, id]) => {
+      const panel = document.getElementById(id);
+      if (panel) panel.classList.toggle('on', k === tabId);
+    });
+  }
+
+  function renderAllLab() {
+    syncLabHeaderAndTabs();
+    renderLights();
+    renderMatcher();
+    renderZinc();
+    renderCarmap();
+    renderRisk();
+    switchLabTab(state.tab);
+  }
+
+  labEl.querySelectorAll('.lab-tab').forEach(b => b.addEventListener('click', () => switchLabTab(b.dataset.labTab)));
+  window.syncInteractiveLabLang = renderAllLab;
+  renderAllLab();
+})();
+
 document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
 try { const saved = localStorage.getItem('mtech_lang_v2'); applyLang(saved === 'en' ? 'en' : 'ar'); } catch { applyLang('ar'); }
 
