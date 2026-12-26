@@ -18,3 +18,10 @@ https://mtechegy.github.io/MTECH/videos/ai-report/
 https://mtechegy.github.io/MTECH/videos/tpms/
 https://mtechegy.github.io/MTECH/videos/battery-drain/
 https://mtechegy.github.io/MTECH/videos/whatsapp-ai-car-diagnostics/
+https://mtechegy.github.io/MTECH/warning-lights/
+https://mtechegy.github.io/MTECH/warning-lights/check-engine/
+https://mtechegy.github.io/MTECH/warning-lights/abs/
+https://mtechegy.github.io/MTECH/warning-lights/airbag-srs/
+https://mtechegy.github.io/MTECH/warning-lights/tpms/
+https://mtechegy.github.io/MTECH/warning-lights/dpf/
+https://mtechegy.github.io/MTECH/warning-lights/battery/

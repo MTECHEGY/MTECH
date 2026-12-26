@@ -1043,6 +1043,25 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 .age-row button.on{border-color:var(--cyan);background:rgba(34,211,238,.12);color:var(--cyan)}
 html[dir="ltr"] .lab-card,html[dir="ltr"] .risk-check,html[dir="ltr"] .m-opt{text-align:left}
 html[dir="ltr"] .lab-tabs{direction:ltr}
+.lab-share-btn{min-height:42px;padding:8px 14px;border-radius:10px;border:1px solid var(--line-strong);background:rgba(34,211,238,.08);color:#e6f6fc;font:800 .84rem 'Cairo',sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .16s var(--ease),border-color .16s var(--ease),background-color .16s var(--ease);white-space:nowrap}
+.lab-share-btn:hover{transform:translateY(-1px);border-color:var(--emerald);background:rgba(34,229,138,.12);color:var(--emerald)}
+.lab-share-btn svg{width:16px;height:16px;flex-shrink:0}
+.lab-guide-link{min-height:42px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(16,33,48,.55);color:var(--cyan);font:800 .84rem 'Cairo',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;white-space:nowrap;transition:border-color .16s var(--ease),color .16s var(--ease)}
+.lab-guide-link:hover{border-color:var(--cyan);color:#fff}
+.pwa-foot-btn{min-height:36px;padding:5px 12px;border-radius:9px;border:1px solid rgba(34,229,138,.42);background:rgba(34,229,138,.1);color:var(--emerald);font:800 .82rem 'Cairo',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.pwa-foot-btn[hidden]{display:none}
+.pwa-foot-btn:hover{background:rgba(34,229,138,.18)}
+.mt-toast{position:fixed;bottom:calc(74px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,16px);opacity:0;pointer-events:none;z-index:1200;padding:10px 18px;border-radius:12px;border:1px solid rgba(34,229,138,.45);background:rgba(6,18,28,.96);color:#eafbf2;font:800 .86rem 'Cairo',sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.45);transition:opacity .22s ease,transform .22s var(--ease);white-space:nowrap;max-width:calc(100vw - 28px);overflow:hidden;text-overflow:ellipsis}
+.mt-toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:860px){.mt-toast{bottom:26px}}
+.offline-banner{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:1150;display:none;align-items:center;gap:8px;padding:7px 14px;border-radius:10px;border:1px solid rgba(245,158,11,.55);background:rgba(32,20,6,.95);color:#fef3c7;font:800 .8rem 'Cairo',sans-serif;box-shadow:0 10px 24px rgba(0,0,0,.4);white-space:nowrap}
+.offline-banner.on{display:flex}
+.ios-sheet{position:fixed;inset:0;z-index:1300;display:none;align-items:flex-end;justify-content:center;padding:14px;background:rgba(2,6,12,.72);backdrop-filter:blur(5px)}
+.ios-sheet.on{display:flex}
+.ios-sheet-card{width:min(100%,420px);border-radius:18px;border:1px solid var(--line-strong);background:#091522;padding:22px 20px;color:#eef6fb;box-shadow:0 18px 46px rgba(0,0,0,.55);text-align:start}
+.ios-sheet-card h3{margin:0 0 8px;font-size:1.1rem;color:var(--emerald)}
+.ios-sheet-card ol{margin:8px 0 16px;padding-inline-start:20px;color:#cfe0ec;font-size:.92rem;line-height:1.8}
+.ios-sheet-card button{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:#102234;color:#fff;font:800 .9rem 'Cairo',sans-serif;cursor:pointer}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://mtechegy.github.io/MTECH/#business","name":"M-Tech Cars Egypt","alternateName":"أم تك (M-Tech) سيارات مصر","url":"https://mtechegy.github.io/MTECH/","telephone":"+201126255508","priceRange":"EGP 600+","image":"https://mtechegy.github.io/MTECH/images/og-cover.jpg","logo":"https://mtechegy.github.io/MTECH/icons/icon.svg","description":"مركز متخصص في فحص السيارات المستعملة قبل الشراء، قياس سمك الدهان وفحص الزنك والجلفنة، تشخيص أعطال الكمبيوتر والبيانات الحية وبرمجة الأنظمة المدعومة في المحلة الكبرى، ويستقبل عملاء من جميع محافظات مصر للحضور إلى مقر المركز بالمحلة الكبرى، يوم الجمعة فحص البيع والشراء بموعد مسبق فقط.","address":{"@type":"PostalAddress","streetAddress":"شارع الفضالي، شارع البحر أمام مول خان الخليلي بجوار مستشفى القدس","addressLocality":"المحلة الكبرى","addressRegion":"الغربية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.968056,"longitude":31.165102},"hasMap":"https://share.google/319oDdEz1d9yRCA7","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/tel.01126255508/","https://share.google/319oDdEz1d9yRCA7"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم يستغرق الفحص الشامل؟","acceptedAnswer":{"@type":"Answer","text":"من 35 إلى 55 دقيقة حسب حالة العربية وعدد الأنظمة. تحصل على شرح شفهي فوري وتقرير صور/PDF عند الطلب."}},{"@type":"Question","name":"هل تعملون يوم الجمعة؟","acceptedAnswer":{"@type":"Answer","text":"الجمعة مخصص لفحص البيع والشراء فقط وبحجز مسبق من 10 صباحاً حتى 7 مساءً."}},{"@type":"Question","name":"هل أحتاج أحضر شيء معي؟","acceptedAnswer":{"@type":"Answer","text":"رخصة العربية وعداد الكيلومترات واضح، وأي مفاتيح إضافية. إن أمكن صور العداد والملصقات على القوائم."}},{"@type":"Question","name":"هل تقدمون ضمان على الفحص؟","acceptedAnswer":{"@type":"Answer","text":"الفحص توثيق فني لحالة العربية وقت الفحص بالصور والقياسات. نوضح لك نقاط القوة والضعف بوضوح قبل الشراء."}},{"@type":"Question","name":"هل يشمل الفحص تجربة قيادة؟","acceptedAnswer":{"@type":"Answer","text":"نركز على الفحص الثابت والتشخيص بالكمبيوتر والبيانات الحية. تجربة القيادة باتفاق الطرفين وخارج مسؤولية المركز."}}]},{"@type":"Service","name":"فحص السيارات قبل الشراء","description":"فحص شامل للهيكل والدهان والجلفنة والكمبيوتر قبل اتخاذ قرار الشراء.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص صاج العربية والجلفنة (+Zn)","description":"قياس سمك الدهان بالميكرون وفحص طبقة الزنك تحت البوية.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص كمبيوتر السيارة وكشف الأعطال","description":"قراءة أكواد الأعطال والبيانات الحية واختبارات تشغيل الأنظمة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص البطارية والدينامو وتسريب الكهرباء","description":"قياس الشحن وسحب التيار والعربية مقفولة وتحديد دوائر التسريب.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة وتكويد حساسات الإطارات TPMS","description":"تكويد حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص الموتور بكاميرا الأندوسكوب","description":"معاينة داخلية عند الحاجة من دون فك غير ضروري.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تتبع شورت الكهرباء والضفائر","description":"تحديد سبب الشورت ومكانه في الدوائر والضفائر.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"الاختبارات الوظيفية للأنظمة","description":"تشغيل الأنظمة إلكترونيًا بالجهاز للتحقق من الاستجابة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فك حماية الأنظمة الحديثة SGW","description":"التعامل مع بوابات الحماية في العربيات الحديثة حسب دعم الموديل والجهاز.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"قياس عمق ونقشة الكاوتش","description":"قياس عمق النقشة وملاحظة التآكل غير المنتظم.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة حساس زاوية الدركسيون","description":"معايرة حساس زاوية التوجيه بعد الإصلاح أو الضبط.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"سحب الهواء من فرامل ABS بالكمبيوتر","description":"تنفيذ إجراء نزف وحدة ABS بالجهاز عند الحاجة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تكويد الرشاشات","description":"إدخال أكواد الرشاشات ومطابقتها مع وحدة تحكم الموتور.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تسجيل ومطابقة البطارية","description":"تسجيل البطارية الجديدة ومطابقتها مع نظام إدارة الطاقة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تجديد فلتر الديزل DPF","description":"تنفيذ إجراءات التجديد المدعومة حسب حالة الفلتر والسيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"إعادة تعلُّم الترتل","description":"إعادة تعلم بوابة الهواء بعد التنظيف أو الاستبدال.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"معايرة التعليق الهوائي","description":"معايرة الحساسات والارتفاع حسب دعم السيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"VideoObject","name":"مساعد M-Tech الذكي عبر واتساب لتوجيه استفسارات أعطال السيارات","description":"فيديو تعريفي بمساعد M-Tech الذكي المتاح على مدار الساعة لاستقبال استفسارات العملاء وتقديم إرشادات فنية أولية لفهم أعراض أعطال السيارات، والتعريف بالخدمات والباقات والمواعيد. الإرشاد الأولي لا يُعد تشخيصاً نهائياً ولا يغني عن الفحص الفعلي.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/ai-eval.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/videos/mtech-whatsapp-ai-car-diagnostics-mahalla.mp4","duration":"PT59S","uploadDate":"2026-12-25T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
@@ -1717,10 +1736,28 @@ html[dir="ltr"] .lab-tabs{direction:ltr}
 <footer>
   <div class="w footer-inner">
     <span>M-Tech سيارات مصر – المحلة الكبرى. فحص بيع وشراء، فحص الصاج والجلفنة، فحص كمبيوتر وبرمجة السيارات.</span>
+    <a class="fb-link" href="warning-lights/">دليل لمبات الطبلون</a>
     <a class="fb-link" href="knowledge-center/">دليل فحص السيارات ومركز المعرفة</a>
     <a class="fb-link" href="https://www.facebook.com/tel.01126255508/" target="_blank" rel="noopener noreferrer">صفحتنا على فيسبوك</a>
+    <button type="button" class="pwa-foot-btn" id="pwaInstallBtn" hidden aria-label="تثبيت تطبيق M-Tech">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+      <span>تثبيت التطبيق</span>
+    </button>
   </div>
 </footer>
+<div class="mt-toast" id="mtToast" role="status" aria-live="polite"></div>
+<div class="offline-banner" id="offlineToast" role="status" aria-live="polite">بدون اتصال بالإنترنت — تتصفح النسخة المحفوظة</div>
+<div class="ios-sheet" id="iosInstallDlg" role="dialog" aria-modal="true" aria-labelledby="iosInstallTitle">
+  <div class="ios-sheet-card">
+    <h3 id="iosInstallTitle">تثبيت M-Tech على شاشة الآيفون</h3>
+    <ol>
+      <li>اضغط على زر <strong>المشاركة (Share)</strong> أسفل متصفح Safari.</li>
+      <li>اختر <strong>إضافة إلى الشاشة الرئيسية (Add to Home Screen)</strong>.</li>
+      <li>اضغط <strong>إضافة (Add)</strong> للوصول السريع مثل التطبيق.</li>
+    </ol>
+    <button type="button" id="iosInstallClose">حسنًا</button>
+  </div>
+</div>
 
 <div class="booking-bar" id="bookingBar" role="region" aria-label="حجز سريع">
   <div class="booking-meta">
@@ -3596,6 +3633,19 @@ function applyLang(lang){
       ? `Hello M-Tech, I have the (${active.en}) warning light on my dashboard and would like to book a diagnostic scan.`
       : `السلام عليكم M-Tech، عندي (${active.ar}) منوّرة في الطبلون وعايز أحجز فحص كمبيوتر.`;
 
+    const LIGHT_GUIDES = {
+      engine: 'warning-lights/check-engine/',
+      abs: 'warning-lights/abs/',
+      airbag: 'warning-lights/airbag-srs/',
+      tpms: 'warning-lights/tpms/',
+      dpf: 'warning-lights/dpf/',
+      battery: 'warning-lights/battery/'
+    };
+    const guideUrl = LIGHT_GUIDES[active.id] || 'warning-lights/';
+    const guideLabel = LIGHT_GUIDES[active.id]
+      ? (en ? 'Read Full Guide' : 'الدليل الكامل للمبة')
+      : (en ? 'All Warning Light Guides' : 'دليل كل لمبات الطبلون');
+
     el.innerHTML =
       `<div class="lab-subhead">
         <div>
@@ -3627,6 +3677,7 @@ function applyLang(lang){
           <p style="margin:0;font-size:.86rem;color:var(--mu)"><strong style="color:var(--cyan)">${en ? 'At M-Tech:' : 'في M-Tech:'}</strong> ${en ? active.aEn : active.aAr}</p>
           <div class="lab-cta-row">
             <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book Scan on WhatsApp' : 'احجز فحص اللمبة واتساب'}</a>
+            <a class="lab-guide-link" href="${guideUrl}">${guideLabel}</a>
           </div>
         </div>
       </div>`;
@@ -3737,6 +3788,11 @@ function applyLang(lang){
           <p class="lab-note">${en ? rec.noteEn : rec.noteAr}</p>
           <div class="lab-cta-row">
             <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book This Package on WhatsApp' : 'احجز الباقة دي واتساب'}</a>
+            <button type="button" class="lab-share-btn" id="matcherShareBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+              <span>${en ? 'Share Card' : 'تحميل/مشاركة البطاقة'}</span>
+            </button>
+            <button type="button" class="lab-share-btn" id="matcherCopyBtn">${en ? 'Copy Text' : 'نسخ الملخص'}</button>
           </div>
         </div>
       </div>`;
@@ -3744,6 +3800,19 @@ function applyLang(lang){
     el.querySelectorAll('[data-mg]').forEach(b => b.addEventListener('click', () => { state.mGoal = b.dataset.mg; renderMatcher(); }));
     el.querySelectorAll('[data-mo]').forEach(b => b.addEventListener('click', () => { state.mOrigin = b.dataset.mo; renderMatcher(); }));
     el.querySelectorAll('[data-mp]').forEach(b => b.addEventListener('click', () => { state.mPrio = b.dataset.mp; renderMatcher(); }));
+    el.querySelector('#matcherCopyBtn')?.addEventListener('click', () => copySummary(waMsg));
+    el.querySelector('#matcherShareBtn')?.addEventListener('click', () => shareResultCard({
+      file: 'mtech-inspection-package.png',
+      en,
+      accent: '#22e58a',
+      badge: en ? 'M-TECH · RECOMMENDED PACKAGE' : 'M-Tech · ترشيح باقة الفحص',
+      title: en ? rec.tEn : rec.tAr,
+      heroValue: en ? rec.durEn : rec.durAr,
+      heroLabel: en ? 'Estimated Duration · From EGP 600+' : 'المدة التقريبية · تبدأ من 600 ج.م',
+      subTitle: en ? `${gObj.en} · ${oObj.en} · ${pObj.en}` : `${gObj.ar} · ${oObj.ar} · ${pObj.ar}`,
+      items: en ? rec.ptsEn : rec.ptsAr,
+      note: en ? rec.noteEn : rec.noteAr
+    }));
   }
 
   function renderZinc() {
@@ -3941,6 +4010,11 @@ function applyLang(lang){
           <p style="margin:0;font-size:.76rem;color:var(--mu)">${en ? 'This estimate is preliminary and does not replace a physical M-Tech inspection.' : 'هذا التقدير استرشادي فقط ولا يغني عن الفحص الفعلي داخل المركز.'}</p>
           <div class="lab-cta-row">
             <a class="btn wa" style="width:100%;justify-content:center" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book Official PDF Inspection' : 'احجز فحص موثق PDF قبل العربون'}</a>
+            <button type="button" class="lab-share-btn" style="flex:1" id="riskShareBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+              <span>${en ? 'Share Card' : 'تحميل/مشاركة النتيجة'}</span>
+            </button>
+            <button type="button" class="lab-share-btn" style="flex:1" id="riskCopyBtn">${en ? 'Copy Text' : 'نسخ الملخص'}</button>
           </div>
         </div>
       </div>`;
@@ -3948,6 +4022,183 @@ function applyLang(lang){
     el.querySelectorAll('[data-rid]').forEach(cb => cb.addEventListener('change', () => { state.risks[cb.dataset.rid] = cb.checked; renderRisk(); }));
     el.querySelectorAll('[data-age]').forEach(b => b.addEventListener('click', () => { state.age = b.dataset.age; renderRisk(); }));
     el.querySelector('#riskReset').addEventListener('click', () => { state.risks = {}; state.age = 'mid'; renderRisk(); });
+    el.querySelector('#riskCopyBtn')?.addEventListener('click', () => copySummary(waMsg));
+    el.querySelector('#riskShareBtn')?.addEventListener('click', () => shareResultCard({
+      file: 'mtech-pre-purchase-risk.png',
+      en,
+      accent: col,
+      badge: en ? 'M-TECH · PRE-PURCHASE CHECKLIST' : 'M-Tech · نتيجة تقييم ما قبل الشراء',
+      title: en ? lvlEn : lvlAr,
+      heroValue: score + '%',
+      heroLabel: en ? 'Preliminary Risk Score' : 'نسبة الخطورة المبدئية',
+      subTitle: en ? 'Selected Warning Signs' : 'الملاحظات المحددة',
+      items: picked.length ? picked.slice(0, 5) : [en ? 'No major risk flags selected — still confirm with +Zn & ECU scan' : 'لم يتم تحديد ملاحظات خطرة — يوصى بالفحص الموثق للتأكيد'],
+      note: en ? tipEn : tipAr
+    }));
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('mtToast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove('on'), 2600);
+  }
+
+  function copySummary(txt) {
+    const en = isEn();
+    const okMsg = en ? 'Summary copied — ready to paste!' : 'تم نسخ الملخص — جاهز للإرسال!';
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(() => showToast(okMsg)).catch(() => fallbackCopy(txt, okMsg));
+    } else {
+      fallbackCopy(txt, okMsg);
+    }
+  }
+  function fallbackCopy(txt, okMsg) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.setAttribute('readonly',''); ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      showToast(okMsg);
+    } catch {}
+  }
+
+  function wrapCanvasText(ctx, text, x, y, maxW, lineH, align) {
+    const words = String(text || '').split(/\s+/);
+    let line = '', cy = y;
+    ctx.textAlign = align;
+    for (let i = 0; i < words.length; i++) {
+      const test = line ? line + ' ' + words[i] : words[i];
+      if (ctx.measureText(test).width > maxW && line) {
+        ctx.fillText(line, x, cy);
+        line = words[i];
+        cy += lineH;
+      } else {
+        line = test;
+      }
+    }
+    if (line) { ctx.fillText(line, x, cy); cy += lineH; }
+    return cy;
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  async function shareResultCard(cfg) {
+    try {
+      if (document.fonts && document.fonts.ready) await document.fonts.ready;
+      const W = 1080, H = 1350;
+      const c = document.createElement('canvas');
+      c.width = W; c.height = H;
+      const ctx = c.getContext('2d');
+      const en = !!cfg.en;
+      ctx.direction = en ? 'ltr' : 'rtl';
+
+      const bg = ctx.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#071422');
+      bg.addColorStop(1, '#040a11');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+
+      const glow = ctx.createRadialGradient(W / 2, 120, 40, W / 2, 120, 620);
+      glow.addColorStop(0, cfg.accent + '28');
+      glow.addColorStop(1, 'transparent');
+      ctx.fillStyle = glow; ctx.fillRect(0, 0, W, 680);
+
+      roundRect(ctx, 44, 44, W - 88, H - 88, 36);
+      ctx.fillStyle = 'rgba(10, 22, 34, 0.9)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(56, 212, 232, 0.28)'; ctx.lineWidth = 2; ctx.stroke();
+
+      ctx.fillStyle = cfg.accent;
+      ctx.fillRect(100, 44, W - 200, 6);
+
+      ctx.fillStyle = '#22e58a';
+      ctx.font = '900 38px Cairo, Arial, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('M-Tech سيارات مصر', W / 2, 134);
+      ctx.fillStyle = '#9bb2c4';
+      ctx.font = '700 23px Cairo, Arial, sans-serif';
+      ctx.fillText(cfg.badge, W / 2, 178);
+
+      roundRect(ctx, 96, 222, W - 192, 230, 28);
+      ctx.fillStyle = 'rgba(5, 11, 17, 0.85)'; ctx.fill();
+      ctx.strokeStyle = cfg.accent + '66'; ctx.lineWidth = 2.5; ctx.stroke();
+
+      ctx.fillStyle = cfg.accent;
+      ctx.font = '900 84px Cairo, Arial, sans-serif';
+      ctx.fillText(cfg.heroValue, W / 2, 336);
+      ctx.fillStyle = '#dceaf5';
+      ctx.font = '700 26px Cairo, Arial, sans-serif';
+      ctx.fillText(cfg.heroLabel, W / 2, 392);
+
+      ctx.fillStyle = '#f4f9fc';
+      ctx.font = '900 38px Cairo, Arial, sans-serif';
+      let y = wrapCanvasText(ctx, cfg.title, W / 2, 520, W - 180, 56, 'center');
+
+      ctx.fillStyle = '#22d3ee';
+      ctx.font = '800 26px Cairo, Arial, sans-serif';
+      y = wrapCanvasText(ctx, cfg.subTitle, W / 2, y + 18, W - 190, 40, 'center');
+
+      ctx.strokeStyle = 'rgba(148,171,191,.2)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(100, y + 14); ctx.lineTo(W - 100, y + 14); ctx.stroke();
+
+      y += 66;
+      const align = en ? 'left' : 'right';
+      const tx = en ? 116 : W - 116;
+      ctx.font = '700 27px Cairo, Arial, sans-serif';
+      for (const item of (cfg.items || []).slice(0, 5)) {
+        ctx.fillStyle = '#dceaf5';
+        y = wrapCanvasText(ctx, '• ' + item, tx, y, W - 232, 42, align) + 12;
+      }
+
+      roundRect(ctx, 96, Math.max(y + 16, 940), W - 192, 134, 20);
+      ctx.fillStyle = 'rgba(16, 33, 48, 0.75)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(34, 211, 238, 0.35)'; ctx.lineWidth = 1.5; ctx.stroke();
+      ctx.fillStyle = '#cfe0ec';
+      ctx.font = '700 24px Cairo, Arial, sans-serif';
+      wrapCanvasText(ctx, cfg.note, W / 2, Math.max(y + 62, 986), W - 248, 38, 'center');
+
+      const today = new Date().toLocaleDateString(en ? 'en-GB' : 'ar-EG');
+      ctx.fillStyle = '#22e58a';
+      ctx.font = '900 30px Cairo, Arial, sans-serif';
+      ctx.fillText('01126255508  ·  المحلة الكبرى', W / 2, 1172);
+      ctx.fillStyle = '#96adbf';
+      ctx.font = '700 21px Cairo, Arial, sans-serif';
+      ctx.fillText(en ? `Guidance only · Not a final inspection · ${today}` : `تقدير استرشادي لا يغني عن الفحص الفعلي · ${today}`, W / 2, 1218);
+      ctx.fillStyle = '#6f8799';
+      ctx.font = '600 19px Cairo, Arial, sans-serif';
+      ctx.fillText('mtechegy.github.io/MTECH', W / 2, 1256);
+
+      c.toBlob(async (blob) => {
+        if (!blob) return;
+        const fileObj = typeof File !== 'undefined' ? new File([blob], cfg.file, { type: 'image/png' }) : null;
+        if (fileObj && navigator.canShare && navigator.canShare({ files: [fileObj] })) {
+          try {
+            await navigator.share({ files: [fileObj], title: 'M-Tech سيارات مصر', text: cfg.title });
+            showToast(en ? 'Card ready to share!' : 'تم فتح المشاركة!');
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = cfg.file;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        showToast(en ? 'Result card downloaded (PNG)!' : 'تم حفظ بطاقة النتيجة على جهازك!');
+      }, 'image/png');
+    } catch {
+      showToast(cfg.en ? 'Could not generate image' : 'تعذر إنشاء البطاقة — استخدم نسخ الملخص');
+    }
   }
 
   function syncLabHeaderAndTabs() {
@@ -4043,10 +4294,53 @@ document.addEventListener('keydown', (e)=>{
     }, true);
   } catch(e) {}
 })();
-/* ===== PWA: register service worker (same-origin only) ===== */
+/* ===== PWA: register service worker + in-app install UX + offline indicator ===== */
 if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
   window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
 }
+(function initPWAUX() {
+  var btn = document.getElementById('pwaInstallBtn');
+  var off = document.getElementById('offlineToast');
+  var iosDlg = document.getElementById('iosInstallDlg');
+  var iosClose = document.getElementById('iosInstallClose');
+  var deferred = null;
+  var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent || '');
+
+  function refreshOffline() {
+    if (!off) return;
+    var online = navigator.onLine !== false;
+    off.classList.toggle('on', !online);
+  }
+  window.addEventListener('online', refreshOffline);
+  window.addEventListener('offline', refreshOffline);
+  refreshOffline();
+
+  if (btn && !isStandalone) {
+    window.addEventListener('beforeinstallprompt', function(e) {
+      e.preventDefault();
+      deferred = e;
+      btn.hidden = false;
+    });
+    if (isIOS) btn.hidden = false;
+    btn.addEventListener('click', function() {
+      if (deferred) {
+        deferred.prompt();
+        deferred.userChoice.then(function(choice) {
+          if (choice && choice.outcome === 'accepted') btn.hidden = true;
+          deferred = null;
+        }).catch(function() {});
+      } else if (isIOS && iosDlg) {
+        iosDlg.classList.add('on');
+      }
+    });
+    window.addEventListener('appinstalled', function() { btn.hidden = true; deferred = null; });
+  }
+  if (iosClose && iosDlg) {
+    iosClose.addEventListener('click', function() { iosDlg.classList.remove('on'); });
+    iosDlg.addEventListener('click', function(e) { if (e.target === iosDlg) iosDlg.classList.remove('on'); });
+  }
+})();
 </script>
 
 <script>

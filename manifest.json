@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "M-Tech سيارات مصر — فحص وبرمجة السيارات",
   "short_name": "M-Tech",
   "description": "فحص السيارات قبل الشراء، فحص الصاج والجلفنة (+Zn)، فحص كمبيوتر وبرمجة السيارات بالمحلة الكبرى. فحوصاتنا تبدأ من ٦٠٠ ج.م.",
@@ -9,6 +10,23 @@
   "display": "standalone",
   "background_color": "#060d14",
   "theme_color": "#060d14",
+  "shortcuts": [
+    {
+      "name": "مختبر M-Tech التفاعلي",
+      "short_name": "الأدوات",
+      "url": "./#interactive-lab"
+    },
+    {
+      "name": "دليل لمبات الطبلون",
+      "short_name": "اللمبات",
+      "url": "./warning-lights/"
+    },
+    {
+      "name": "فحص قبل الشراء",
+      "short_name": "قبل الشراء",
+      "url": "./pre-purchase-car-inspection/"
+    }
+  ],
   "icons": [
     {
       "src": "icons/icon.svg",

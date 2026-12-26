@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mtechegy.github.io/MTECH/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/pre-purchase-car-inspection/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/zinc-paint-inspection/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/ecu-diagnostics-programming/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/sample-inspection-report/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://mtechegy.github.io/MTECH/knowledge-center/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/knowledge-center/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/knowledge-center/used-car-before-buying/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/knowledge-center/paint-micron-zinc-guide/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/knowledge-center/car-computer-live-data-guide/</loc><lastmod>2026-12-22</lastmod></url>
@@ -20,4 +20,11 @@
   <url><loc>https://mtechegy.github.io/MTECH/videos/tpms/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/videos/battery-drain/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://mtechegy.github.io/MTECH/videos/whatsapp-ai-car-diagnostics/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/check-engine/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/abs/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/airbag-srs/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/tpms/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/dpf/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://mtechegy.github.io/MTECH/warning-lights/battery/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
