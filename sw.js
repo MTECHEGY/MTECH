@@ -1,6 +1,6 @@
 // M-Tech service worker — cache-first for static assets, network-first for navigations.
 // Bump CACHE_VERSION on every deploy that changes cached files.
-const CACHE_VERSION = 'mtech-v13-2026-12-26-brands-paintmap-404';
+const CACHE_VERSION = 'mtech-v14-2026-12-26-case-studies';
 const CORE = ['./','index.html','offline.html','fonts.css','manifest.json','icons/icon.svg','icons/icon-192.png','icons/icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

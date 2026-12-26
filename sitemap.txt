@@ -39,3 +39,5 @@ https://mtechegy.github.io/MTECH/brands/toyota/
 https://mtechegy.github.io/MTECH/brands/nissan/
 https://mtechegy.github.io/MTECH/brands/skoda-vw/
 https://mtechegy.github.io/MTECH/brands/mg-chery/
+https://mtechegy.github.io/MTECH/case-studies/
+https://mtechegy.github.io/MTECH/case-studies/skoda-octavia-2005/
