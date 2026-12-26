@@ -41,3 +41,4 @@ https://mtechegy.github.io/MTECH/brands/skoda-vw/
 https://mtechegy.github.io/MTECH/brands/mg-chery/
 https://mtechegy.github.io/MTECH/case-studies/
 https://mtechegy.github.io/MTECH/case-studies/skoda-octavia-2005/
+https://mtechegy.github.io/MTECH/case-studies/mg-5-2022/
