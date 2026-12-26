@@ -1062,6 +1062,19 @@ html[dir="ltr"] .lab-tabs{direction:ltr}
 .ios-sheet-card h3{margin:0 0 8px;font-size:1.1rem;color:var(--emerald)}
 .ios-sheet-card ol{margin:8px 0 16px;padding-inline-start:20px;color:#cfe0ec;font-size:.92rem;line-height:1.8}
 .ios-sheet-card button{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:#102234;color:#fff;font:800 .9rem 'Cairo',sans-serif;cursor:pointer}
+/* Tool 6: OBD-II Fault Code Lookup */
+.obd-layout{display:grid;gap:16px}
+@media(min-width:860px){.obd-layout{grid-template-columns:1fr 1.15fr;align-items:start}}
+.obd-search-wrap{display:flex;gap:8px;margin-bottom:12px}
+.obd-input{flex:1;min-height:46px;border-radius:11px;border:1px solid var(--line-strong);background:#06111b;color:#f4f9fc;font:800 1rem/1 'Cairo',sans-serif;padding:8px 14px;direction:ltr;text-align:center;letter-spacing:.08em;text-transform:uppercase;outline:none}
+.obd-input::placeholder{letter-spacing:0;text-transform:none;font-weight:600;color:#7d95a8;font-size:.88rem}
+.obd-input:focus{border-color:var(--emerald);box-shadow:0 0 0 3px rgba(34,229,138,.14)}
+.obd-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.obd-chip{min-height:36px;padding:5px 12px;border-radius:9px;border:1px solid var(--line);background:#08131e;color:#cfe0ec;font:800 .8rem 'Cairo',sans-serif;direction:ltr;cursor:pointer;transition:border-color .16s ease,color .16s ease,background-color .16s ease}
+.obd-chip:hover{border-color:var(--cyan);color:#fff}
+.obd-chip.on{border-color:var(--emerald);background:rgba(34,229,138,.13);color:var(--emerald)}
+.obd-code-title{font:900 1.45rem/1.1 'Cairo',sans-serif;direction:ltr;display:inline-block;letter-spacing:.06em;color:#f4f9fc}
+.obd-sys{font-size:.82rem;font-weight:700;color:var(--cyan)}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://mtechegy.github.io/MTECH/#business","name":"M-Tech Cars Egypt","alternateName":"أم تك (M-Tech) سيارات مصر","url":"https://mtechegy.github.io/MTECH/","telephone":"+201126255508","priceRange":"EGP 600+","image":"https://mtechegy.github.io/MTECH/images/og-cover.jpg","logo":"https://mtechegy.github.io/MTECH/icons/icon.svg","description":"مركز متخصص في فحص السيارات المستعملة قبل الشراء، قياس سمك الدهان وفحص الزنك والجلفنة، تشخيص أعطال الكمبيوتر والبيانات الحية وبرمجة الأنظمة المدعومة في المحلة الكبرى، ويستقبل عملاء من جميع محافظات مصر للحضور إلى مقر المركز بالمحلة الكبرى، يوم الجمعة فحص البيع والشراء بموعد مسبق فقط.","address":{"@type":"PostalAddress","streetAddress":"شارع الفضالي، شارع البحر أمام مول خان الخليلي بجوار مستشفى القدس","addressLocality":"المحلة الكبرى","addressRegion":"الغربية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.968056,"longitude":31.165102},"hasMap":"https://share.google/319oDdEz1d9yRCA7","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/tel.01126255508/","https://share.google/319oDdEz1d9yRCA7"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم يستغرق الفحص الشامل؟","acceptedAnswer":{"@type":"Answer","text":"من 35 إلى 55 دقيقة حسب حالة العربية وعدد الأنظمة. تحصل على شرح شفهي فوري وتقرير صور/PDF عند الطلب."}},{"@type":"Question","name":"هل تعملون يوم الجمعة؟","acceptedAnswer":{"@type":"Answer","text":"الجمعة مخصص لفحص البيع والشراء فقط وبحجز مسبق من 10 صباحاً حتى 7 مساءً."}},{"@type":"Question","name":"هل أحتاج أحضر شيء معي؟","acceptedAnswer":{"@type":"Answer","text":"رخصة العربية وعداد الكيلومترات واضح، وأي مفاتيح إضافية. إن أمكن صور العداد والملصقات على القوائم."}},{"@type":"Question","name":"هل تقدمون ضمان على الفحص؟","acceptedAnswer":{"@type":"Answer","text":"الفحص توثيق فني لحالة العربية وقت الفحص بالصور والقياسات. نوضح لك نقاط القوة والضعف بوضوح قبل الشراء."}},{"@type":"Question","name":"هل يشمل الفحص تجربة قيادة؟","acceptedAnswer":{"@type":"Answer","text":"نركز على الفحص الثابت والتشخيص بالكمبيوتر والبيانات الحية. تجربة القيادة باتفاق الطرفين وخارج مسؤولية المركز."}}]},{"@type":"Service","name":"فحص السيارات قبل الشراء","description":"فحص شامل للهيكل والدهان والجلفنة والكمبيوتر قبل اتخاذ قرار الشراء.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص صاج العربية والجلفنة (+Zn)","description":"قياس سمك الدهان بالميكرون وفحص طبقة الزنك تحت البوية.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص كمبيوتر السيارة وكشف الأعطال","description":"قراءة أكواد الأعطال والبيانات الحية واختبارات تشغيل الأنظمة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص البطارية والدينامو وتسريب الكهرباء","description":"قياس الشحن وسحب التيار والعربية مقفولة وتحديد دوائر التسريب.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة وتكويد حساسات الإطارات TPMS","description":"تكويد حساسات ضغط الكاوتش وربطها بكنترول العربية وإطفاء لمبة التحذير.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فحص الموتور بكاميرا الأندوسكوب","description":"معاينة داخلية عند الحاجة من دون فك غير ضروري.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تتبع شورت الكهرباء والضفائر","description":"تحديد سبب الشورت ومكانه في الدوائر والضفائر.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"الاختبارات الوظيفية للأنظمة","description":"تشغيل الأنظمة إلكترونيًا بالجهاز للتحقق من الاستجابة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"فك حماية الأنظمة الحديثة SGW","description":"التعامل مع بوابات الحماية في العربيات الحديثة حسب دعم الموديل والجهاز.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"قياس عمق ونقشة الكاوتش","description":"قياس عمق النقشة وملاحظة التآكل غير المنتظم.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"برمجة حساس زاوية الدركسيون","description":"معايرة حساس زاوية التوجيه بعد الإصلاح أو الضبط.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"سحب الهواء من فرامل ABS بالكمبيوتر","description":"تنفيذ إجراء نزف وحدة ABS بالجهاز عند الحاجة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تكويد الرشاشات","description":"إدخال أكواد الرشاشات ومطابقتها مع وحدة تحكم الموتور.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تسجيل ومطابقة البطارية","description":"تسجيل البطارية الجديدة ومطابقتها مع نظام إدارة الطاقة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"تجديد فلتر الديزل DPF","description":"تنفيذ إجراءات التجديد المدعومة حسب حالة الفلتر والسيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"إعادة تعلُّم الترتل","description":"إعادة تعلم بوابة الهواء بعد التنظيف أو الاستبدال.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"Service","name":"معايرة التعليق الهوائي","description":"معايرة الحساسات والارتفاع حسب دعم السيارة.","provider":{"@id":"https://mtechegy.github.io/MTECH/#business"},"areaServed":{"@type":"Country","name":"مصر"},"offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"EGP"},"description":"فحوصات تبدأ من 600 جنيه مصري؛ تُحسم التكلفة النهائية حسب نوع الفحص والسيارة، والحجز والتأكيد عبر واتساب.","url":"https://mtechegy.github.io/MTECH/#services-carousel"}},{"@type":"VideoObject","name":"مساعد M-Tech الذكي عبر واتساب لتوجيه استفسارات أعطال السيارات","description":"فيديو تعريفي بمساعد M-Tech الذكي المتاح على مدار الساعة لاستقبال استفسارات العملاء وتقديم إرشادات فنية أولية لفهم أعراض أعطال السيارات، والتعريف بالخدمات والباقات والمواعيد. الإرشاد الأولي لا يُعد تشخيصاً نهائياً ولا يغني عن الفحص الفعلي.","thumbnailUrl":["https://mtechegy.github.io/MTECH/images/ai-eval.webp"],"contentUrl":"https://mtechegy.github.io/MTECH/videos/mtech-whatsapp-ai-car-diagnostics-mahalla.mp4","duration":"PT59S","uploadDate":"2026-12-25T00:00:00+02:00","inLanguage":"ar-EG","publisher":{"@id":"https://mtechegy.github.io/MTECH/#business"}}]}</script>
@@ -1553,14 +1566,18 @@ html[dir="ltr"] .lab-tabs{direction:ltr}
     <div class="w">
       <div class="lab-head">
         <span class="eyebrow" id="labEyebrow">مختبر M-Tech التفاعلي</span>
-        <h2 id="labTitle">5 أدوات ذكية تساعدك <em>قبل ما تاخد قرارك</em></h2>
-        <p id="labLead">اكتشف معنى لمبات الطبلون، اعرف الفحص الأنسب لحالتك، قارن الزنك (+Zn) بالدهان، تصفح خريطة فحص السيارة، واحسب خطورة شراء أي سيارة مستعملة.</p>
+        <h2 id="labTitle">6 أدوات ذكية تساعدك <em>قبل ما تاخد قرارك</em></h2>
+        <p id="labLead">اكتشف معنى لمبات الطبلون، ابحث عن كود العطل (OBD-II)، اعرف الفحص الأنسب، قارن الزنك (+Zn) بالدهان، تصفح خريطة السيارة، واحسب خطورة شراء أي عربية مستعملة.</p>
       </div>
 
       <div class="lab-tabs" role="tablist" aria-label="أدوات M-Tech التفاعلية" id="labTabs">
         <button type="button" class="lab-tab on" role="tab" aria-selected="true" data-lab-tab="lights">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
           <span>لمبات الطبلون</span>
+        </button>
+        <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="obd">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8.5 11h5"/></svg>
+          <span>كود العطل (OBD)</span>
         </button>
         <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="matcher">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
@@ -1582,6 +1599,7 @@ html[dir="ltr"] .lab-tabs{direction:ltr}
 
       <div class="lab-shell">
         <div class="lab-panel on" id="labPanelLights" role="tabpanel"></div>
+        <div class="lab-panel" id="labPanelObd" role="tabpanel"></div>
         <div class="lab-panel" id="labPanelMatcher" role="tabpanel"></div>
         <div class="lab-panel" id="labPanelZinc" role="tabpanel"></div>
         <div class="lab-panel" id="labPanelCarmap" role="tabpanel"></div>
@@ -1737,6 +1755,9 @@ html[dir="ltr"] .lab-tabs{direction:ltr}
   <div class="w footer-inner">
     <span>M-Tech سيارات مصر – المحلة الكبرى. فحص بيع وشراء، فحص الصاج والجلفنة، فحص كمبيوتر وبرمجة السيارات.</span>
     <a class="fb-link" href="warning-lights/">دليل لمبات الطبلون</a>
+    <a class="fb-link" href="buyer-checklist/">قائمة معاينة الشراء</a>
+    <a class="fb-link" href="videos/">معرض الفيديوهات</a>
+    <a class="fb-link" href="fahs-sayarat-delta-mahalla/">عملاء الدلتا</a>
     <a class="fb-link" href="knowledge-center/">دليل فحص السيارات ومركز المعرفة</a>
     <a class="fb-link" href="https://www.facebook.com/tel.01126255508/" target="_blank" rel="noopener noreferrer">صفحتنا على فيسبوك</a>
     <button type="button" class="pwa-foot-btn" id="pwaInstallBtn" hidden aria-label="تثبيت تطبيق M-Tech">
@@ -4201,19 +4222,166 @@ function applyLang(lang){
     }
   }
 
+  const OBD_CODES = {
+    P0011:{s:'amber',sys:'Powertrain · VVT',ar:'انحراف توقيت عمود الكامة (بنك 1) متقدم',en:'Camshaft Position Timing Over-Advanced (Bank 1)',cAr:'زيت موتور قديم/ناقص أو اتساخ صمام VVT أو ضعف ضغط الزيت.',cEn:'Low/dirty oil, sticking VVT solenoid, or timing wear.'},
+    P0016:{s:'red',sys:'Powertrain · Timing',ar:'عدم تطابق توقيت الكرنك والكامة',en:'Crankshaft / Camshaft Position Correlation',cAr:'ارتخاء كاتينة/سير تقسيمة أو خلل بحساس الكرنك أو الكامة.',cEn:'Stretched timing chain/belt or crank/cam sensor fault.'},
+    P0087:{s:'red',sys:'Powertrain · Fuel',ar:'ضغط خط الوقود منخفض جدًا',en:'Fuel Rail / System Pressure Too Low',cAr:'ضعف طلمبة البنزين أو انسداد الفلتر أو منظم الضغط.',cEn:'Weak fuel pump, clogged filter, or bad pressure regulator.'},
+    P0101:{s:'amber',sys:'Powertrain · Air',ar:'قراءة غير طبيعية لحساس الهواء (MAF)',en:'Mass Air Flow Circuit Range / Performance',cAr:'اتساخ حساس الماف أو تسريب هواء بعد الفلتر.',cEn:'Dirty MAF sensor or intake air leak after filter.'},
+    P0106:{s:'amber',sys:'Powertrain · Air',ar:'خلل قراءة حساس ضغط المانيفولد (MAP)',en:'MAP / Barometric Pressure Circuit Performance',cAr:'اتساخ حساس MAP أو تسريب هواء بالمانيفولد.',cEn:'Faulty MAP sensor or manifold vacuum leak.'},
+    P0113:{s:'amber',sys:'Powertrain · Air',ar:'جهد مرتفع بحساس حرارة الهواء الداخل (IAT)',en:'Intake Air Temperature Sensor High Input',cAr:'فصل فيشة الحساس أو قطع بسلكه.',cEn:'Unplugged IAT sensor or open wiring.'},
+    P0118:{s:'red',sys:'Powertrain · Cooling',ar:'إشارة مرتفعة بحساس حرارة المياه (ECT)',en:'Engine Coolant Temp Sensor High Input',cAr:'قطع بسلك حساس الحرارة أو تلف الحساس (يؤثر على المروحة).',cEn:'Faulty coolant temp sensor or open circuit.'},
+    P0128:{s:'amber',sys:'Powertrain · Cooling',ar:'الموتور لا يصل لدرجة حرارة التشغيل الطبيعية',en:'Coolant Thermostat Below Regulating Temp',cAr:'ثرموستات فاتح باستمرار أو تلف حساس الحرارة.',cEn:'Stuck-open thermostat or coolant temp sensor issue.'},
+    P0130:{s:'amber',sys:'Powertrain · O2',ar:'عطل دائرة حساس الشكمان قبل البيئة (B1S1)',en:'O2 Sensor Circuit Malfunction (Bank 1 Sensor 1)',cAr:'ضعف حساس الشكمان الأمامي أو تلف فيشته/ضفيرته.',cEn:'Failing upstream O2 sensor or wiring fault.'},
+    P0135:{s:'amber',sys:'Powertrain · O2',ar:'عطل سخان حساس الشكمان (B1S1)',en:'O2 Sensor Heater Circuit (Bank 1 Sensor 1)',cAr:'احتراق سخان الحساس أو فيوز/توصيل مقطوع.',cEn:'Failed O2 heater element, fuse, or connector.'},
+    P0141:{s:'amber',sys:'Powertrain · O2',ar:'عطل سخان حساس الشكمان الخلفي (B1S2)',en:'O2 Sensor Heater Circuit (Bank 1 Sensor 2)',cAr:'تلف حساس الشكمان الخلفي أو قطع بالفيشة.',cEn:'Downstream O2 heater fault or wiring issue.'},
+    P0171:{s:'amber',sys:'Powertrain · Mixture',ar:'خليط فقير (هواء زائد / بنزين قليل — بنك 1)',en:'System Too Lean (Bank 1)',cAr:'تسريب هواء فاكيوم أو ضعف ضغط بنزين أو اتساخ MAF/رشاشات.',cEn:'Vacuum leak, low fuel pressure, dirty MAF, or clogged injectors.'},
+    P0172:{s:'amber',sys:'Powertrain · Mixture',ar:'خليط غني (بنزين زائد — بنك 1)',en:'System Too Rich (Bank 1)',cAr:'تسييل رشاش أو خلل حساس شكمان/حرارة أو انسداد فلتر هواء.',cEn:'Leaking injector, bad O2/ECT sensor, or restricted air filter.'},
+    P0174:{s:'amber',sys:'Powertrain · Mixture',ar:'خليط فقير (بنك 2)',en:'System Too Lean (Bank 2)',cAr:'تسريب هواء مشترك أو ضعف ضغط وقود.',cEn:'Shared intake leak, MAF fault, or weak fuel supply.'},
+    P0191:{s:'amber',sys:'Powertrain · Fuel',ar:'خلل نطاق حساس ضغط مسطرة الوقود',en:'Fuel Rail Pressure Sensor Range/Performance',cAr:'اتساخ أو تلف حساس ضغط المسطرة أو ضعف الطلمبة.',cEn:'Bad rail pressure sensor or erratic pump pressure.'},
+    P0200:{s:'red',sys:'Powertrain · Fuel',ar:'عطل عام في دائرة الرشاشات',en:'Injector Circuit Malfunction',cAr:'مشكلة ضفيرة/فيشة رشاش أو خرج كمبيوتر الموتور.',cEn:'Injector harness, connector, or ECU driver fault.'},
+    P0201:{s:'red',sys:'Powertrain · Fuel',ar:'عطل بدائرة رشاش سلندر 1',en:'Injector Circuit — Cylinder 1',cAr:'قطع بفيشة الرشاش أو تلف ملف الرشاش رقم 1.',cEn:'Faulty cylinder 1 injector or open wiring.'},
+    P0299:{s:'amber',sys:'Powertrain · Turbo',ar:'ضغط التيربو أقل من المطلوب (Underboost)',en:'Turbocharger / Supercharger Underboost',cAr:'تسريب بخراطيم التيربو/الإنتركولر أو بلف N75 أو وست جيت.',cEn:'Boost leak, intercooler hose split, or wastegate/solenoid fault.'},
+    P0300:{s:'red',sys:'Powertrain · Ignition',ar:'فقد إشعال عشوائي / متعدد السلندرات (Misfire)',en:'Random / Multiple Cylinder Misfire',cAr:'بوجيهات أو موبينات أو تسريب هواء أو ضعف رشاشات/ضغط.',cEn:'Worn plugs/coils, vacuum leak, fuel delivery, or compression.'},
+    P0301:{s:'red',sys:'Powertrain · Ignition',ar:'فقد إشعال في سلندر 1',en:'Cylinder 1 Misfire Detected',cAr:'بوجيه أو موبينة أو رشاش سلندر 1.',cEn:'Cylinder 1 plug, coil, or injector issue.'},
+    P0302:{s:'red',sys:'Powertrain · Ignition',ar:'فقد إشعال في سلندر 2',en:'Cylinder 2 Misfire Detected',cAr:'بوجيه أو موبينة أو رشاش سلندر 2.',cEn:'Cylinder 2 plug, coil, or injector issue.'},
+    P0303:{s:'red',sys:'Powertrain · Ignition',ar:'فقد إشعال في سلندر 3',en:'Cylinder 3 Misfire Detected',cAr:'بوجيه أو موبينة أو رشاش سلندر 3.',cEn:'Cylinder 3 plug, coil, or injector issue.'},
+    P0304:{s:'red',sys:'Powertrain · Ignition',ar:'فقد إشعال في سلندر 4',en:'Cylinder 4 Misfire Detected',cAr:'بوجيه أو موبينة أو رشاش سلندر 4.',cEn:'Cylinder 4 plug, coil, or injector issue.'},
+    P0325:{s:'amber',sys:'Powertrain · Ignition',ar:'عطل حساس الطرق (Knock Sensor 1)',en:'Knock Sensor 1 Circuit Malfunction',cAr:'عطل بالحساس أو سلكه أو ضعف أوكتان الوقود.',cEn:'Bad knock sensor, wiring issue, or engine knock.'},
+    P0335:{s:'red',sys:'Powertrain · Crank',ar:'عطل حساس الكرنك (CKP)',en:'Crankshaft Position Sensor A Circuit',cAr:'توقف أو تأخير دوارة، تلف حساس الكرنك أو فيشته.',cEn:'Failed CKP sensor, reluctor issue, or broken wire.'},
+    P0340:{s:'amber',sys:'Powertrain · Cam',ar:'عطل حساس الكامة (CMP)',en:'Camshaft Position Sensor A Circuit',cAr:'ضعف حساس الكامة أو انحراف في التقسيمة أو التوصيل.',cEn:'Bad CMP sensor, wiring fault, or timing drift.'},
+    P0401:{s:'amber',sys:'Powertrain · Emissions',ar:'انخفاض تدفق صمام EGR',en:'Exhaust Gas Recirculation Flow Insufficient',cAr:'تراكم كربون داخل صمام EGR أو انسداد مجاريه.',cEn:'Carbon-clogged EGR valve or blocked passages.'},
+    P0420:{s:'amber',sys:'Powertrain · Catalyst',ar:'كفاءة علبة البيئة أقل من المطلوب (بنك 1)',en:'Catalyst System Efficiency Below Threshold',cAr:'ضعف/انسداد علبة البيئة أو خلل قراءة حساس شكمان خلفي.',cEn:'Degraded catalytic converter, exhaust leak, or bad O2 sensor.'},
+    P0430:{s:'amber',sys:'Powertrain · Catalyst',ar:'كفاءة علبة البيئة منخفضة (بنك 2)',en:'Catalyst System Efficiency Below Threshold (Bank 2)',cAr:'ضعف علبة البيئة بالبنك 2 أو تسريب شكمان.',cEn:'Bank 2 catalytic converter wear or exhaust leak.'},
+    P0442:{s:'amber',sys:'Powertrain · EVAP',ar:'تسريب بسيط بنظام بخار الوقود (EVAP)',en:'EVAP Emission System Leak (Small)',cAr:'غطاء تانك غير محكم أو خرطوم بخار متشقق.',cEn:'Loose gas cap or small vapor line leak.'},
+    P0455:{s:'amber',sys:'Powertrain · EVAP',ar:'تسريب كبير بنظام بخار الوقود (EVAP)',en:'EVAP Emission System Leak (Large)',cAr:'غطاء تانك مفتوح/تالف أو فصل خرطوم أو بلف EVAP.',cEn:'Missing gas cap, detached hose, or stuck purge valve.'},
+    P0456:{s:'amber',sys:'Powertrain · EVAP',ar:'تسريب دقيق جدًا بنظام EVAP',en:'EVAP Emission System Leak (Very Small)',cAr:'جوان غطاء التانك أو تسريب بسيط في بلف الكانستر.',cEn:'Worn gas cap seal or tiny canister line leak.'},
+    P0500:{s:'amber',sys:'Powertrain · Speed',ar:'عطل حساس سرعة السيارة (VSS)',en:'Vehicle Speed Sensor A Malfunction',cAr:'تلف حساس السرعة أو قراءة غير واصلة من ABS.',cEn:'Faulty VSS or missing wheel-speed signal from ABS.'},
+    P0505:{s:'amber',sys:'Powertrain · Idle',ar:'خلل نظام التحكم بالسلانسيه (Idle)',en:'Idle Air Control System Malfunction',cAr:'اتساخ بوابة الهواء أو صمام IAC أو تسريب فاكيوم.',cEn:'Dirty throttle body/IAC valve or vacuum leak.'},
+    P0562:{s:'red',sys:'Powertrain · Voltage',ar:'انخفاض جهد النظام الكهربائي (فولت ضعيف)',en:'System Voltage Low',cAr:'ضعف البطارية أو الدينامو أو أكسدة الأرضي والكابلات.',cEn:'Weak battery, failing alternator, or poor ground.'},
+    P0606:{s:'red',sys:'Powertrain · ECU',ar:'خلل داخلي بمعالج وحدة التحكم (ECU)',en:'ECM / PCM Processor Fault',cAr:'ضعف تغذية/أرضي أو خلل ببرمجة أو هاردوير الكنترول.',cEn:'Low voltage, wiring issue, or internal ECU fault.'},
+    P0700:{s:'amber',sys:'Transmission · TCU',ar:'طلب إضاءة اللمبة من كمبيوتر الفتيس',en:'Transmission Control System (MIL Request)',cAr:'كود عام يدل على وجود عطل مفصل داخل وحدة TCU نفسها.',cEn:'General flag — scan the TCU directly for exact code.'},
+    P0715:{s:'amber',sys:'Transmission · TCU',ar:'عطل حساس سرعة دخل الفتيس',en:'Input / Turbine Speed Sensor Circuit',cAr:'نتشة في النقلات أو ثبات غيار بسبب حساس السرعة.',cEn:'Bad turbine speed sensor or wiring harness issue.'},
+    P0741:{s:'amber',sys:'Transmission · TCU',ar:'ضعف تعشيق كلاتش محول العزم (TCC)',en:'Torque Converter Clutch Performance / Stuck Off',cAr:'تآكل كلاتش الطنجرة أو نقص/تدهور زيت الفتيس.',cEn:'Worn TCC solenoid, fluid degradation, or valve body.'},
+    P2002:{s:'amber',sys:'Emissions · DPF',ar:'كفاءة فلتر الجسيمات DPF أقل من المطلوب',en:'Diesel Particulate Filter Efficiency Below Threshold',cAr:'انسداد فلتر DPF بالكربون أو حساس ضغط الفرق.',cEn:'Soot-clogged DPF or differential pressure sensor fault.'},
+    P2135:{s:'red',sys:'Powertrain · Throttle',ar:'تضارب قراءة حساسَي بوابة الهواء (TPS)',en:'Throttle / Pedal Position Sensor Voltage Correlation',cAr:'تلف بوابة الهواء أو فيشتها — قد تدخل السيارة Limp Mode.',cEn:'Faulty TPS/throttle body or harness connector.'},
+    P2187:{s:'amber',sys:'Powertrain · Mixture',ar:'خليط فقير على السلانسيه (بنك 1)',en:'System Too Lean at Idle (Bank 1)',cAr:'تسريب هواء بسيط أو تلف بلف PCV أو اتساخ MAF.',cEn:'Vacuum leak, torn PCV diaphragm, or dirty MAF.'},
+    P2270:{s:'amber',sys:'Powertrain · O2',ar:'حساس شكمان خلفي عالق على قراءة فقير',en:'O2 Sensor Signal Biased/Stuck Lean (B1S2)',cAr:'تسريب عادم قبل الحساس أو تلف حساس الشكمان الخلفي.',cEn:'Exhaust leak or failing downstream O2 sensor.'},
+    C0035:{s:'amber',sys:'Chassis · ABS',ar:'عطل حساس سرعة العجلة الأمامية اليسرى',en:'Left Front Wheel Speed Sensor Circuit',cAr:'اتساخ/تلف الحساس أو الرولمان أو قطع بسلكه.',cEn:'Dirty/bad FL ABS sensor, bearing ring, or wiring.'},
+    C0040:{s:'amber',sys:'Chassis · ABS',ar:'عطل حساس سرعة العجلة الأمامية اليمنى',en:'Right Front Wheel Speed Sensor Circuit',cAr:'اتساخ/تلف الحساس أو فيشته أو الرولمان.',cEn:'Dirty/bad FR ABS sensor, bearing ring, or wiring.'},
+    C0045:{s:'amber',sys:'Chassis · ABS',ar:'عطل حساس سرعة العجلة الخلفية اليسرى',en:'Left Rear Wheel Speed Sensor Circuit',cAr:'تلف حساس RL أو سلك مقطوع أو رولمان.',cEn:'Faulty RL ABS sensor, damaged lead, or hub ring.'},
+    C0050:{s:'amber',sys:'Chassis · ABS',ar:'عطل حساس سرعة العجلة الخلفية اليمنى',en:'Right Rear Wheel Speed Sensor Circuit',cAr:'تلف حساس RR أو سلك مقطوع أو رولمان.',cEn:'Faulty RR ABS sensor, damaged lead, or hub ring.'},
+    C1201:{s:'amber',sys:'Chassis · ABS/ESC',ar:'إيقاف مؤقت لنظام الثبات بسبب عطل بالمحرك',en:'Engine Control System Malfunction (ABS/ESC Notice)',cAr:'كود ثانوي شائع في تويوتا ولكزس؛ افحص كمبيوتر الموتور أولًا.',cEn:'Secondary notice — inspect engine ECU faults first.'},
+    B0001:{s:'red',sys:'Body · Airbag SRS',ar:'خلل بدائرة إيرباج السائق (المرحلة الأولى)',en:'Driver Frontal Stage 1 Deployment Control',cAr:'شريط دركسيون (Clock Spring) أو فيشة أو مقاومة غير طبيعية.',cEn:'Clock spring, driver airbag connector, or SRS module.'},
+    B0020:{s:'red',sys:'Body · Airbag SRS',ar:'خلل بدائرة الإيرباج الجانبي الأيسر',en:'Left Side Airbag Deployment Control',cAr:'فيشة أسفل الكرسي أو ضفيرة أو حساس تصادم جانبي.',cEn:'Under-seat harness, side airbag, or SRS fault.'},
+    B1000:{s:'amber',sys:'Body · BCM/SRS',ar:'عطل داخلي بوحدة جسم السيارة أو الأمان',en:'ECU Internal Malfunction (Body / SRS)',cAr:'يحتاج قراءة متقدمة للوحدة والتحقق من التغذية والأرضي.',cEn:'Requires module-level diagnostic & power/ground check.'},
+    U0100:{s:'red',sys:'Network · CAN Bus',ar:'انقطاع الاتصال بكمبيوتر الموتور (ECM/PCM)',en:'Lost Communication with ECM / PCM',cAr:'فيوز/ريلاي أو ضعف أرضي أو قطع في خطوط CAN أو عطل وحدة.',cEn:'Blown fuse/relay, bad ground, CAN wire break, or ECU.'},
+    U0121:{s:'amber',sys:'Network · CAN Bus',ar:'انقطاع الاتصال بوحدة فرامل ABS',en:'Lost Communication with ABS Control Module',cAr:'تغذية وحدة ABS أو فيوز أو عطل في شبكة CAN.',cEn:'ABS power/ground, fuse, or CAN bus communication issue.'},
+    U0140:{s:'amber',sys:'Network · CAN Bus',ar:'انقطاع الاتصال بوحدة جسم السيارة (BCM)',en:'Lost Communication with Body Control Module',cAr:'رطوبة بالفيش أو فيوز أو ضعف بطارية/أرضي.',cEn:'Moisture, fuse, low voltage, or BCM CAN link fault.'},
+    U0155:{s:'amber',sys:'Network · CAN Bus',ar:'انقطاع الاتصال بلوحة العدادات (Cluster)',en:'Lost Communication with Instrument Panel Cluster',cAr:'فيشة الطبلون أو ضعف فولت أو خلل بخطوط CAN.',cEn:'Cluster connector, voltage drop, or CAN bus fault.'}
+  };
+  const OBD_QUICK = ['P0420','P0300','P0171','P0128','P0335','P0700','C0035','U0100'];
+  state.obdQuery = state.obdQuery || 'P0420';
+
+  function renderObd() {
+    const el = document.getElementById('labPanelObd');
+    if (!el) return;
+    const en = isEn();
+    const raw = (state.obdQuery || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    const hit = OBD_CODES[raw];
+    const isValidFmt = /^[PCBU][0-9A-F]{4}$/.test(raw);
+    const prefixMap = {
+      P: { ar:'منظومة الموتور والفتيس (Powertrain)', en:'Powertrain (Engine / Gearbox)' },
+      C: { ar:'الشاسيه والفرامل والثبات (Chassis / ABS)', en:'Chassis (ABS / ESC / Steering)' },
+      B: { ar:'جسم السيارة والأمان (Body / Airbag SRS)', en:'Body (Airbag SRS / Cabin)' },
+      U: { ar:'شبكة الاتصال بين الكنترولات (CAN Network)', en:'Network / CAN Bus Communication' }
+    };
+
+    let cardHtml = '';
+    if (hit) {
+      const sevTxt = hit.s === 'red'
+        ? (en ? 'HIGH RISK · Inspect Soon / Avoid Hard Driving' : 'خطورة مرتفعة · افحص فورًا وتجنب الضغط')
+        : (en ? 'CAUTION · Diagnostic Check Recommended' : 'تحذير · يُنصح بالفحص بالبيانات الحية');
+      const waMsg = en
+        ? `Hello M-Tech, my car shows fault code (${raw} — ${hit.en}). Can I book a Live Data diagnostic scan?`
+        : `السلام عليكم M-Tech، طلعلي كود عطل (${raw} — ${hit.ar}) وعايز أحجز فحص كمبيوتر وLive Data للتأكد من السبب الفعلي.`;
+      cardHtml = `<div class="lab-card sev-${hit.s}">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px">
+          <span class="obd-code-title">${raw}</span>
+          <span class="obd-sys">${hit.sys}</span>
+        </div>
+        <h4 style="margin:0;font-size:1.06rem;color:#f3f8fc">${en ? hit.en : hit.ar}</h4>
+        <span class="sev-tag">${sevTxt}</span>
+        <p class="lab-note"><strong>${en ? 'Common Causes:' : 'الأسباب المحتملة:'}</strong> ${en ? hit.cEn : hit.cAr}</p>
+        <p style="margin:0;font-size:.86rem;color:var(--mu)">${en ? 'Remember: clearing the code alone never fixes the root cause. We verify with Live Data & actuation tests.' : 'تذكّر: مسح الكود لا يصلّح المشكلة. في M-Tech بنتحقق ببيانات Live Data والاختبارات الوظيفية قبل تغيير أي قطعة.'}</p>
+        <div class="lab-cta-row">
+          <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book Scan for ' + raw : 'احجز فحص الكود ' + raw + ' واتساب'}</a>
+        </div>
+      </div>`;
+    } else if (isValidFmt) {
+      const pInfo = prefixMap[raw[0]];
+      const waMsg = en
+        ? `Hello M-Tech, my scan showed fault code (${raw}). Can you help diagnose it?`
+        : `السلام عليكم M-Tech، عندي كود عطل (${raw}) وعايز أحجز تشخيص دقيق لمعرفة سببه.`;
+      cardHtml = `<div class="lab-card sev-cyan">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px">
+          <span class="obd-code-title">${raw}</span>
+          <span class="obd-sys">${en ? pInfo.en : pInfo.ar}</span>
+        </div>
+        <span class="sev-tag">${en ? 'Manufacturer / Specialized Code' : 'كود متخصص أو خاص بالماركة'}</span>
+        <p class="lab-note">${en ? `This code belongs to the ${pInfo.en} system. Exact definition can vary by make, model, and year.` : `الكود ده تابع لمنظومة ${pInfo.ar}. معناه الدقيق قد يختلف حسب الماركة والموديل والسنة — خاصةً الأكواد التي تبدأ برقم 1 أو 2.`}</p>
+        <p style="margin:0;font-size:.86rem;color:var(--mu)">${en ? 'Send us your car make/model/year + code on WhatsApp for accurate diagnosis.' : 'ابعتلنا نوع العربية وموديلها مع الكود على واتساب وهنوضحلك الخطوة الصح.'}</p>
+        <div class="lab-cta-row">
+          <a class="btn wa" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Send ' + raw + ' on WhatsApp' : 'ابعت الكود ' + raw + ' على واتساب'}</a>
+        </div>
+      </div>`;
+    } else {
+      cardHtml = `<div class="lab-card">
+        <h4 style="margin:0;color:#f3f8fc">${en ? 'Type any OBD-II code to decode it' : 'اكتب أي كود OBD-II لعرض شرحه'}</h4>
+        <p style="margin:0;color:var(--mu);font-size:.9rem">${en ? 'Example format: P0420, P0300, C0035, B0001, U0100. Includes 55 common codes + smart system prefix detection.' : 'مثال للصيغة: P0420 أو P0300 أو C0035 أو B0001 أو U0100. يضم 55 كودًا شائعًا + تحليل تلقائي لبادئة أي كود.'}</p>
+      </div>`;
+    }
+
+    el.innerHTML = `<div class="lab-subhead">
+      <div>
+        <h3>${en ? 'Instant OBD-II Fault Code Lookup' : 'مكتشف أكواد الأعطال (OBD-II Lookup)'}</h3>
+        <p>${en ? 'Enter the code from your scanner (55 curated codes + smart prefix reader).' : 'اكتب الكود اللي طلعلك من جهاز الفحص لتعرف معناه وخطورته وأسبابه المحتملة بالعربي فورًا.'}</p>
+      </div>
+    </div>
+    <div class="obd-layout">
+      <div>
+        <div class="obd-search-wrap">
+          <input type="text" class="obd-input" id="obdInput" value="${raw}" maxlength="6" placeholder="${en ? 'e.g. P0420' : 'مثال: P0420'}" aria-label="${en ? 'OBD-II fault code' : 'كود عطل السيارة OBD-II'}">
+          <button type="button" class="btn wa" id="obdGoBtn" style="min-height:46px;padding:8px 18px">${en ? 'Check' : 'افحص'}</button>
+        </div>
+        <small style="color:var(--mu);font-weight:700">${en ? 'Most searched codes in Egypt:' : 'الأكواد الأكثر بحثًا:'}</small>
+        <div class="obd-chips">
+          ${OBD_QUICK.map(c => `<button type="button" class="obd-chip ${raw===c?'on':''}" data-oc="${c}">${c}</button>`).join('')}
+        </div>
+        <p class="lab-note" style="margin-top:14px">${en ? 'Tip: Always pair code reading with Live Data. Also check our interactive ' : 'نصيحة: القراءة وحدها مش كفاية، وبتشتري عربية مستعملة؟ افتح '}<a href="buyer-checklist/" style="color:var(--emerald);font-weight:800">${en ? 'Buyer Checklist' : 'قائمة معاينة يوم الشراء (25 نقطة)'}</a>${en ? ' before paying a deposit.' : ' قبل دفع العربون.'}</p>
+      </div>
+      <div id="obdResultSlot">${cardHtml}</div>
+    </div>`;
+
+    const inp = el.querySelector('#obdInput');
+    const go = () => { state.obdQuery = inp.value; renderObd(); };
+    el.querySelector('#obdGoBtn')?.addEventListener('click', go);
+    inp?.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+    el.querySelectorAll('[data-oc]').forEach(b => b.addEventListener('click', () => { state.obdQuery = b.dataset.oc; renderObd(); }));
+  }
+
   function syncLabHeaderAndTabs() {
     const en = isEn();
     const eye = document.getElementById('labEyebrow');
     const ttl = document.getElementById('labTitle');
     const lead = document.getElementById('labLead');
     if (eye) eye.textContent = en ? 'Interactive M-Tech Lab' : 'مختبر M-Tech التفاعلي';
-    if (ttl) ttl.innerHTML = en ? '5 Smart Tools Before <em>You Decide</em>' : '5 أدوات ذكية تساعدك <em>قبل ما تاخد قرارك</em>';
+    if (ttl) ttl.innerHTML = en ? '6 Smart Tools Before <em>You Decide</em>' : '6 أدوات ذكية تساعدك <em>قبل ما تاخد قرارك</em>';
     if (lead) lead.textContent = en
-      ? 'Decode warning lights, find the right inspection, compare +Zn vs. micron, explore our inspection map, and estimate used-car risk.'
-      : 'اكتشف معنى لمبات الطبلون، اعرف الفحص الأنسب لحالتك، قارن الزنك (+Zn) بالدهان، تصفح خريطة فحص السيارة، واحسب خطورة شراء أي سيارة مستعملة.';
+      ? 'Decode warning lights, look up OBD-II fault codes, find the right inspection, compare +Zn vs. micron, explore our inspection map, and estimate used-car risk.'
+      : 'اكتشف معنى لمبات الطبلون، ابحث عن كود العطل (OBD-II)، اعرف الفحص الأنسب، قارن الزنك (+Zn) بالدهان، تصفح خريطة السيارة، واحسب خطورة شراء أي عربية مستعملة.';
     const labels = en
-      ? { lights:'Warning Lights', matcher:'Inspection Matcher', zinc:'+Zn vs. Micron', carmap:'Car Blueprint', risk:'Risk Calculator' }
-      : { lights:'لمبات الطبلون', matcher:'أنهي فحص يناسبك؟', zinc:'مقارنة +Zn والدهان', carmap:'خريطة فحص السيارة', risk:'حاسبة قرار الشراء' };
+      ? { lights:'Warning Lights', obd:'OBD-II Lookup', matcher:'Inspection Matcher', zinc:'+Zn vs. Micron', carmap:'Car Blueprint', risk:'Risk Calculator' }
+      : { lights:'لمبات الطبلون', obd:'كود العطل (OBD)', matcher:'أنهي فحص يناسبك؟', zinc:'مقارنة +Zn والدهان', carmap:'خريطة فحص السيارة', risk:'حاسبة قرار الشراء' };
     labEl.querySelectorAll('.lab-tab').forEach(btn => {
       const sp = btn.querySelector('span');
       if (sp && labels[btn.dataset.labTab]) sp.textContent = labels[btn.dataset.labTab];
@@ -4227,7 +4395,7 @@ function applyLang(lang){
       b.classList.toggle('on', on);
       b.setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    const map = { lights:'labPanelLights', matcher:'labPanelMatcher', zinc:'labPanelZinc', carmap:'labPanelCarmap', risk:'labPanelRisk' };
+    const map = { lights:'labPanelLights', obd:'labPanelObd', matcher:'labPanelMatcher', zinc:'labPanelZinc', carmap:'labPanelCarmap', risk:'labPanelRisk' };
     Object.entries(map).forEach(([k, id]) => {
       const panel = document.getElementById(id);
       if (panel) panel.classList.toggle('on', k === tabId);
@@ -4237,6 +4405,7 @@ function applyLang(lang){
   function renderAllLab() {
     syncLabHeaderAndTabs();
     renderLights();
+    renderObd();
     renderMatcher();
     renderZinc();
     renderCarmap();

@@ -22,6 +22,11 @@
       "url": "./warning-lights/"
     },
     {
+      "name": "قائمة معاينة الشراء",
+      "short_name": "قائمة المعاينة",
+      "url": "./buyer-checklist/"
+    },
+    {
       "name": "فحص قبل الشراء",
       "short_name": "قبل الشراء",
       "url": "./pre-purchase-car-inspection/"

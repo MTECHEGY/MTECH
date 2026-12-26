@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>قائمة فحص العربية المستعملة يوم المعاينة (تفاعلية) | M-Tech</title>
+<meta name="description" content="أداة مجانية تحفظ تلقائيًا على موبايلك: قائمة من 25 نقطة معاينة عملية تراجعها وأنت واقف جنب البائع قبل ما تدفع عربون، مع بطاقة ملخص PNG جاهزة للمشاركة وحجز فحص M-Tech.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://mtechegy.github.io/MTECH/buyer-checklist/">
+<meta name="theme-color" content="#060d14">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="M-Tech سيارات مصر">
+<meta property="og:url" content="https://mtechegy.github.io/MTECH/buyer-checklist/">
+<meta property="og:title" content="قائمة فحص العربية المستعملة يوم المعاينة (تفاعلية) | M-Tech">
+<meta property="og:description" content="علّم على الأوراق والزجاج والصاج والموتور ولمبات الطبلون وأنت بتعاين العربية، واحفظ النتيجة تلقائيًا على موبايلك.">
+<meta property="og:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="قائمة معاينة العربية المستعملة التفاعلية | M-Tech">
+<meta name="twitter:description" content="25 نقطة عملية تراجعها قبل دفع العربون مع تحميل بطاقة الملخص ومشاركتها.">
+<meta name="twitter:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
+<link rel="stylesheet" href="../fonts.css">
+<style>
+:root{color-scheme:dark;--bg:#060d14;--card:#0c1926;--text:#eef6fb;--muted:#a6bac8;--line:rgba(56,212,232,.2);--cyan:#22d3ee;--green:#22e58a;--amber:#f59e0b;--red:#ef4444}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 75% 45% at 50% 0,rgba(34,229,138,.09),transparent 62%),var(--bg);color:var(--text);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.75}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(100% - 28px,960px);margin:auto}
+.site{position:sticky;top:0;z-index:25;background:rgba(6,13,20,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.brand{font-weight:900;color:#fff;white-space:nowrap}.brand b{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 15px;border-radius:10px;border:1px solid var(--line);background:#0f2031;color:var(--text);font:800 .88rem 'Cairo',sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--cyan);text-decoration:none}
+.btn.wa{background:#123d2c;border-color:rgba(34,229,138,.45);color:#d7ffe8}
+.btn.danger{border-color:rgba(239,68,68,.38);color:#fca5a5;background:rgba(239,68,68,.08)}
+.crumb{color:var(--muted);font-size:.86rem;margin:18px 0 6px}
+.hero{padding:12px 0 14px}
+.eyebrow{color:var(--green);font-weight:800;font-size:.86rem}
+h1{font-size:clamp(1.65rem,4.4vw,2.55rem);line-height:1.3;margin:6px 0 8px;text-wrap:balance}
+.lead{color:#c9dbe8;margin:0;max-width:72ch}
+.top-panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:16px 0;display:grid;gap:14px}
+@media(min-width:760px){.top-panel{grid-template-columns:1.1fr .9fr;align-items:center}}
+.car-input{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:#061019;color:#f3f8fc;font:700 .92rem 'Cairo',sans-serif;padding:8px 12px;outline:none}
+.car-input:focus{border-color:var(--green)}
+.stats-row{display:flex;flex-wrap:wrap;gap:12px;font-size:.9rem;font-weight:800;font-variant-numeric:tabular-nums}
+.s-ok{color:var(--green)}.s-flag{color:var(--amber)}.s-left{color:var(--muted)}
+.prog-track{height:8px;border-radius:99px;background:rgba(148,171,191,.18);overflow:hidden;margin-top:8px}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--cyan),var(--green));width:0%;transition:width .25s ease}
+.group{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.group h2{margin:0 0 12px;font-size:1.15rem;color:var(--cyan);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.group h2 span{font-size:.82rem;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid rgba(148,171,191,.12)}
+.item:first-of-type{border-top:0}
+.it-txt{flex:1 1 240px}
+.it-txt b{display:block;font-size:.96rem;color:#f1f6fa;line-height:1.4}
+.it-txt small{display:block;font-size:.82rem;color:var(--muted);line-height:1.45}
+.tri{display:flex;gap:6px;flex-shrink:0}
+.tri button{min-height:38px;min-width:62px;padding:5px 10px;border-radius:9px;border:1px solid var(--line);background:#07111a;color:#bfd2e0;font:800 .8rem 'Cairo',sans-serif;cursor:pointer}
+.tri button.ok.on{border-color:rgba(34,229,138,.6);background:rgba(34,229,138,.16);color:var(--green)}
+.tri button.flag.on{border-color:rgba(245,158,11,.6);background:rgba(245,158,11,.16);color:#fde68a}
+.summary-box{background:linear-gradient(180deg,rgba(12,25,38,.98),rgba(6,13,20,.98));border:1px solid rgba(34,229,138,.36);border-radius:16px;padding:20px;margin:20px 0}
+.summary-box h2{margin:0 0 8px;font-size:1.25rem;color:var(--green)}
+.flag-list{margin:8px 0 14px;padding-inline-start:20px;color:#fde68a;font-size:.92rem}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.note{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,16px);opacity:0;pointer-events:none;z-index:80;padding:10px 18px;border-radius:12px;border:1px solid rgba(34,229,138,.48);background:rgba(6,18,28,.96);color:#eafbf2;font-weight:800;font-size:.86rem;transition:opacity .2s ease,transform .2s ease}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{margin:34px 0 36px;padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"قائمة معاينة العربية المستعملة التفاعلية — M-Tech",
+      "url":"https://mtechegy.github.io/MTECH/buyer-checklist/",
+      "applicationCategory":"UtilitiesApplication",
+      "operatingSystem":"All",
+      "inLanguage":"ar-EG",
+      "description":"أداة تفاعلية مجانية من 25 نقطة لمعاينة السيارة المستعملة قبل دفع العربون مع حفظ تلقائي وبطاقة ملخص PNG.",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mtechegy.github.io/MTECH/"},
+        {"@type":"ListItem","position":2,"name":"قائمة معاينة يوم الشراء","item":"https://mtechegy.github.io/MTECH/buyer-checklist/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../">M-<b>Tech</b> سيارات مصر</a>
+    <div style="display:flex;gap:8px;align-items:center">
+      <a class="btn" href="../#interactive-lab">الأدوات التفاعلية</a>
+      <a class="btn wa" href="https://wa.me/201126255508" target="_blank" rel="noopener noreferrer">احجز فحص</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="../">الرئيسية</a> ← قائمة معاينة يوم الشراء</div>
+  <section class="hero">
+    <span class="eyebrow">أداة مجانية تُحفظ تلقائيًا على موبايلك</span>
+    <h1>قائمة فحص العربية المستعملة وأنت واقف جنب البائع</h1>
+    <p class="lead">راجع الـ 25 نقطة دي قبل ما تدفع عربون غير مسترد. كل اختيار بتضغطه بيتحفظ تلقائيًا على جهازك حتى لو قفلت الشاشة، وفي الآخر تقدر تنزّل بطاقة النتيجة أو تبعت الملاحظات على واتساب لتأكيد الفحص الفعلي في M-Tech.</p>
+  </section>
+
+  <section class="top-panel">
+    <div>
+      <label for="carName" style="display:block;font-size:.86rem;font-weight:800;color:#cfe0ec;margin-bottom:5px">اسم العربية / الموديل / السعر المطلوب (اختياري)</label>
+      <input id="carName" class="car-input" type="text" placeholder="مثال: هيونداي إلنترا 2019 — 80 ألف كم">
+    </div>
+    <div>
+      <div class="stats-row">
+        <span class="s-ok">سليم: <b id="cntOk">0</b></span>
+        <span aria-hidden="true">·</span>
+        <span class="s-flag">ملاحظات: <b id="cntFlag">0</b></span>
+        <span aria-hidden="true">·</span>
+        <span class="s-left">متبقي: <b id="cntLeft">25</b></span>
+      </div>
+      <div class="prog-track" aria-hidden="true"><div class="prog-fill" id="progFill"></div></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px">
+        <small style="color:var(--muted)" id="progTxt">0 من 25 نقطة تمت مراجعتها</small>
+        <button type="button" class="btn danger" style="min-height:34px;padding:4px 10px;font-size:.78rem" id="resetBtn">مسح والبدء من جديد</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="checklistRoot"></div>
+
+  <section class="summary-box" id="summaryBox">
+    <h2 id="verdictTitle">ابدأ المعاينة من فوق لتكوين ملخصك</h2>
+    <p id="verdictDesc" style="margin:0;color:#d6e4f0">علّم على أي نقطة «سليم» أو «ملاحظة» وهنطلعلك تلقائيًا أهم النقاط اللي لازم تركز عليها في الفحص الفني.</p>
+    <ul class="flag-list" id="flagList" hidden></ul>
+    <div class="actions">
+      <a class="btn wa" id="waBookBtn" href="https://wa.me/201126255508" target="_blank" rel="noopener noreferrer">ابعت الملاحظات واحجز فحص واتساب</a>
+      <button type="button" class="btn" id="shareCardBtn">تحميل / مشاركة بطاقة PNG</button>
+      <button type="button" class="btn" id="copyBtn">نسخ الملخص</button>
+    </div>
+    <p class="note">ملاحظة: هذه القائمة للمعاينة المبدئية بالعين ولا تغني عن الفحص الفعلي بالكمبيوتر والزنك (+Zn) داخل مركز M-Tech بالمحلة الكبرى.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <strong>M-Tech سيارات مصر</strong> · المحلة الكبرى، شارع الفضالي وشارع البحر أمام مول خان الخليلي بجوار مستشفى القدس.<br>
+  <a href="../">الرئيسية</a> · <a href="../pre-purchase-car-inspection/">فحص قبل الشراء</a> · <a href="../warning-lights/">لمبات الطبلون</a> · <a href="../videos/">الفيديوهات</a> · <a href="../knowledge-center/">مركز المعرفة</a>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  const STORAGE_KEY = 'mtech_buyer_checklist_v1';
+  const GROUPS = [
+    {
+      title: '1. الأوراق والمطابقة',
+      items: [
+        ['doc_lic','سريان الرخصة واسم المالك','تطابق بيانات البائع مع الرخصة وتاريخ الفحص والترخيص.'],
+        ['doc_vin','مطابقة رقم الشاسيه والموتور','لا يوجد لحام أو كشط أو عدم وضوح حول الأرقام.'],
+        ['doc_keys','عدد المفاتيح الأصلية','وجود المفتاح الاحتياطي والريموت شغالين.'],
+        ['doc_svc','تاريخ الصيانة والفواتير','فواتير التوكيل أو مراكز الخدمة ومراجعة الكيلومترات.'],
+        ['doc_odo','تناسق العداد مع استهلاك المقصورة','مقارنة الكيلومترات بتآكل الطارة والدواسات والمقعد.']
+      ]
+    },
+    {
+      title: '2. الهيكل والدهان والزجاج',
+      items: [
+        ['body_gaps','تناسق فواصل الأبواب والكبوت والشنطة','لا توجد فجوات غير متساوية أو فرق مستوى بين القطع.'],
+        ['body_color','تشابه اللون والملمس تحت ضوء النهار','عدم وجود فرق درجة لون أو خشونة/نقط غبار بالورنيش.'],
+        ['body_glass','تاريخ سنة صنع الزجاج بالكامل','مطابقة أختام الزجاج الأمامي والجانبي والخلفي لسنة الموديل.'],
+        ['body_pillars','القوايم والعتب ومفصلات الأبواب','لا توجد آثار فك أو سمكرة أو سيليكون غير أصلي.'],
+        ['body_trunk','أرضية الشنطة ومكان الاستبن','خلوها من التمويج أو الصدأ أو اللحامات المستحدثة.']
+      ]
+    },
+    {
+      title: '3. الموتور والفتيس والحرارة',
+      items: [
+        ['eng_cold','تشغيل الموتور وهو بارد','يفضل سماع أول دوارة بدون أصوات تخبيط أو تأخير.'],
+        ['eng_smoke','لون دخان الشكمان','لا يوجد دخان أزرق أو أبيض كثيف أو أسود مستمر.'],
+        ['eng_leaks','آثار تسريب زيت أو مياه','مراجعة أسفل الموتور وجوان التاكيهات والردياتير.'],
+        ['eng_caps','غطاء الزيت وقربة المياه','لا توجد طحينة/رغوة على غطاء الزيت أو زيت داخل القربة.'],
+        ['eng_shift','سلاسة نقلات الفتيس','عدم وجود نتشة أو تأخير عند التنقيل بين P/R/N/D.']
+      ]
+    },
+    {
+      title: '4. الكهرباء ولمبات الطبلون والمقصورة',
+      items: [
+        ['el_lights','اختبار لمبات الطبلون مع الكونتاكت','تنور Check Engine وAirbag وABS ثم تنطفئ بعد الدوارة.'],
+        ['el_ac','كفاءة التكييف (بارد/ساخن)','قوة دفع الهواء وسرعة التبريد وهدوء الكمبريسور.'],
+        ['el_bat','استقرار البطارية وشحنها','عدم وجود ضعف واضح أو بطء في المارش أثناء الدوارة.'],
+        ['el_win','الزجاج والمرايات والسنتر لوك','تجربة كل الأزرار والكاميرا الخلفية والشاشة والحساسات.'],
+        ['el_smell','رائحة المقصورة والرطوبة','عدم وجود رائحة رطوبة/مياه أسفل الدواسات أو آثار غرق.']
+      ]
+    },
+    {
+      title: '5. الكاوتش والعفشة والقرار',
+      items: [
+        ['tr_depth','عمق نقشة الكاوتش وتناسق التآكل','عدم وجود أكلان من جانب واحد (علامة زوايا أو عفشة).'],
+        ['tr_date','تاريخ إنتاج الإطارات (DOT)','مراجعة عمر الكاوتش للأنواع الأربعة + حالة الاستبن.'],
+        ['tr_susp','أصوات العفشة في المطبات الخفيفة','عدم وجود طقطقة أو خبط غير طبيعي في الكوبلن والمقصات.'],
+        ['tr_brake','اتزان العربية عند الفرملة الخفيفة','عدم انحراف الدركسيون أو رجة قوية عند التهدئة.'],
+        ['tr_tech','هل اتفقت على فحص فعلي قبل العربون؟','الخطوة الذهبية: +Zn وميكرون وكمبيوتر Live Data في M-Tech.']
+      ]
+    }
+  ];
+
+  const ALL_ITEMS = GROUPS.flatMap(g => g.items.map(([id, title, hint]) => ({ id, title, hint, group: g.title })));
+  let state = { car: '', status: {} };
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (saved && typeof saved === 'object') {
+      state.car = typeof saved.car === 'string' ? saved.car : '';
+      state.status = saved.status && typeof saved.status === 'object' ? saved.status : {};
+    }
+  } catch {}
+
+  const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} };
+  const root = document.getElementById('checklistRoot');
+  const carInput = document.getElementById('carName');
+  carInput.value = state.car;
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(showToast._t); showToast._t = setTimeout(() => t.classList.remove('on'), 2500);
+  }
+
+  function buildSummaryText() {
+    const okCount = ALL_ITEMS.filter(i => state.status[i.id] === 'ok').length;
+    const flagged = ALL_ITEMS.filter(i => state.status[i.id] === 'flag');
+    const lines = [
+      'السلام عليكم M-Tech، استخدمت قائمة معاينة يوم الشراء:',
+      state.car ? `السيارة: ${state.car}` : '',
+      `النتيجة المبدئية: ${okCount} سليم · ${flagged.length} ملاحظات · ${ALL_ITEMS.length - okCount - flagged.length} متبقي`,
+      flagged.length ? 'أهم الملاحظات:\n- ' + flagged.map(f => f.title).join('\n- ') : 'لا توجد ملاحظات مسجلة بالعين حتى الآن.',
+      'عايز أحجز فحص شامل (+Zn + ميكرون + كمبيوتر Live Data) قبل دفع العربون.'
+    ].filter(Boolean);
+    return lines.join('\n');
+  }
+
+  function renderSummary() {
+    const okCount = ALL_ITEMS.filter(i => state.status[i.id] === 'ok').length;
+    const flagged = ALL_ITEMS.filter(i => state.status[i.id] === 'flag');
+    const done = okCount + flagged.length;
+    const left = ALL_ITEMS.length - done;
+    const pct = Math.round((done / ALL_ITEMS.length) * 100);
+
+    document.getElementById('cntOk').textContent = okCount;
+    document.getElementById('cntFlag').textContent = flagged.length;
+    document.getElementById('cntLeft').textContent = left;
+    document.getElementById('progFill').style.width = pct + '%';
+    document.getElementById('progTxt').textContent = `${done} من ${ALL_ITEMS.length} نقطة تمت مراجعتها (${pct}%)`;
+
+    const vt = document.getElementById('verdictTitle');
+    const vd = document.getElementById('verdictDesc');
+    const fl = document.getElementById('flagList');
+
+    if (done === 0) {
+      vt.style.color = '#22e58a';
+      vt.textContent = 'ابدأ المعاينة من فوق لتكوين ملخصك';
+      vd.textContent = 'علّم على أي نقطة «سليم» أو «ملاحظة» وهنطلعلك تلقائيًا أهم النقاط اللي لازم تركز عليها في الفحص الفني.';
+      fl.hidden = true;
+    } else if (flagged.length >= 4) {
+      vt.style.color = '#ef4444';
+      vt.textContent = `انتبه: ${flagged.length} ملاحظات مسجلة — لا تدفع عربونًا الآن`;
+      vd.textContent = 'الملاحظات دي تستدعي فحصًا هندسيًا كاملًا (شاسيه + زنك + كمبيوتر) وإعادة تفاوض قوية أو صرف النظر.';
+      fl.hidden = false;
+      fl.innerHTML = flagged.map(f => `<li>${f.title}</li>`).join('');
+    } else if (flagged.length > 0) {
+      vt.style.color = '#f59e0b';
+      vt.textContent = `تم رصد ${flagged.length} ملاحظة تحتاج تأكيدًا فنيًا`;
+      vd.textContent = 'وثّق النقاط دي بالأجهزة قبل الاتفاق النهائي لتحديد هل هي استهلاكية بسيطة أم عيب مؤثر في السعر.';
+      fl.hidden = false;
+      fl.innerHTML = flagged.map(f => `<li>${f.title}</li>`).join('');
+    } else {
+      vt.style.color = '#22e58a';
+      vt.textContent = 'المعاينة المبدئية مطمئنة — باقي الفحص بالأجهزة';
+      vd.textContent = 'جميل إن مفيش ملاحظات ظاهرة بالعين؛ فحص الزنك (+Zn) والكمبيوتر يضمنلك عدم وجود أي عيب مخفي.';
+      fl.hidden = true;
+    }
+
+    document.getElementById('waBookBtn').href = 'https://wa.me/201126255508?text=' + encodeURIComponent(buildSummaryText());
+  }
+
+  function render() {
+    root.innerHTML = GROUPS.map(g => {
+      const done = g.items.filter(([id]) => state.status[id]).length;
+      return `<section class="group">
+        <h2>${g.title}<span>${done} / ${g.items.length}</span></h2>
+        ${g.items.map(([id, title, hint]) => {
+          const st = state.status[id] || '';
+          return `<div class="item">
+            <div class="it-txt"><b>${title}</b><small>${hint}</small></div>
+            <div class="tri" role="group" aria-label="${title}">
+              <button type="button" class="ok ${st==='ok'?'on':''}" data-id="${id}" data-val="ok">سليم ✓</button>
+              <button type="button" class="flag ${st==='flag'?'on':''}" data-id="${id}" data-val="flag">ملاحظة !</button>
+            </div>
+          </div>`;
+        }).join('')}
+      </section>`;
+    }).join('');
+    root.querySelectorAll('[data-id]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.id, val = btn.dataset.val;
+        state.status[id] = state.status[id] === val ? '' : val;
+        if (!state.status[id]) delete state.status[id];
+        save(); render();
+      });
+    });
+    renderSummary();
+  }
+
+  carInput.addEventListener('input', () => { state.car = carInput.value; save(); renderSummary(); });
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    state = { car: '', status: {} };
+    carInput.value = '';
+    save(); render(); showToast('تم مسح القائمة للبدء من جديد');
+  });
+  document.getElementById('copyBtn').addEventListener('click', () => {
+    const txt = buildSummaryText();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(() => showToast('تم نسخ ملخص المعاينة!')).catch(() => {});
+    } else {
+      const ta = document.createElement('textarea'); ta.value = txt; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      showToast('تم نسخ ملخص المعاينة!');
+    }
+  });
+
+  function wrap(ctx, text, x, y, maxW, lh, align) {
+    const words = String(text).split(/\s+/); let line = '', cy = y; ctx.textAlign = align;
+    for (const w of words) {
+      const t = line ? line + ' ' + w : w;
+      if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, cy); line = w; cy += lh; }
+      else line = t;
+    }
+    if (line) { ctx.fillText(line, x, cy); cy += lh; }
+    return cy;
+  }
+
+  document.getElementById('shareCardBtn').addEventListener('click', async () => {
+    try {
+      if (document.fonts && document.fonts.ready) await document.fonts.ready;
+      const okCount = ALL_ITEMS.filter(i => state.status[i.id] === 'ok').length;
+      const flagged = ALL_ITEMS.filter(i => state.status[i.id] === 'flag');
+      const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+      const ctx = c.getContext('2d'); ctx.direction = 'rtl';
+      ctx.fillStyle = '#060d14'; ctx.fillRect(0, 0, W, H);
+      ctx.strokeStyle = 'rgba(34,211,238,.32)'; ctx.lineWidth = 3; ctx.strokeRect(42, 42, W - 84, H - 84);
+      ctx.fillStyle = flagged.length >= 4 ? '#ef4444' : flagged.length > 0 ? '#f59e0b' : '#22e58a';
+      ctx.fillRect(100, 42, W - 200, 7);
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#22e58a'; ctx.font = '900 40px Cairo,Arial,sans-serif';
+      ctx.fillText('M-Tech سيارات مصر', W / 2, 132);
+      ctx.fillStyle = '#9bb2c4'; ctx.font = '700 24px Cairo,Arial,sans-serif';
+      ctx.fillText('ملخص قائمة معاينة يوم الشراء', W / 2, 178);
+      if (state.car) {
+        ctx.fillStyle = '#f4f9fc'; ctx.font = '800 32px Cairo,Arial,sans-serif';
+        wrap(ctx, state.car, W / 2, 245, W - 180, 48, 'center');
+      }
+      ctx.fillStyle = '#22e58a'; ctx.font = '900 54px Cairo,Arial,sans-serif';
+      ctx.fillText(`سليم ${okCount}  ·  ملاحظات ${flagged.length}  ·  متبقي ${ALL_ITEMS.length - okCount - flagged.length}`, W / 2, 365);
+      let y = 460;
+      ctx.fillStyle = '#22d3ee'; ctx.font = '800 30px Cairo,Arial,sans-serif'; ctx.textAlign = 'right';
+      ctx.fillText(flagged.length ? 'أهم الملاحظات المسجلة:' : 'حالة المعاينة المبدئية:', W - 110, y);
+      y += 58;
+      ctx.fillStyle = flagged.length ? '#fde68a' : '#dceaf5'; ctx.font = '700 27px Cairo,Arial,sans-serif';
+      const items = flagged.length ? flagged.slice(0, 10).map(f => '• ' + f.title) : ['• لا توجد ملاحظات ظاهرة بالعين حتى الآن — يُوصى بالفحص الموثق (+Zn + كمبيوتر) قبل العربون.'];
+      for (const it of items) { y = wrap(ctx, it, W - 110, y, W - 220, 44, 'right') + 10; }
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#22e58a'; ctx.font = '900 30px Cairo,Arial,sans-serif';
+      ctx.fillText('01126255508 · المحلة الكبرى', W / 2, 1185);
+      ctx.fillStyle = '#96adbf'; ctx.font = '700 21px Cairo,Arial,sans-serif';
+      ctx.fillText('معاينة مبدئية استرشادية — لا تغني عن الفحص الفعلي بالمركز', W / 2, 1230);
+      c.toBlob(async (blob) => {
+        if (!blob) return;
+        const file = typeof File !== 'undefined' ? new File([blob], 'mtech-buyer-checklist.png', { type: 'image/png' }) : null;
+        if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+          try { await navigator.share({ files: [file], title: 'ملخص معاينة M-Tech' }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+        }
+        const url = URL.createObjectURL(blob); const a = document.createElement('a');
+        a.href = url; a.download = 'mtech-buyer-checklist.png'; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        showToast('تم حفظ بطاقة المعاينة (PNG)!');
+      }, 'image/png');
+    } catch { showToast('تعذر إنشاء الصورة — استخدم نسخ الملخص'); }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
