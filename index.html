@@ -335,7 +335,11 @@ h2 {font-size:clamp(1.45rem,3.6vw,2.1rem);line-height:1.36;margin:0 0 12px;font-
 .svc-card:hover {background:var(--bg3);border-color:rgba(34,229,138,0.48);transform:translateY(-2px)}
 .svc-card-top {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .svc-card-num-wrap {display:inline-flex;align-items:center;gap:6px}
-.svc-live-dot {display:none}
+@keyframes svc-dot-pulse {
+  0%,100% {opacity:0.72;transform:scale(0.9)}
+  50% {opacity:1;transform:scale(1.2)}
+}
+.svc-live-dot {width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#22e58a,#22d3ee);box-shadow:0 0 6px rgba(34,229,138,0.72);will-change:transform,opacity;animation:svc-dot-pulse 2.4s ease-in-out infinite;flex-shrink:0}
 .svc-card-num {font-size:0.78rem;font-weight:800;color:var(--emerald)}
 .svc-card-en {font-size:0.76rem;font-weight:600;color:var(--mu);direction:ltr}
 .svc-card b {display:block;font-size:1.02rem;font-weight:800;line-height:1.4;color:#f4f8fb}
@@ -414,24 +418,80 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after {scroll-behavior:auto !important;animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}
 }
-/* ---- 15) Crisp icons for the 8 pre-purchase steps (GPU-light) ---- */
+/* ---- 15) Animated icons for the 8 pre-purchase steps ---- */
 .step-ic{flex-shrink:0;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(34,211,238,0.08);border:1px solid rgba(34,211,238,0.22);color:var(--cyan)}
 .step-ic svg{width:18px;height:18px;display:block;overflow:visible}
 .list-num li.is-action .step-ic{background:rgba(34,229,138,0.09);border-color:rgba(34,229,138,0.34);color:var(--emerald)}
 .list-num li:hover .step-ic{border-color:rgba(34,229,138,0.45)}
+.s-anim{will-change:transform,opacity}
+.s-needle{transform-origin:12px 19px;animation:s-needle 2.6s ease-in-out infinite}
+@keyframes s-needle{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(16deg)}}
+.s-zinc{animation:s-shimmer 2.3s ease-in-out infinite}
+@keyframes s-shimmer{0%,100%{opacity:1}50%{opacity:.4}}
+.s-ring{transform-origin:12px 12px;animation:s-ring 2.4s ease-out infinite}
+@keyframes s-ring{0%{transform:scale(.82);opacity:0}45%{opacity:.55}100%{transform:scale(1.06);opacity:0}}
+.s-wave{animation:s-wave 2s ease-in-out infinite}
+@keyframes s-wave{0%,100%{transform:translateX(-1.1px)}50%{transform:translateX(1.1px)}}
+.s-bolt{animation:s-bolt 1.9s ease-in-out infinite}
+@keyframes s-bolt{0%,100%{opacity:.45}50%{opacity:1}}
+.s-spark{transform-origin:12px 12px;animation:s-spark 2.2s ease-in-out infinite}
+@keyframes s-spark{0%,100%{transform:scale(.82) rotate(-12deg)}50%{transform:scale(1.12) rotate(12deg)}}
+.s-scope{transform-origin:10.5px 10.5px;animation:s-scope 2.2s ease-out infinite}
+@keyframes s-scope{0%{transform:scale(.85);opacity:.55}70%,100%{transform:scale(1.25);opacity:0}}
+.s-ai{transform-origin:12px 11px;animation:s-ai 2.6s ease-in-out infinite}
+@keyframes s-ai{0%,100%{transform:rotate(-10deg) scale(1)}50%{transform:rotate(10deg) scale(1.14)}}
+.list-num li:nth-child(2) .s-anim{animation-delay:.2s}
+.list-num li:nth-child(3) .s-anim{animation-delay:.35s}
+.list-num li:nth-child(4) .s-anim{animation-delay:.5s}
+.list-num li:nth-child(5) .s-anim{animation-delay:.65s}
+.list-num li:nth-child(6) .s-anim{animation-delay:.8s}
+.list-num li:nth-child(7) .s-anim{animation-delay:.95s}
+.list-num li:nth-child(8) .s-anim{animation-delay:1.1s}
 
 /* ---- 16) The signature +Zn mark (next to the zinc heading) ---- */
 .zn-head{display:flex;align-items:center;gap:14px}
 .zn-mark{flex-shrink:0;width:50px;height:54px;filter:drop-shadow(0 0 10px rgba(34,229,138,.25))}
 .zn-mark svg{width:100%;height:100%;display:block;overflow:visible}
+.zn-glow{transform-origin:28px 29px;animation:zn-glow 2.8s ease-in-out infinite}
+@keyframes zn-glow{0%,100%{opacity:.78;transform:scale(1)}50%{opacity:1;transform:scale(1.045)}}
 /* تقوية شارة (+Zn) داخل مخطط الطبقات */
 .l3 .bidi-ltr{display:inline-block;background:#061119;color:#22e58a;border:1px solid rgba(34,229,138,.65);border-radius:999px;padding:1px 9px;margin-inline-start:4px;font-weight:800}
 
-/* ---- 17) Crisp mini-icons for the 25 services (no idle GPU churn) ---- */
+/* ---- 17) Animated mini-icons for the 25 services ---- */
 .svc-ic{flex-shrink:0;display:flex;width:34px;height:34px;margin:2px auto 10px;align-items:center;justify-content:center;border-radius:9px;background:rgba(34,211,238,0.08);border:1px solid rgba(34,211,238,0.22);color:var(--cyan);transition:transform .2s var(--ease),border-color .2s var(--ease)}
 .svc-ic svg{width:19px;height:19px;display:block;overflow:visible}
 .svc-ic-sm{display:inline-flex;vertical-align:-7px;width:25px;height:25px;margin:0;margin-inline-end:8px;border-radius:7px}
 .svc-ic-sm svg{width:15px;height:15px}
+.svc-ic .sv-a{animation-delay:var(--d,0s)}
+.sv-pulse{animation:sv-pulse-a 2.4s ease-in-out infinite}
+.sv-pulse2{animation:sv-pulse-a 1.9s ease-in-out infinite}
+.sv-blink{animation:sv-pulse-a 1.6s ease-in-out infinite}
+@keyframes sv-pulse-a{0%,100%{opacity:1}50%{opacity:.35}}
+.sv-ring{animation:sv-ring 2.2s ease-out infinite;transform-origin:12px 12px}
+@keyframes sv-ring{0%{transform:scale(.7);opacity:.6}70%,100%{transform:scale(1.15);opacity:0}}
+.sv-knob{animation:sv-knob 2.6s ease-in-out infinite}
+@keyframes sv-knob{0%,40%{transform:translateX(0)}60%,100%{transform:translateX(-5.5px)}}
+.sv-open{animation:sv-open 2.4s ease-in-out infinite;transform-origin:15px 11px}
+@keyframes sv-open{0%,55%,100%{transform:rotate(0)}25%{transform:rotate(-26deg)}}
+.sv-slide{animation:sv-slide 2.8s ease-in-out infinite}
+@keyframes sv-slide{0%,100%{transform:translateX(0)}50%{transform:translateX(3.2px)}}
+.sv-rise{animation:sv-rise 2s ease-in infinite}
+.sv-rise2{animation:sv-rise 2s ease-in .7s infinite}
+@keyframes sv-rise{0%{transform:translateY(0);opacity:.9}80%,100%{transform:translateY(-5px);opacity:0}}
+.sv-drop{animation:sv-drop 2.1s ease-in infinite}
+@keyframes sv-drop{0%{transform:translateY(-2px);opacity:0}25%{opacity:1}100%{transform:translateY(3.5px);opacity:0}}
+.sv-spark{animation:sv-spark 2.2s ease-in-out infinite;transform-origin:12px 12px}
+@keyframes sv-spark{0%,100%{transform:scale(.7) rotate(0deg);opacity:.5}50%{transform:scale(1.15) rotate(20deg);opacity:1}}
+.sv-orbit{animation:sv-rot 5s linear infinite;transform-origin:12px 12px}
+.sv-orbit2{animation:sv-rot 6s linear infinite;transform-origin:12.4px 12.9px}
+.sv-orbit3{animation:sv-rot 4.2s linear infinite;transform-origin:10.5px 13px}
+.sv-spin2{animation:sv-rot 8s linear infinite;transform-origin:12px 12px}
+@keyframes sv-rot{to{transform:rotate(360deg)}}
+.sv-flap{animation:sv-flap 2.5s ease-in-out infinite;transform-origin:12px 12px}
+@keyframes sv-flap{0%,100%{transform:rotate(-38deg)}55%{transform:rotate(0deg)}}
+.sv-bob{animation:sv-bob 2.3s ease-in-out infinite}
+.sv-bob2{animation:sv-bob 2.7s ease-in-out infinite}
+@keyframes sv-bob{0%,100%{transform:translateY(-1.2px)}50%{transform:translateY(1.2px)}}
 
 /* === Enhancements: progress, trust, filters, booking, layers, hero grid, testimonials, FAQ === */
 #readProgress{position:fixed;top:0;left:0;right:0;height:2px;z-index:99;pointer-events:none;background:linear-gradient(90deg,var(--emerald),var(--cyan));transform-origin:right center;transform:scaleX(0)}
@@ -621,7 +681,6 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 
 .v-info{display:none}
 .v-thumb{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:#040a12;display:flex;align-items:center;justify-content:center}
-.v-thumb-bg{display:none}
 .v-thumb-fg{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
 .v-thumb-overlay{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(4,10,18,.18) 0%,rgba(4,10,18,.62) 100%);transition:background .22s ease}
 .v-card:hover .v-thumb-overlay,.v-card.is-active .v-thumb-overlay{background:radial-gradient(circle,rgba(4,10,18,.08) 0%,rgba(4,10,18,.44) 100%)}
@@ -1036,8 +1095,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
                 </div>
                 <div class="v-card-ring">
                   <div class="v-thumb">
-                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
-                    <img class="v-thumb-fg" loading="lazy" src="images/video-live-data.webp" alt="قراءة البيانات الحية Live Data" decoding="async">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-live-data.webp" width="480" height="853" alt="قراءة البيانات الحية Live Data" decoding="async">
                     <div class="v-thumb-overlay">
                       <span class="v-play-pill">
                         <span class="v-play-circle" aria-hidden="true">
@@ -1064,8 +1122,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
                 </div>
                 <div class="v-card-ring">
                   <div class="v-thumb">
-                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
-                    <img class="v-thumb-fg" loading="lazy" src="images/video-paint-zinc.webp" alt="جهاز الدهان مقابل جهاز الزنك" decoding="async">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-paint-zinc.webp" width="480" height="853" alt="جهاز الدهان مقابل جهاز الزنك" decoding="async">
                     <div class="v-thumb-overlay">
                       <span class="v-play-pill">
                         <span class="v-play-circle" aria-hidden="true">
@@ -1092,8 +1149,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
                 </div>
                 <div class="v-card-ring">
                   <div class="v-thumb">
-                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
-                    <img class="v-thumb-fg" loading="lazy" src="images/video-ai-report.webp" alt="التقرير المدعوم بالذكاء الاصطناعي" decoding="async">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-ai-report.webp" width="480" height="853" alt="التقرير المدعوم بالذكاء الاصطناعي" decoding="async">
                     <div class="v-thumb-overlay">
                       <span class="v-play-pill">
                         <span class="v-play-circle" aria-hidden="true">
@@ -1120,8 +1176,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
                 </div>
                 <div class="v-card-ring">
                   <div class="v-thumb">
-                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
-                    <img class="v-thumb-fg" loading="lazy" src="images/video-tpms.webp" alt="برمجة حساسات الإطارات TPMS" decoding="async">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-tpms.webp" width="480" height="853" alt="برمجة حساسات الإطارات TPMS" decoding="async">
                     <div class="v-thumb-overlay">
                       <span class="v-play-pill">
                         <span class="v-play-circle" aria-hidden="true">
@@ -1148,8 +1203,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
                 </div>
                 <div class="v-card-ring">
                   <div class="v-thumb">
-                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
-                    <img class="v-thumb-fg" loading="lazy" src="images/video-battery-drain.webp" alt="فحص سحب البطارية" decoding="async">
+                    <img class="v-thumb-fg" loading="lazy" src="images/video-battery-drain.webp" width="480" height="853" alt="فحص سحب البطارية" decoding="async">
                     <div class="v-thumb-overlay">
                       <span class="v-play-pill">
                         <span class="v-play-circle" aria-hidden="true">
@@ -1176,8 +1230,7 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
                 </div>
                 <div class="v-card-ring">
                   <div class="v-thumb">
-                    <img class="v-thumb-bg" alt="" aria-hidden="true" decoding="async" loading="lazy">
-                    <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/ai-eval.webp" alt="مساعد M-Tech الذكي لخدمة العملاء والإرشاد الفني الأولي">
+                    <img class="v-thumb-fg" decoding="async" loading="lazy" src="images/ai-eval.webp" width="560" height="418" alt="مساعد M-Tech الذكي لخدمة العملاء والإرشاد الفني الأولي">
                     <div class="v-thumb-overlay">
                       <span class="v-play-pill">
                         <span class="v-play-circle" aria-hidden="true">
@@ -2583,8 +2636,6 @@ const vmWaBtn = document.getElementById('vmWaBtn');
 const vmClose = document.getElementById('vmClose');
 document.querySelectorAll('.v-card[data-vid-idx]').forEach((card, i) => {
   const fg = card.querySelector('.v-thumb-fg');
-  const bg = card.querySelector('.v-thumb-bg');
-  if (fg && bg) bg.src = fg.src;
   if (VIDEO_ITEMS[i] && fg) VIDEO_ITEMS[i].poster = fg.src;
 });
 let activeVideoIdx = 0;
@@ -3199,7 +3250,6 @@ document.addEventListener('keydown', (e)=>{
         if (window.gtag && ga4) { gtag('event', action, {event_label: label || ''}); }
         if (window.plausible) { plausible(action, {props:{label: label || ''}}); }
       } catch(e) {}
-      try { console.debug('[M-Tech track]', action, label || ''); } catch(e) {}
     };
     if (ga4) {
       var s = document.createElement('script'); s.async = true;
