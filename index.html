@@ -981,15 +981,31 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 /* Tool 3: Zinc (+Zn) vs Micron Before/After Slider */
 .zn-compare-grid{display:grid;gap:16px}
 @media(min-width:900px){.zn-compare-grid{grid-template-columns:1.3fr .7fr;align-items:start}}
-.zn-stage{--zn-split:50%;direction:ltr;position:relative;border:1px solid var(--line-strong);border-radius:16px;overflow:hidden;background:#040a11;aspect-ratio:16/10;min-height:240px;user-select:none;touch-action:pan-y}
-.zn-layer{position:absolute;inset:0;width:100%;height:100%;display:block}
-.zn-layer-after{clip-path:inset(0 0 0 var(--zn-split));-webkit-clip-path:inset(0 0 0 var(--zn-split))}
-.zn-stage svg{width:100%;height:100%;display:block}
-.zn-divider{position:absolute;top:0;bottom:0;left:var(--zn-split);width:2px;background:var(--emerald);box-shadow:0 0 14px rgba(34,229,138,.8);pointer-events:none;transform:translateX(-1px);z-index:3}
-.zn-handle{position:absolute;top:50%;left:var(--zn-split);width:42px;height:42px;border-radius:50%;transform:translate(-50%,-50%);background:#061119;border:2px solid var(--emerald);box-shadow:0 0 20px rgba(34,229,138,.45);display:flex;align-items:center;justify-content:center;color:var(--emerald);font:900 15px/1 sans-serif;pointer-events:none;z-index:4}
-.zn-badge-l,.zn-badge-r{position:absolute;top:12px;z-index:2;padding:5px 10px;border-radius:8px;font-size:.76rem;font-weight:800;backdrop-filter:blur(6px);pointer-events:none}
-.zn-badge-l{left:12px;background:rgba(6,24,18,.88);border:1px solid rgba(34,229,138,.55);color:var(--emerald)}
-.zn-badge-r{right:12px;background:rgba(36,12,14,.9);border:1px solid rgba(239,68,68,.55);color:#fca5a5}
+.zn-stage{--zn-split:50%;direction:ltr;position:relative;border:1px solid var(--line-strong);border-radius:16px;overflow:hidden;background:#040a11;min-height:276px;user-select:none;touch-action:pan-y}
+@media(min-width:600px){.zn-stage{aspect-ratio:16/10;min-height:290px}}
+.zn-layer{position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:12px;gap:9px;box-sizing:border-box;font-family:'Cairo',Tahoma,sans-serif}
+.zn-layer-before{background:linear-gradient(rgba(34,229,138,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(34,229,138,.05) 1px,transparent 1px),linear-gradient(180deg,#072219,#040d12);background-size:32px 32px,32px 32px,100% 100%}
+.zn-layer-after{background:linear-gradient(rgba(239,68,68,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(239,68,68,.06) 1px,transparent 1px),linear-gradient(180deg,#230d12,#0a080c);background-size:32px 32px,32px 32px,100% 100%;clip-path:inset(0 0 0 var(--zn-split));-webkit-clip-path:inset(0 0 0 var(--zn-split))}
+.zn-scene-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.zn-head-chip{display:inline-flex;flex-direction:column;gap:2px;max-width:48%;padding:6px 10px;border-radius:10px;font-size:clamp(.7rem,2.4vw,.82rem);font-weight:900;line-height:1.25}
+.zn-head-chip small{font-size:clamp(.62rem,2vw,.72rem);font-weight:700;opacity:.92}
+.zn-head-chip.good{background:rgba(6,28,20,.9);border:1px solid rgba(34,229,138,.55);color:var(--emerald);text-align:left}
+.zn-head-chip.warn{margin-left:auto;background:rgba(38,12,15,.92);border:1px solid rgba(239,68,68,.55);color:#fca5a5;text-align:right}
+.zn-stack{display:flex;flex-direction:column;justify-content:center;gap:8px;flex:1;min-height:0}
+.zn-bar{width:100%;border-radius:10px;padding:9px 12px;display:flex;flex-direction:column;justify-content:center;gap:2px;box-sizing:border-box;min-height:54px}
+.zn-bar b{font-size:clamp(.73rem,2.5vw,.92rem);font-weight:900;line-height:1.25}
+.zn-bar span{font-size:clamp(.66rem,2.2vw,.79rem);font-weight:800;line-height:1.25;opacity:.94}
+.zn-layer-before .zn-bar{align-items:flex-start;text-align:left}
+.zn-layer-after .zn-bar{align-items:flex-end;text-align:right}
+.zn-bar.paint{background:linear-gradient(90deg,#0ea5e9,#22d3ee);color:#03131b}
+.zn-bar.paint-bad{background:linear-gradient(90deg,#0284c7,#38bdf8);color:#03131b}
+.zn-bar.zn-ok{background:linear-gradient(90deg,#16a34a,#22e58a);color:#03180f}
+.zn-bar.zn-bad{background:#7c2d12;border:2px dashed #ef4444;color:#fecaca}
+.zn-bar.steel-ok{background:#334155;color:#e2edf7}
+.zn-bar.steel-bad{background:#3f2c2f;color:#f1d5d8}
+.zn-divider{position:absolute;top:0;bottom:0;left:var(--zn-split);width:2px;background:var(--emerald);box-shadow:0 0 14px rgba(34,229,138,.85);pointer-events:none;transform:translateX(-1px);z-index:3}
+.zn-handle{position:absolute;top:50%;left:var(--zn-split);width:36px;height:36px;border-radius:50%;transform:translate(-50%,-50%);background:#061119;border:2px solid var(--emerald);box-shadow:0 0 18px rgba(34,229,138,.5);display:flex;align-items:center;justify-content:center;color:var(--emerald);font:900 14px/1 sans-serif;pointer-events:none;z-index:4}
+@media(min-width:600px){.zn-layer{padding:16px 18px;gap:12px}.zn-bar{padding:11px 16px;min-height:60px}.zn-handle{width:42px;height:42px;font-size:15px}}
 .zn-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:5}
 .zn-range:focus-visible ~ .zn-handle{outline:3px solid var(--cyan);outline-offset:3px}
 .zn-readouts{display:grid;gap:10px}
@@ -998,9 +1014,10 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--emerald);outline-o
 .zn-meter small{color:var(--mu);font-size:.82rem;line-height:1.5;display:block}
 .zn-meter.good b span{color:var(--emerald)}
 .zn-meter.warn b span{color:#f87171}
-.zn-quick-btns{display:flex;gap:8px;flex-wrap:wrap}
-.zn-quick-btns button{flex:1 1 110px;min-height:38px;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:#08131e;color:#d6e4f0;font:700 .8rem 'Cairo',sans-serif;cursor:pointer}
-.zn-quick-btns button:hover{border-color:var(--emerald);color:var(--emerald)}
+.zn-quick-btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.zn-quick-btns button{min-height:40px;padding:6px 8px;border-radius:9px;border:1px solid var(--line);background:#08131e;color:#d6e4f0;font:700 .78rem 'Cairo',sans-serif;cursor:pointer;white-space:nowrap}
+.zn-quick-btns button:hover,.zn-quick-btns button.on{border-color:var(--emerald);color:var(--emerald);background:rgba(34,229,138,.09)}
+.zn-tip{margin:0;font-size:.76rem;color:var(--mu);text-align:center}
 
 /* Tool 4: Interactive Car Blueprint Map */
 .carmap-grid{display:grid;gap:16px;align-items:start}
@@ -3880,51 +3897,71 @@ function applyLang(lang){
     const waMsg = en
       ? 'Hello M-Tech, I would like to book a paint micron and zinc (+Zn) body galvanization inspection.'
       : 'السلام عليكم M-Tech، عايز أحجز فحص دهان بالميكرون وطبقة الجلفنة (+Zn) قبل الشراء.';
-    const svgBefore = `<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="zbg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072219"/><stop offset="1" stop-color="#040d12"/></linearGradient>
-        <linearGradient id="zcoat1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-        <linearGradient id="zzn1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#22e58a"/></linearGradient>
-      </defs>
-      <rect width="640" height="400" fill="url(#zbg1)"/>
-      <g opacity=".09" stroke="#22e58a"><path d="M0 80h640M0 160h640M0 240h640M0 320h640M160 0v400M320 0v400M480 0v400"/></g>
-      <rect x="34" y="132" width="572" height="58" rx="8" fill="url(#zcoat1)"/>
-      <rect x="34" y="198" width="572" height="54" rx="8" fill="url(#zzn1)"/>
-      <rect x="34" y="260" width="572" height="72" rx="8" fill="#334155"/>
-      <text x="56" y="168" fill="#03131b" font-family="Cairo,sans-serif" font-size="22" font-weight="900">01 · ${en?'Factory Paint ~115 μm':'دهان فابريكا ~115 ميكرون'}</text>
-      <text x="56" y="232" fill="#03180f" font-family="Cairo,sans-serif" font-size="22" font-weight="900">02 · ${en?'Zinc (+Zn) Layer INTACT ✓':'طبقة الزنك (+Zn) سليمة 100% ✓'}</text>
-      <text x="56" y="303" fill="#e2edf7" font-family="Cairo,sans-serif" font-size="21" font-weight="800">03 · ${en?'Original Factory Steel':'صاج المصنع الأصلي'}</text>
-      <rect x="34" y="64" width="248" height="46" rx="10" fill="rgba(34,229,138,.16)" stroke="#22e58a" stroke-width="1.5"/>
-      <text x="158" y="94" text-anchor="middle" fill="#22e58a" font-family="Cairo,sans-serif" font-size="18" font-weight="900">${en?'Micron: PASS · +Zn: PASS':'الميكرون: سليم · الزنك: سليم'}</text>
-    </svg>`;
-    const svgAfter = `<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="zbg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#230d12"/><stop offset="1" stop-color="#0a080c"/></linearGradient>
-        <linearGradient id="zcoat2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-      </defs>
-      <rect width="640" height="400" fill="url(#zbg2)"/>
-      <g opacity=".08" stroke="#ef4444"><path d="M0 80h640M0 160h640M0 240h640M0 320h640M160 0v400M320 0v400M480 0v400"/></g>
-      <rect x="34" y="132" width="572" height="58" rx="8" fill="url(#zcoat2)"/>
-      <rect x="34" y="198" width="572" height="54" rx="8" fill="#7c2d12" stroke="#ef4444" stroke-width="2" stroke-dasharray="10 7"/>
-      <rect x="34" y="260" width="572" height="72" rx="8" fill="#3f2c2f"/>
-      <text x="584" y="168" text-anchor="end" fill="#03131b" font-family="Cairo,sans-serif" font-size="22" font-weight="900">01 · ${en?'Repaint ~120 μm (Looks Normal!)':'دهان ~120 ميكرون (يخدع الجهاز العادي!)'}</text>
-      <text x="584" y="232" text-anchor="end" fill="#fecaca" font-family="Cairo,sans-serif" font-size="22" font-weight="900">02 · ${en?'+Zn DAMAGED / SANDED ✕':'+Zn مفقود / مصنفر أو مغير ✕'}</text>
-      <text x="584" y="303" text-anchor="end" fill="#f1d5d8" font-family="Cairo,sans-serif" font-size="21" font-weight="800">03 · ${en?'Welded / Replaced Steel':'صاج معالج / لحام أو تغيير'}</text>
-      <rect x="346" y="64" width="260" height="46" rx="10" fill="rgba(239,68,68,.18)" stroke="#ef4444" stroke-width="1.5"/>
-      <text x="476" y="94" text-anchor="middle" fill="#fca5a5" font-family="Cairo,sans-serif" font-size="18" font-weight="900">${en?'Micron: TRICKY · +Zn: FAIL':'الميكرون: مظبوط · الزنك: غير سليم'}</text>
-    </svg>`;
+    const dAttr = en ? 'ltr' : 'rtl';
+    const layerBefore = `
+      <div class="zn-layer zn-layer-before" aria-hidden="true">
+        <div class="zn-scene-top">
+          <div class="zn-head-chip good" dir="${dAttr}">
+            <span>${en ? 'Factory +Zn' : 'فابريكا +Zn'}</span>
+            <small>${en ? 'Micron: PASS · +Zn: PASS' : 'الميكرون سليم · الزنك سليم'}</small>
+          </div>
+        </div>
+        <div class="zn-stack">
+          <div class="zn-bar paint" dir="${dAttr}">
+            <b>${en ? '01 · Factory Paint' : '01 · دهان فابريكا'}</b>
+            <span>${en ? '~115 μm (even)' : '~115 ميكرون (متناسق)'}</span>
+          </div>
+          <div class="zn-bar zn-ok" dir="${dAttr}">
+            <b>${en ? '02 · Zinc Layer (+Zn)' : '02 · طبقة الزنك (+Zn)'}</b>
+            <span>${en ? '100% Intact ✓' : 'سليمة 100% ✓'}</span>
+          </div>
+          <div class="zn-bar steel-ok" dir="${dAttr}">
+            <b>${en ? '03 · Factory Steel' : '03 · صاج المصنع الأصلي'}</b>
+            <span>${en ? 'Unsanded & original' : 'بدون صنفرة أو لحام'}</span>
+          </div>
+        </div>
+      </div>`;
+    const layerAfter = `
+      <div class="zn-layer zn-layer-after" aria-hidden="true">
+        <div class="zn-scene-top">
+          <div class="zn-head-chip warn" dir="${dAttr}">
+            <span>${en ? 'Sanded / Swapped' : 'مرشوش / مغير'}</span>
+            <small>${en ? 'Micron: TRICKY · +Zn: FAIL' : 'الميكرون مضبوط · الزنك غير سليم'}</small>
+          </div>
+        </div>
+        <div class="zn-stack">
+          <div class="zn-bar paint-bad" dir="${dAttr}">
+            <b>${en ? '01 · Repaint ~120 μm' : '01 · دهان ~120 ميكرون'}</b>
+            <span>${en ? 'Fools a basic gauge!' : 'يخدع الجهاز العادي!'}</span>
+          </div>
+          <div class="zn-bar zn-bad" dir="${dAttr}">
+            <b>${en ? '02 · Zinc Layer (+Zn)' : '02 · طبقة الزنك (+Zn)'}</b>
+            <span>${en ? 'Missing / Sanded ✕' : 'مفقود أو مصنفر ✕'}</span>
+          </div>
+          <div class="zn-bar steel-bad" dir="${dAttr}">
+            <b>${en ? '03 · Treated Steel' : '03 · صاج معالج'}</b>
+            <span>${en ? 'Welded or replaced' : 'لحام أو تغيير صاج'}</span>
+          </div>
+        </div>
+      </div>`;
 
     el.innerHTML =
       `<div class="lab-subhead"><div><h3>${en ? 'Why Micron Alone Isn’t Enough — Drag to Compare (+Zn)' : 'اسحب للمقارنة: ليه جهاز الدهان لوحده مش كفاية؟'}</h3><p>${en ? 'Drag the slider left and right to compare intact factory galvanization vs. a sanded or replaced panel.' : 'اسحب المؤشر يمينًا وشمالًا وشوف إزاي طبقة الزنك (+Zn) تكشف الصنفرة واللحام حتى لو سمك الدهان يبدو طبيعيًا.'}</p></div></div>
       <div class="zn-compare-grid">
-        <div class="zn-stage" id="znStage" style="--zn-split:${state.znSplit}%">
-          <div class="zn-layer">${svgBefore}</div>
-          <div class="zn-layer zn-layer-after">${svgAfter}</div>
-          <span class="zn-badge-l">${en ? 'Factory +Zn' : 'فابريكا +Zn'}</span>
-          <span class="zn-badge-r">${en ? 'Sanded / Swapped' : 'مرشوش / مغير'}</span>
-          <div class="zn-divider"></div>
-          <div class="zn-handle" aria-hidden="true">↔</div>
-          <input class="zn-range" id="znSlider" type="range" min="8" max="92" value="${state.znSplit}" aria-label="${en ? 'Compare factory zinc layer vs repainted panel' : 'مقارنة طبقة الزنك الفابريكا بالمرشوش'}">
+        <div>
+          <div class="zn-stage" id="znStage" style="--zn-split:${state.znSplit}%">
+            ${layerBefore}
+            ${layerAfter}
+            <div class="zn-divider"></div>
+            <div class="zn-handle" aria-hidden="true">↔</div>
+            <input class="zn-range" id="znSlider" type="range" min="6" max="94" value="${state.znSplit}" aria-label="${en ? 'Compare factory zinc layer vs repainted panel' : 'مقارنة طبقة الزنك الفابريكا بالمرشوش'}">
+          </div>
+          <div class="zn-quick-btns" style="margin-top:10px">
+            <button type="button" data-zs="6" class="${state.znSplit<=12?'on':''}">${en ? 'Repaired' : 'المصنفر'}</button>
+            <button type="button" data-zs="50" class="${state.znSplit>12&&state.znSplit<88?'on':''}">${en ? '50 / 50' : 'نصف بنصف'}</button>
+            <button type="button" data-zs="94" class="${state.znSplit>=88?'on':''}">${en ? 'Factory' : 'الفابريكا'}</button>
+          </div>
+          <p class="zn-tip" style="margin-top:6px">${en ? 'Drag the line or tap a button above to view each panel clearly.' : 'اسحب الخط أو اضغط على أي زرار فوق لمشاهدة كل حالة بالكامل.'}</p>
         </div>
         <div class="zn-readouts">
           <div class="zn-meter good">
@@ -3935,20 +3972,26 @@ function applyLang(lang){
             <b><span>${en ? 'Repaired / Swapped' : 'مرشوش / مصنفر / مغير'}</span><span class="tabular-nums">~120 μm</span></b>
             <small>${en ? 'A standard micron gauge can be fooled by thin resprays; the +Zn tester catches missing galvanization immediately.' : 'ممكن الدهان الرقيق يعطي رقم قريب من الفابريكا، لكن جهاز الزنك (+Zn) بيكشف فقدان الجلفنة فورًا!'}</small>
           </div>
-          <div class="zn-quick-btns">
-            <button type="button" data-zs="18">${en ? 'Show Repaired' : 'اعرض المصنفر'}</button>
-            <button type="button" data-zs="50">${en ? '50 / 50' : 'نصف بنصف'}</button>
-            <button type="button" data-zs="82">${en ? 'Show Factory' : 'اعرض الفابريكا'}</button>
-          </div>
           <a class="btn wa" style="width:100%;justify-content:center;min-height:44px" href="${waHref(waMsg)}" target="_blank" rel="noopener noreferrer">${en ? 'Book +Zn & Micron Check' : 'احجز فحص الزنك والميكرون'}</a>
         </div>
       </div>`;
 
     const stage = el.querySelector('#znStage');
     const slider = el.querySelector('#znSlider');
-    const setSplit = (v) => { state.znSplit = Number(v); stage.style.setProperty('--zn-split', state.znSplit + '%'); slider.value = state.znSplit; };
+    const qBtns = el.querySelectorAll('[data-zs]');
+    const syncBtns = (v) => {
+      qBtns[0]?.classList.toggle('on', v <= 12);
+      qBtns[1]?.classList.toggle('on', v > 12 && v < 88);
+      qBtns[2]?.classList.toggle('on', v >= 88);
+    };
+    const setSplit = (v) => {
+      state.znSplit = Number(v);
+      stage.style.setProperty('--zn-split', state.znSplit + '%');
+      slider.value = state.znSplit;
+      syncBtns(state.znSplit);
+    };
     slider.addEventListener('input', () => setSplit(slider.value));
-    el.querySelectorAll('[data-zs]').forEach(b => b.addEventListener('click', () => setSplit(b.dataset.zs)));
+    qBtns.forEach(b => b.addEventListener('click', () => setSplit(b.dataset.zs)));
   }
 
   function renderCarmap() {
