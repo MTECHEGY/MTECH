@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#060d14">
 <title>M-Tech Digital Twin — فحص رقمي تفاعلي لحالات حقيقية | سيارات مصر</title>
-<meta name="description" content="استكشف نسختين رقميتين تفاعليتين (2D Digital Twin) من تقارير فحص حقيقية مُخفاة البيانات: إم جي 5 موديل 2022 (99%) وسكودا أوكتافيا 2005 (95% مع حظر جوهري). اضغط على أي جزء لعرض القياسات الفعلية.">
+<meta name="description" content="استكشف ثلاث نسخ رقمية تفاعلية (2D Digital Twin) من تقارير فحص حقيقية مُخفاة البيانات: إم جي 5 موديل 2022 (99%)، سكودا أوكتافيا 2005 (95% تحفظ جوهري)، وكيا كرنفال 2007 (77% لا يُنصح بالشراء). اضغط على أي جزء لعرض القياسات الفعلية.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://mtechegy.github.io/MTECH/digital-twin/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="M-Tech سيارات مصر">
 <meta property="og:url" content="https://mtechegy.github.io/MTECH/digital-twin/">
-<meta property="og:title" content="M-Tech Digital Twin — تصفّح تقارير فحص حقيقية على مجسم السيارة">
-<meta property="og:description" content="اضغط على أي قطعة أو نظام (المحرك، الفتيس، الكمبيوتر، الصاج والزنك) وشاهد القراءات الحقيقية وقارن بين سيارة 99% وحالة حظر جوهري 95%.">
+<meta property="og:title" content="M-Tech Digital Twin — تصفّح 3 تقارير فحص حقيقية على مجسم السيارة">
+<meta property="og:description" content="اضغط على أي قطعة أو نظام (المحرك، الفتيس، الكمبيوتر، الصاج والزنك) وشاهد القراءات الحقيقية وقارن بين 99% و95% و77%.">
 <meta property="og:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://mtechegy.github.io/MTECH/images/og-cover.jpg">
@@ -42,19 +42,22 @@ a:hover{text-decoration:underline}
 .eyebrow{color:var(--cyan);font-weight:800;font-size:13px}
 h1{font-size:clamp(24px,4.5vw,38px);line-height:1.35;margin:6px 0 8px}
 .lead{color:var(--muted);font-size:16px;margin:0;max-width:780px}
-.switcher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.switcher{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
 .car-switch{background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:14px 16px;text-align:right;cursor:pointer;color:var(--text);font-family:inherit;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:all .18s}
 .car-switch:hover{border-color:var(--cyan)}
 .car-switch.on-good{border-color:var(--green);background:rgba(32,213,138,.11);box-shadow:0 0 28px rgba(32,213,138,.12)}
-.car-switch.on-hold{border-color:var(--red);background:rgba(239,83,80,.11);box-shadow:0 0 28px rgba(239,83,80,.12)}
-.car-switch strong{display:block;font-size:16px;color:#fff}
+.car-switch.on-hold{border-color:var(--gold);background:rgba(245,196,81,.10);box-shadow:0 0 28px rgba(245,196,81,.11)}
+.car-switch.on-crit{border-color:var(--red);background:rgba(239,83,80,.13);box-shadow:0 0 28px rgba(239,83,80,.14)}
+.car-switch strong{display:block;font-size:15px;color:#fff}
 .car-switch small{display:block;font-size:12px;color:var(--muted)}
-.score-pill{min-width:64px;text-align:center;font-weight:900;font-size:22px;padding:6px 10px;border-radius:12px;border:1px solid var(--line);background:var(--panel2)}
+.score-pill{min-width:60px;text-align:center;font-weight:900;font-size:21px;padding:6px 9px;border-radius:12px;border:1px solid var(--line);background:var(--panel2)}
 .score-pill.g{color:var(--green);border-color:rgba(32,213,138,.55)}
-.score-pill.r{color:#ff8a88;border-color:rgba(239,83,80,.55)}
+.score-pill.y{color:var(--gold);border-color:rgba(245,196,81,.55)}
+.score-pill.r{color:#ff8a88;border-color:rgba(239,83,80,.6)}
 .verdict-bar{border-radius:14px;padding:12px 16px;margin-bottom:16px;font-size:14px;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .verdict-bar.g{background:rgba(32,213,138,.09);border-color:rgba(32,213,138,.45);color:#d7f5e8}
-.verdict-bar.r{background:rgba(239,83,80,.09);border-color:rgba(239,83,80,.48);color:#ffdad9}
+.verdict-bar.y{background:rgba(245,196,81,.09);border-color:rgba(245,196,81,.48);color:#f9ebbd}
+.verdict-bar.r{background:rgba(239,83,80,.11);border-color:rgba(239,83,80,.55);color:#ffdad9}
 .grid-main{display:grid;grid-template-columns:minmax(290px,430px) minmax(0,1fr);gap:18px;align-items:start}
 .card{background:rgba(12,28,43,.92);border:1px solid var(--line);border-radius:18px;padding:18px}
 .blueprint-box{position:relative;background:radial-gradient(circle at 50% 50%,rgba(56,212,232,.09),transparent 70%),linear-gradient(rgba(56,212,232,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(56,212,232,.04) 1px,transparent 1px);background-size:auto,24px 24px,24px 24px;border-radius:14px;padding:12px;border:1px solid rgba(56,212,232,.18)}
@@ -130,12 +133,16 @@ footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:
 
   <div class="switcher" role="tablist" aria-label="اختيار حالة الفحص">
     <button type="button" class="car-switch on-good" id="btnMg" role="tab" aria-selected="true">
-      <div><strong>إم جي 5 — 2022</strong><small>97,411 كم · 52/52 بند · ثقة 92%</small></div>
+      <div><strong>إم جي 5 — 2022</strong><small>97,411 كم · فابريكا بالكامل</small></div>
       <span class="score-pill g">99%</span>
     </button>
     <button type="button" class="car-switch" id="btnSkoda" role="tab" aria-selected="false">
-      <div><strong>سكودا أوكتافيا — 2005</strong><small>257,931 كم · 52/52 بند · قرار حظر جوهري</small></div>
-      <span class="score-pill r">95%</span>
+      <div><strong>سكودا أوكتافيا — 2005</strong><small>257,931 كم · تحفظ جوهري</small></div>
+      <span class="score-pill y">95%</span>
+    </button>
+    <button type="button" class="car-switch" id="btnKia" role="tab" aria-selected="false">
+      <div><strong>كيا كرنفال — 2007</strong><small>398,936 كم · لا يُنصح بالشراء</small></div>
+      <span class="score-pill r">77%</span>
     </button>
   </div>
 
@@ -184,19 +191,19 @@ footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:
   </div>
 
   <section class="card" style="margin-top:18px">
-    <h2 style="margin:0 0 10px;font-size:21px">مقارنة سريعة: إم جي 5 (99%) vs سكودا أوكتافيا (95%)</h2>
+    <h2 style="margin:0 0 10px;font-size:21px">مقارنة سريعة بين 3 حالات حقيقية: 99% vs 95% vs 77%</h2>
     <div class="cmp-wrap">
       <table class="cmp">
-        <thead><tr><th>البند</th><th>إم جي 5 — 2022</th><th>سكودا أوكتافيا — 2005</th></tr></thead>
+        <thead><tr><th>البند</th><th>إم جي 5 — 2022</th><th>سكودا أوكتافيا — 2005</th><th>كيا كرنفال — 2007</th></tr></thead>
         <tbody>
-          <tr><td>النتيجة الإجمالية</td><td class="ok-t">99% — ممتاز</td><td class="warn-t">95% (موقوف مؤقتًا بحظر جوهري)</td></tr>
-          <tr><td>مرجع الميكرون / الأساس</td><td>90–125 µm / 114 µm</td><td>90–130 µm / 86 µm</td></tr>
-          <tr><td>الصاج والزنك الخارجي</td><td class="ok-t">كله فابريكا + زنك سليم</td><td class="warn-t">رفرف أ.ي 200 µm + معجون خفيف</td></tr>
-          <tr><td>أرضية الشنطة وحوض الاستبن</td><td class="ok-t">114 µm — زنك سليم</td><td class="crit-t">105 µm + خبطة بسيطة (Zn غير متاح)</td></tr>
-          <tr><td>فحص UV 365nm</td><td class="ok-t">سليم بدون لحام مخفي</td><td class="ok-t">سليم بدون لحام مخفي</td></tr>
-          <tr><td>أعطال الكمبيوتر</td><td class="warn-t">U1785 Pending (TCM)</td><td class="warn-t">ملاحظة Live Data لحساس شكمان البيئة</td></tr>
-          <tr><td>المحرك والترشيح</td><td class="ok-t">ممتاز وجاف تمامًا</td><td class="warn-t">صوت خفيف + ترشيح زيت بسيط</td></tr>
-          <tr><td>السوائل والكاوتش</td><td class="warn-t">نقص زيت فرامل · نقشة 7/6 مم</td><td class="ok-t">زيت فرامل آمن · نقشة 6 مم</td></tr>
+          <tr><td>النتيجة والقرار</td><td class="ok-t">99% — ممتاز</td><td class="warn-t">95% — إيقاف مؤقت</td><td class="crit-t">77% — لا يُنصح بالشراء</td></tr>
+          <tr><td>مرجع الميكرون / الأساس</td><td>90–125 / 114 µm</td><td>90–130 / 86 µm</td><td>85–125 / 105 µm (بدون زنك مصنعي)</td></tr>
+          <tr><td>الصاج الخارجي</td><td class="ok-t">كله فابريكا + زنك</td><td class="warn-t">رفرف أ.ي 200 µm</td><td class="crit-t">2 رش · 3 مرمات · 7 معجون ثقيل (حتى 1,471 µm)</td></tr>
+          <tr><td>القوائم والهيكل الداخلي</td><td class="ok-t">114 µm — زنك سليم</td><td class="crit-t">أرضية الشنطة 105 µm (Zn غير متاح)</td><td class="crit-t">قايم أوسط ش 391 µm + بارومة بطاحة يمين</td></tr>
+          <tr><td>أعطال الكمبيوتر</td><td class="warn-t">U1785 Pending (TCM)</td><td class="warn-t">ملاحظة Live Data لحساس شكمان</td><td class="crit-t">P0190, P0220, P1780, U0100</td></tr>
+          <tr><td>أنظمة الأمان (Airbag)</td><td class="ok-t">سليمة بالكامل</td><td class="ok-t">سليمة بالكامل</td><td class="crit-t">لا يوجد اتصال بالوسائد الهوائية</td></tr>
+          <tr><td>المحرك والترشيح</td><td class="ok-t">ممتاز وجاف تمامًا</td><td class="warn-t">صوت خفيف + ترشيح زيت</td><td class="warn-t">ترشيح زيت بسيط · تآكل كاوتش</td></tr>
+          <tr><td>السوائل والكاوتش</td><td class="warn-t">نقص زيت فرامل · 7/6 مم</td><td class="ok-t">زيت فرامل آمن · 6 مم</td><td class="warn-t">زيت فرامل آمن · 6/4 مم (فرق 2 مم)</td></tr>
         </tbody>
       </table>
     </div>
@@ -237,7 +244,7 @@ footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:
       }
     },
     skoda: {
-      tone:'r',
+      tone:'y',
       name:'سكودا أوكتافيا — 2005',
       ref:'90–130 µm (الأساس 86 µm)',
       verdict:'<strong>القرار الهندسي:</strong> إيقاف مؤقت لحين الفحص التخصصي — رغم النسبة 95% بسبب ملاحظة أرضية الشنطة وحوض الاستبن.',
@@ -260,6 +267,31 @@ footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:
         safety:{t:'الأمان والعفشة والإضاءة',st:'warn',lbl:'إضاءة ومساحات',m:'6 مم نقشة',z:'ABS/SRS/TPMS سليم',uv:'600–1,800 ج.م تقديري',n:'الفرامل والتوجيه والعفشة والأمان ممتازة، بينما سُجّل عطل فانوس شبورة ومساحات تالفة تحتاج مراجعة.'},
         fluids:{t:'البطارية والسوائل',st:'ok',lbl:'ممتاز وآمن',m:'رطوبة <1%',z:'بطارية وشحن ممتاز',uv:'لا توجد آثار غرق',n:'شحن البطارية ونسبة رطوبة زيت الفرامل ضمن الحدود الآمنة تمامًا.'}
       }
+    },
+    kia: {
+      tone:'r',
+      name:'كيا كرنفال — 2007',
+      ref:'85–125 µm (الأساس 105 µm · بدون زنك مصنعي)',
+      verdict:'<strong>القرار الهندسي:</strong> لا يُنصح بالشراء (77%) — عيوب جوهرية تشمل انقطاع اتصال الوسائد الهوائية وكود U0100 ومعجون القايم الأوسط شمال (391 µm).',
+      reportUrl:'../case-studies/kia-carnival-2007/',
+      zones:{
+        hood:{t:'الكبوت',st:'crit',lbl:'معجون ثقيل / مرمات',m:'540 µm',z:'غير مطبق (بدون زنك مصنعي)',uv:'يتجاوز 350 µm',n:'معجون ثقيل وإصلاح جسم واضح على الكبوت يتجاوز حد 350 µm.'},
+        roof:{t:'السقف',st:'crit',lbl:'معجون بالسقف',m:'274 µm',z:'غير مطبق (بدون زنك مصنعي)',uv:'فرق +169 µm عن الأساس',n:'سُجّل متوسط 274 µm مع وجود معجون بالسقف يستدعي فحصًا إنشائيًا دقيقًا.'},
+        trunk:{t:'الشنطة الخارجية وأرضية الحوض',st:'warn',lbl:'رش شنطة خارجي',m:'160 µm',z:'أرضية الشنطة 105 µm سليم',uv:'بدون زنك مصنعي',n:'الشنطة الخارجية مرشوشة (160 µm)، بينما أرضية الشنطة وحوض الاستبن والشاسيه الخلفي ضمن المرجع (105 µm).'},
+        fender_fr:{t:'رفرف أمامي يمين',st:'crit',lbl:'معجون ثقيل / مرمات',m:'497 µm',z:'بدون زنك مصنعي',uv:'يتجاوز 350 µm',n:'سماكة مرتفعة جدًا تشير لإصلاح جسم ومعجون ثقيل.'},
+        fender_fl:{t:'رفرف أمامي شمال',st:'crit',lbl:'معجون / مرمات',m:'283 µm',z:'بدون زنك مصنعي',uv:'فرق +178 µm',n:'معجون ومرمات بالرفرف الأمامي شمال أعلى بكثير من المرجع (85–125 µm).'},
+        door_fr:{t:'باب أمامي يمين',st:'crit',lbl:'معجون ثقيل / مرمات',m:'620 µm',z:'بدون زنك مصنعي',uv:'يتجاوز 350 µm',n:'إصلاح جسم ومعجون ثقيل يتجاوز حد 350 µm بوضوح.'},
+        door_fl:{t:'باب أمامي شمال',st:'warn',lbl:'رش خارجي وتلميع',m:'238 µm',z:'بدون زنك مصنعي',uv:'رش خارجي',n:'أعلى من المرجع مع آثار تلميع جائر وطبقة ورنيش ومعجون خفيف.'},
+        door_rr:{t:'باب خلفي يمين',st:'crit',lbl:'معجون / مرمات',m:'323 µm',z:'بدون زنك مصنعي',uv:'فرق +218 µm',n:'سماكة مرتفعة مع معجون ومرمات بالباب الخلفي يمين.'},
+        door_rl:{t:'باب خلفي شمال',st:'crit',lbl:'معجون ثقيل / مرمات',m:'639 µm',z:'القايم الأوسط ش 391 µm!',uv:'يتجاوز 350 µm',n:'معجون ثقيل على الباب الخلفي شمال، بالتزامن مع معجون ثقيل بالقايم الأوسط شمال (B-Pillar) بسمك 391 µm (عيب جوهري).'},
+        quarter_rr:{t:'رفرف خلفي يمين',st:'crit',lbl:'معجون ثقيل / مرمات',m:'674 µm',z:'بدون زنك مصنعي',uv:'يتجاوز 350 µm',n:'معجون ثقيل وإصلاح جسم واضح على الرفرف الخلفي يمين.'},
+        quarter_rl:{t:'رفرف خلفي شمال',st:'crit',lbl:'معجون ثقيل جدًا',m:'1,471 µm',z:'بدون زنك مصنعي',uv:'أعلى قراءة بالتقرير',n:'أعلى سماكة في السيارة (1,471 µm) — إصلاح جسم ومعجون ثقيل جدًا.'},
+        engine:{t:'المحرك والترشيحات',st:'warn',lbl:'ترشيح زيت بسيط',m:'أداء ظاهري سليم',z:'يلزم تتبع مصدر الترشيح',uv:'الحوض 125 µm (بارومة بطاحة)',n:'المحرك ظاهريًا سليم، لكن رُصد ترشيح زيت بسيط وبارومة خفيفة بالبطاحة اليمين.'},
+        gearbox:{t:'الفتيس (ناقل الحركة)',st:'ok',lbl:'سليم ظاهريًا',m:'نقلات ناعمة',z:'مرتبط بكود P1780 بالكمبيوتر',uv:'—',n:'الأداء العملي ناعم أثناء التجربة، لكن يجب فحص كود P1780 المسجل بالكمبيوتر.'},
+        ecu:{t:'الكمبيوتر والشبكة (OBD)',st:'crit',lbl:'أكواد اتصال حرجة',m:'U0100 · P0190',z:'P0220 · P1780',uv:'4 أكواد مسجلة',n:'رصد فقدان الاتصال بوحدة المحرك (U0100) مع أكواد محرك وفتيس مسجلة تتطلب فحصًا كهربائيًا وتخصصيًا للضفيرة والكنترول.'},
+        safety:{t:'الوسائد الهوائية والعفشة',st:'crit',lbl:'عيب سلامة جوهري',m:'Airbag غير متصل',z:'كاوتش 6/4 مم (فرق 2 مم)',uv:'تآكل غير منتظم بالإطارات',n:'لا يوجد اتصال بوحدة الوسائد الهوائية (عيب جوهري يمنع التوصية بالشراء)، مع قطع بالفرش وملاحظة عفشة وزوايا.'},
+        fluids:{t:'البطارية والسوائل',st:'ok',lbl:'ممتاز وآمن',m:'رطوبة <1%',z:'بطارية وشحن ممتاز',uv:'لا توجد آثار غرق',n:'شحن البطارية ونسبة رطوبة زيت الفرامل ضمن الحدود الآمنة.'}
+      }
     }
   };
 
@@ -278,10 +310,13 @@ footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:
     const car = CARS[curCar];
     const btnMg = document.getElementById('btnMg');
     const btnSk = document.getElementById('btnSkoda');
+    const btnKia = document.getElementById('btnKia');
     btnMg.className = 'car-switch' + (curCar==='mg'?' on-good':'');
     btnMg.setAttribute('aria-selected', curCar==='mg'?'true':'false');
     btnSk.className = 'car-switch' + (curCar==='skoda'?' on-hold':'');
     btnSk.setAttribute('aria-selected', curCar==='skoda'?'true':'false');
+    btnKia.className = 'car-switch' + (curCar==='kia'?' on-crit':'');
+    btnKia.setAttribute('aria-selected', curCar==='kia'?'true':'false');
 
     const vb = document.getElementById('verdictBar');
     vb.className = 'verdict-bar ' + car.tone;
@@ -331,6 +366,7 @@ footer{margin:34px 0 26px;padding:18px 0;border-top:1px solid var(--line);color:
 
   document.getElementById('btnMg').addEventListener('click', () => { curCar = 'mg'; render(); });
   document.getElementById('btnSkoda').addEventListener('click', () => { curCar = 'skoda'; render(); });
+  document.getElementById('btnKia').addEventListener('click', () => { curCar = 'kia'; render(); });
   document.querySelectorAll('[data-zone]').forEach(g => g.addEventListener('click', () => {
     curZone = g.dataset.zone;
     render();
