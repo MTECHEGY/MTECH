@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://mtechegy.github.io/MTECH/sitemap.xml
 Sitemap: https://mtechegy.github.io/MTECH/video-sitemap.xml
+Sitemap: https://mtechegy.github.io/MTECH/sitemap-index.xml
