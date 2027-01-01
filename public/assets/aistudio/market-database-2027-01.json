@@ -1,0 +1,370 @@
+{
+  "schema": "mtech-market-v1",
+  "datasetId": "hatla2ee-egypt-2027-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "observedAt": "2027-01-01",
+  "windowMonths": 1,
+  "recordsCount": 16,
+  "currency": "EGP",
+  "source": "Hatla2ee Egypt only; individual used-car listing pages linked below",
+  "priceBasis": "advertised asking prices, not completed-sale prices",
+  "collection": {
+    "sourceName": "Hatla2ee",
+    "sourcePageUrl": "https://eg.hatla2ee.com/ar/car/search",
+    "accessedAt": "2027-01-01",
+    "searchResultCountAtCapture": 16610,
+    "method": "Visible first-page used-car cards with linked individual listing URLs",
+    "filters": [
+      "Include listings under /ar/car/ (used-car category)",
+      "Exclude /ar/new-car/ pages",
+      "Exclude 0 km listings",
+      "Exclude explicitly tagged near-zero listings from the sample"
+    ],
+    "limitations": [
+      "Search-result count includes listings beyond the records captured here",
+      "Asking prices are seller/dealer claims and are not completed transaction prices",
+      "Listing active status can change after capture",
+      "Listing publication date was not copied unless independently visible on the detail page"
+    ]
+  },
+  "records": [
+    {
+      "brand": "Toyota",
+      "carModel": "Corolla",
+      "year": 2021,
+      "price": 1149000,
+      "currency": "EGP",
+      "km": 99000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "6 October, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-07",
+      "listing_id": "7336080",
+      "url": "https://eg.hatla2ee.com/ar/car/toyota/corolla/7336080",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "seller_condition_not_independently_inspected"
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "carModel": "E 300",
+      "year": 2019,
+      "price": 2999000,
+      "currency": "EGP",
+      "km": 99000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7342497",
+      "url": "https://eg.hatla2ee.com/ar/car/mercedes/e-300/7342497",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "carModel": "530",
+      "year": 2019,
+      "price": 2350000,
+      "currency": "EGP",
+      "km": 148000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349656",
+      "url": "https://eg.hatla2ee.com/ar/car/bmw/530/7349656",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Jeep",
+      "carModel": "Cherokee",
+      "year": 2012,
+      "price": 870000,
+      "currency": "EGP",
+      "km": 175000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349632",
+      "url": "https://eg.hatla2ee.com/ar/car/jeep/cherokee/7349632",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Land Rover",
+      "carModel": "Range Rover Vogue",
+      "year": 2023,
+      "price": 11000000,
+      "currency": "EGP",
+      "km": 100000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Smouha, Alexandria",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349613",
+      "url": "https://eg.hatla2ee.com/ar/car/land-rover/vogue/7349613",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Jeep",
+      "carModel": "Renegade",
+      "year": 2017,
+      "price": 774000,
+      "currency": "EGP",
+      "km": 100000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "New Cairo, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349598",
+      "url": "https://eg.hatla2ee.com/ar/car/jeep/Renegade/7349598",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "carModel": "C 180",
+      "year": 2014,
+      "price": 1320000,
+      "currency": "EGP",
+      "km": 180000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "New Cairo, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349569",
+      "url": "https://eg.hatla2ee.com/ar/car/mercedes/c-180/7349569",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "carModel": "Corolla",
+      "year": 2022,
+      "price": 1150000,
+      "currency": "EGP",
+      "km": 30000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Abu Kabir, Sharqia",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349561",
+      "url": "https://eg.hatla2ee.com/ar/car/toyota/corolla/7349561",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Porsche",
+      "carModel": "Cayenne",
+      "year": 2011,
+      "price": 2200000,
+      "currency": "EGP",
+      "km": 235000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "New Cairo, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349557",
+      "url": "https://eg.hatla2ee.com/ar/car/porsche/cayenne/7349557",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Kia",
+      "carModel": "Sportage",
+      "year": 2020,
+      "price": 1500000,
+      "currency": "EGP",
+      "km": 150000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Damanhur, Beheira",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7342564",
+      "url": "https://eg.hatla2ee.com/ar/car/kia/sportage/7342564",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Avatr",
+      "carModel": "Avatr 12",
+      "year": 2025,
+      "price": 3000000,
+      "currency": "EGP",
+      "km": 32000,
+      "transmission": "automatic",
+      "fuelType": "electric",
+      "city": "New Cairo, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349515",
+      "url": "https://eg.hatla2ee.com/ar/car/avatr/avatr-12/7349515",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "carModel": "GLE 450",
+      "year": 2025,
+      "price": 5900000,
+      "currency": "EGP",
+      "km": 18000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Sheikh Zayed, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7343774",
+      "url": "https://eg.hatla2ee.com/ar/car/mercedes/Mercedes_GLE+450/7343774",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "low_mileage_review_recommended",
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Daewoo",
+      "carModel": "Nubira",
+      "year": 2001,
+      "price": 245000,
+      "currency": "EGP",
+      "km": 260000,
+      "transmission": "manual",
+      "fuelType": "petrol",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349503",
+      "url": "https://eg.hatla2ee.com/ar/car/daewoo/nubira/7349503",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "carModel": "520",
+      "year": 2023,
+      "price": 3150000,
+      "currency": "EGP",
+      "km": 50000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Sheikh Zayed, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7340971",
+      "url": "https://eg.hatla2ee.com/ar/car/bmw/520/7340971",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Kia",
+      "carModel": "Sorento",
+      "year": 2025,
+      "price": 2770000,
+      "currency": "EGP",
+      "km": 19000,
+      "transmission": "manual",
+      "fuelType": "petrol",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349487",
+      "url": "https://eg.hatla2ee.com/ar/car/kia/sorento/7349487",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "low_mileage_review_recommended",
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Kia",
+      "carModel": "Sorento",
+      "year": 2025,
+      "price": 2730000,
+      "currency": "EGP",
+      "km": 35000,
+      "transmission": "automatic",
+      "fuelType": "hybrid",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": null,
+      "listing_id": "7349488",
+      "url": "https://eg.hatla2ee.com/ar/car/kia/sorento/7349488",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search",
+      "quality_flags": [
+        "asking_price_only",
+        "listing_date_not_confirmed"
+      ]
+    }
+  ]
+}
