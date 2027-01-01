@@ -4,7 +4,7 @@
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "observedAt": "2027-01-01",
   "windowMonths": 1,
-  "recordsCount": 16,
+  "recordsCount": 26,
   "currency": "EGP",
   "source": "Hatla2ee Egypt only; individual used-car listing pages linked below",
   "priceBasis": "advertised asking prices, not completed-sale prices",
@@ -13,7 +13,7 @@
     "sourcePageUrl": "https://eg.hatla2ee.com/ar/car/search",
     "accessedAt": "2027-01-01",
     "searchResultCountAtCapture": 16610,
-    "method": "Visible first-page used-car cards with linked individual listing URLs",
+    "method": "Visible used-car cards from first two result pages, with individual listing detail pages opened for each included record",
     "filters": [
       "Include listings under /ar/car/ (used-car category)",
       "Exclude /ar/new-car/ pages",
@@ -25,6 +25,10 @@
       "Asking prices are seller/dealer claims and are not completed transaction prices",
       "Listing active status can change after capture",
       "Listing publication date was not copied unless independently visible on the detail page"
+    ],
+    "pagesCaptured": [
+      "https://eg.hatla2ee.com/ar/car/search",
+      "https://eg.hatla2ee.com/ar/car/search?page=2"
     ]
   },
   "records": [
@@ -364,6 +368,207 @@
       "quality_flags": [
         "asking_price_only",
         "listing_date_not_confirmed"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "carModel": "Civic",
+      "year": 2017,
+      "price": 990000,
+      "currency": "EGP",
+      "km": 128000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Fayoum",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-03",
+      "listing_id": "7333973",
+      "url": "https://eg.hatla2ee.com/ar/car/honda/civic/7333973",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "detail_page_price_used_over_search_card_price",
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "MG",
+      "carModel": "One",
+      "year": 2025,
+      "price": 1250000,
+      "currency": "EGP",
+      "km": 45000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Nasr City, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-31",
+      "listing_id": "7349296",
+      "url": "https://eg.hatla2ee.com/ar/car/moris-garage/MG+One/7349296",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Porsche",
+      "carModel": "Cayenne",
+      "year": 2026,
+      "price": 10800000,
+      "currency": "EGP",
+      "km": 29000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Sheikh Zayed, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-20",
+      "listing_id": "7343701",
+      "url": "https://eg.hatla2ee.com/ar/car/porsche/cayenne/7343701",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Land Rover",
+      "carModel": "Range Rover Vogue",
+      "year": 2023,
+      "price": 10000000,
+      "currency": "EGP",
+      "km": 42000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "6 October, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-30",
+      "listing_id": "7349194",
+      "url": "https://eg.hatla2ee.com/ar/car/land-rover/vogue/7349194",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "carModel": "GLS",
+      "year": 2021,
+      "price": 5600000,
+      "currency": "EGP",
+      "km": 57000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "New Cairo, Cairo",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-30",
+      "listing_id": "7349109",
+      "url": "https://eg.hatla2ee.com/ar/car/mercedes/GLS/7349109",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "carModel": "Tucson GDI",
+      "year": 2025,
+      "price": 2000000,
+      "currency": "EGP",
+      "km": 41000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "6 October, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-30",
+      "listing_id": "7349101",
+      "url": "https://eg.hatla2ee.com/ar/car/hyundai/Tucson-GDI/7349101",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "carModel": "Octavia",
+      "year": 2025,
+      "price": 2000000,
+      "currency": "EGP",
+      "km": 26000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "6 October, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-30",
+      "listing_id": "7349095",
+      "url": "https://eg.hatla2ee.com/ar/car/skoda/octavia/7349095",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "carModel": "V 250",
+      "year": 2020,
+      "price": 3350000,
+      "currency": "EGP",
+      "km": 90000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Sheikh Zayed, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-02",
+      "listing_id": "7333729",
+      "url": "https://eg.hatla2ee.com/ar/car/mercedes/V-250/7333729",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "carModel": "X5",
+      "year": 2020,
+      "price": 4000000,
+      "currency": "EGP",
+      "km": 70000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Sheikh Zayed, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-02",
+      "listing_id": "7270593",
+      "url": "https://eg.hatla2ee.com/ar/car/bmw/x5/7270593",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
+      ]
+    },
+    {
+      "brand": "Land Rover",
+      "carModel": "Range Rover Evoque",
+      "year": 2023,
+      "price": 3000000,
+      "currency": "EGP",
+      "km": 65000,
+      "transmission": "automatic",
+      "fuelType": "petrol",
+      "city": "Sheikh Zayed, Giza",
+      "source": "Hatla2ee",
+      "observed_at": "2027-01-01",
+      "listing_date": "2026-12-02",
+      "listing_id": "7264452",
+      "url": "https://eg.hatla2ee.com/ar/car/land-rover/evoque/7264452",
+      "source_page_url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+      "quality_flags": [
+        "asking_price_only"
       ]
     }
   ]
