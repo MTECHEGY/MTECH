@@ -12,7 +12,6 @@
     "sourceName": "Hatla2ee",
     "sourcePageUrl": "https://eg.hatla2ee.com/ar/car/search",
     "accessedAt": "2027-01-01",
-    "searchResultCountAtCapture": 16610,
     "method": "Visible used-car cards from first two result pages, with individual listing detail pages opened for each included record",
     "filters": [
       "Include listings under /ar/car/ (used-car category)",
@@ -29,6 +28,36 @@
     "pagesCaptured": [
       "https://eg.hatla2ee.com/ar/car/search",
       "https://eg.hatla2ee.com/ar/car/search?page=2"
+    ],
+    "searchResultCountsByPage": [
+      {
+        "page": 1,
+        "url": "https://eg.hatla2ee.com/ar/car/search",
+        "displayedCount": 16610
+      },
+      {
+        "page": 2,
+        "url": "https://eg.hatla2ee.com/ar/car/search?page=2",
+        "displayedCount": 16606
+      }
+    ],
+    "excludedExamples": [
+      {
+        "listing": "Mercedes-Benz GLC 200 2024",
+        "reason": "seller description explicitly describes it as zero/near-zero"
+      },
+      {
+        "listing": "Porsche Cayenne 2025",
+        "reason": "explicitly tagged كسر زيرو"
+      },
+      {
+        "listing": "MG GT 2026",
+        "reason": "seller description says licensed but unused / كسر زيرو"
+      },
+      {
+        "listing": "0 km listings",
+        "reason": "excluded as new/zero-km"
+      }
     ]
   },
   "records": [
